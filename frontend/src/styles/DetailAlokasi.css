@@ -1,0 +1,539 @@
+/* Detail Alokasi: one village's SADD catalog with three kept-apart categories.
+   Colour is the only difference between the columns, and each tint also carries
+   a text label in the header, so the meaning survives greyscale. */
+
+.da-panel {
+  border: 1px solid var(--bord);
+  background: var(--surf);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  min-width: 0;
+}
+
+.da-sticky-top {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.da-source-pill {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--bord);
+  line-height: 1.35;
+}
+
+.da-source-pill-desa {
+  color: var(--p-dark);
+  background: var(--p-pale);
+  border-color: var(--p-main);
+}
+
+.da-source-pill-fallback {
+  color: var(--warn-dark);
+  background: var(--warn-pale);
+  border-color: var(--warn-main);
+  border-style: dashed;
+}
+
+.da-body-scroll {
+  flex: 1 1 auto;
+  overflow-x: auto;
+  overflow-y: visible;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  border: 1px solid var(--bord);
+  background: var(--surf);
+}
+
+.da-body-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.da-body-scroll::-webkit-scrollbar-thumb {
+  background: var(--bord);
+  border-radius: 4px;
+}
+
+.da-body-scroll::-webkit-scrollbar-track {
+  background: var(--surf2);
+}
+
+.da-panel-empty {
+  align-items: flex-start;
+  color: var(--ts);
+  font-size: 11.5px;
+  line-height: 1.6;
+  padding: 16px 12px;
+}
+
+.da-panel-empty p {
+  margin: 6px 0 0;
+  max-width: 46ch;
+}
+
+.da-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 8px;
+}
+
+.da-head-title {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  text-transform: uppercase;
+  color: var(--p-main);
+}
+
+.da-head-meta {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--ts);
+}
+
+.da-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.da-leg {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: .2px;
+  padding: 1px 6px;
+  border-left: 3px solid;
+}
+
+.da-leg-estimasi {
+  color: var(--p-dark);
+  border-color: var(--p-main);
+  background: var(--p-pale);
+}
+
+.da-leg-real {
+  color: var(--warn-dark);
+  border-color: var(--warn-main);
+  background: var(--warn-pale);
+}
+
+.da-leg-prediction {
+  color: var(--safe-dark);
+  border-color: var(--safe-main);
+  background: var(--safe-pale);
+}
+
+.da-scroll {
+  overflow-x: auto;
+}
+
+.da-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10.5px;
+}
+
+.da-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  text-align: left;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  text-transform: uppercase;
+  padding: 6px 6px;
+  border-bottom: 1px solid var(--bord);
+  background: var(--surf2);
+  color: var(--ts);
+}
+
+.da-table th.da-col-estimasi {
+  color: var(--p-dark);
+  box-shadow: inset 0 -2px 0 var(--p-main);
+}
+
+.da-table th.da-col-real {
+  color: var(--warn-dark);
+  box-shadow: inset 0 -2px 0 var(--warn-main);
+}
+
+.da-table th.da-col-prediction {
+  color: var(--safe-dark);
+  box-shadow: inset 0 -2px 0 var(--safe-main);
+}
+
+.da-item-block + .da-item-block .da-item-name-row td {
+  border-top: 1px solid var(--bord);
+}
+
+.da-item-name-row td {
+  padding: 8px 6px 3px;
+}
+
+.da-item-name {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--tp);
+}
+
+.da-item-unit {
+  margin-left: 6px;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  color: var(--td);
+}
+
+.da-row td {
+  padding: 3px 6px;
+  vertical-align: top;
+  border-bottom: 1px dashed var(--surf3);
+}
+
+.da-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  color: var(--tp);
+}
+
+.da-group {
+  font-weight: 600;
+}
+
+.da-horizon {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--td);
+}
+
+.da-col-estimasi {
+  background: var(--p-pale);
+}
+
+.da-col-real {
+  background: var(--warn-pale);
+}
+
+.da-col-prediction {
+  background: var(--safe-pale);
+}
+
+.da-qty {
+  font-family: var(--mono);
+  font-weight: 700;
+  color: var(--tp);
+}
+
+.da-qty small,
+.da-zero small {
+  font-weight: 500;
+  color: var(--ts);
+}
+
+.da-zero {
+  font-family: var(--mono);
+  font-weight: 700;
+  color: var(--td);
+}
+
+.da-missing {
+  font-size: 9.5px;
+  color: var(--td);
+  font-style: italic;
+}
+
+.da-pred {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.da-pred-unavailable {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.da-pred-rule {
+  font-family: var(--mono);
+  font-size: 8.5px;
+  color: var(--safe-dark);
+}
+
+.da-pred-reason {
+  font-size: 8.5px;
+  line-height: 1.35;
+  color: var(--td);
+}
+
+.da-remain {
+  font-family: var(--mono);
+  font-weight: 600;
+}
+
+.da-remain-note {
+  font-weight: 400;
+  color: var(--td);
+}
+
+.da-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border-top: 1px solid var(--bord);
+  padding-top: 6px;
+}
+
+.da-foot-note {
+  font-size: 9.5px;
+  line-height: 1.5;
+  color: var(--ts);
+}
+
+.da-source {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 9px;
+  color: var(--td);
+}
+
+.da-source-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  line-height: 1.4;
+}
+
+.da-source-warn {
+  color: var(--warn-dark);
+}
+
+.da-source-error {
+  color: var(--dang-dark);
+  font-size: 10.5px;
+}
+
+.da-col-varian {
+  background: var(--surf2);
+  white-space: nowrap;
+}
+
+.da-table th.da-col-varian {
+  color: var(--ts);
+}
+
+/* Kept-apart quantities: one cell per publisher, never summed. */
+.da-basis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+  gap: 6px;
+  padding: 6px 0;
+  border-top: 1px solid var(--bord);
+  border-bottom: 1px solid var(--bord);
+}
+
+.da-basis-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.da-basis-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  text-transform: uppercase;
+  color: var(--ts);
+}
+
+.da-basis-hint {
+  font-size: 8.5px;
+  color: var(--td);
+  line-height: 1.35;
+}
+
+/* ---------------------------------------------------------------------------
+   SADD detail panel.
+   One region, its own level and provenance. The three states differ in colour
+   AND in label, so colour is never the only signal.
+   ------------------------------------------------------------------------- */
+.da-sadd {
+  margin-top: 8px;
+  border: 1px solid var(--bord);
+  border-radius: 6px;
+  background: var(--surf);
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.da-sadd-head-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.da-sadd-head-row strong {
+  font-size: 10.5px;
+  color: var(--tp);
+}
+
+.da-sadd-scope {
+  font-size: 8.5px;
+  color: var(--ts);
+  text-transform: uppercase;
+  letter-spacing: .3px;
+}
+
+.da-sadd-notice {
+  margin: 0;
+  font-size: 9px;
+  line-height: 1.4;
+  color: var(--warn-dark);
+  background: var(--warn-pale);
+  border: 1px solid var(--warn-light);
+  border-radius: 4px;
+  padding: 4px 6px;
+}
+
+.da-sadd-empty {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 9.5px;
+  color: var(--ts);
+}
+
+.da-sadd-empty p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.da-sadd-row {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px 0;
+  border-top: 1px solid var(--bord);
+}
+
+.da-sadd-row:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.da-fallback {
+  margin-top: 10px;
+}
+
+.da-fallback-note {
+  margin: 0 0 6px;
+  font-size: 9px;
+  line-height: 1.4;
+  color: var(--warn-dark);
+  background: var(--warn-pale);
+  border: 1px solid var(--warn-light);
+  border-radius: 4px;
+  padding: 5px 7px;
+}
+
+.da-fallback-note strong {
+  color: var(--tp);
+}
+
+.da-sadd-row-fallback {
+  opacity: .85;
+}
+
+.da-sadd-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.da-sadd-item {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--tp);
+}
+
+.da-sadd-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  font-size: 8.5px;
+  color: var(--ts);
+}
+
+.da-sadd-meta code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--td);
+}
+
+.da-sadd-value {
+  font-size: 10.5px;
+  color: var(--tp);
+}
+
+.da-sadd-value em {
+  font-style: normal;
+  color: var(--dang-main);
+}
+
+.da-sadd-badge {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  text-transform: uppercase;
+  border-radius: 3px;
+  padding: 1px 4px;
+  white-space: nowrap;
+}
+
+/* Data Real: the operator's own entry. */
+.da-sadd-badge.da-sadd-real {
+  color: var(--safe-dark);
+  background: var(--safe-pale);
+  border: 1px solid var(--safe-light);
+}
+
+/* Estimate: the calculator's figure. */
+.da-sadd-badge.da-sadd-estimasi {
+  color: var(--info-dark);
+  background: var(--info-pale);
+  border: 1px solid var(--info-light);
+}
+
+/* Fallback: a coarser ancestor, visually separated from the village's own data. */
+.da-sadd-badge.da-sadd-fallback {
+  color: var(--warn-dark);
+  background: var(--warn-pale);
+  border: 1px solid var(--warn-light);
+  border-style: dashed;
+}
+
+/* SDSS calculator: computed, not measured. */
+.da-sadd-badge.da-sadd-komputasi {
+  color: var(--p-dark);
+  background: var(--p-soft);
+  border: 1px solid var(--p-light);
+}

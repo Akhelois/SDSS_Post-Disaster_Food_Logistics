@@ -128,8 +128,16 @@ def write_event_to_geojson(lat, lon, disaster_type, wilayah, severity="Moderate"
         }
         geojson["features"].append(feature)
 
-        with open(OUTPUT_GEOJSON, 'w') as f:
-            json.dump(geojson, f, indent=2)
+        import tempfile
+        out_dir = os.path.dirname(os.path.abspath(OUTPUT_GEOJSON)) or "."
+        fd, tmp_path = tempfile.mkstemp(dir=out_dir, prefix="sdss_result_", suffix=".tmp")
+        try:
+            with os.fdopen(fd, 'w', encoding='utf-8') as f:
+                json.dump(geojson, f, indent=2)
+            os.replace(tmp_path, OUTPUT_GEOJSON)
+        finally:
+            if os.path.exists(tmp_path):
+                os.remove(tmp_path)
 
         print(f"  -> Event ditulis ke sdss_result.geojson ({len(geojson['features'])} total)")
     except Exception as e:

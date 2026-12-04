@@ -18,6 +18,8 @@ from services import (
 from services.petabencana import fetch_petabencana_reports
 from core.disaster import get_current_disaster_type, get_buildings_for_zone
 from core.zone_builder import desa_to_polygon, remove_overlaps
+from services.needs_api import router as needs_router
+from services.allocation_api import router as allocation_router
 
 app = FastAPI(title="SDSS Logistik Bencana API", version="1.0.0")
 
@@ -28,6 +30,11 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# Published SADD/calculator needs, read-only, per village, dynamic items.
+app.include_router(needs_router, prefix="/api")
+# Detail Alokasi: per-village SADD catalog + SDSS predictions, three categories.
+app.include_router(allocation_router, prefix="/api")
 
 _dashboard_cache = {
     "data": None,
@@ -40,6 +47,84 @@ if gdf_desa is not None and not gdf_desa.empty:
     print(f"Shapefile loaded: {len(gdf_desa)} desa polygons")
 else:
     print("Shapefile batas desa TIDAK DITEMUKAN - menggunakan fallback mode")
+
+
+def _attach_village_catalog(zones):
+    """Give each zone its ADM4 code and, where published, its Detail Alokasi.
+
+    Two things are kept apart on purpose:
+
+    * **Identity** is administrative and comes from the published crosswalk /
+      desa registry — never from whether a boundary polygon exists. A village
+      with published SADD rows is identified the moment its code is known, and
+      the whole geometric question ("does BIG Indonesia have a polygon for it?")
+      is reported separately as ``geometry_available``.
+    * **Geometry** only exists when a boundary file is loaded and a polygon is
+      actually found. Its absence never hides identity, the SADD catalog, or
+      "unavailable" — the caller reads the flags instead.
+
+    A zone keeps ``allocation: None`` when it has no published SADD rows, so the
+    panel shows an explicit absence rather than numbers borrowed anywhere.
+    """
+    from integration.registry import DesaRegistry
+    from services.region_allocation import build_allocation
+    from integration.store import IntegrationStore
+
+    try:
+        store = IntegrationStore(paths=None)
+    except Exception:
+        store = None
+
+    registry = getattr(store, "registry", None) if store is not None else None
+    if registry is None:
+        try:
+            registry = DesaRegistry.load()
+        except Exception:
+            registry = None
+
+    for zone in zones:
+        coords = zone.get("polygon") or []
+        # Administrative identity: the code the zone was built from, else the
+        # boundary file's own ADM4_PCODE for that place. Geometry is never the
+        # gate for this.
+        code = str(zone.get("adm4") or "").strip()
+        if not code:
+            code = _adm4_for_polygon(coords)
+        zone["adm4_code"] = code
+        zone["allocation"] = None
+        zone["geometry_available"] = bool(coords) and code != ""
+
+        if store is not None:
+            if registry is not None and code:
+                record = registry.get(code)
+                if record is not None:
+                    zone["desa"] = record.desa or zone.get("desa")
+                    zone["kecamatan"] = record.kecamatan or zone.get("kecamatan")
+                    zone["kabupaten"] = record.kabupaten or zone.get("kabupaten")
+                    zone["provinsi"] = record.provinsi or zone.get("provinsi")
+            # ``DetailAlokasi.jsx`` fetches ``/api/allocation/{adm4_code}`` on demand,
+            # keeping the initial ``GET /`` payload fast and lightweight.
+
+
+def _adm4_for_polygon(coords):
+    """The ``ADM4_PCODE`` of the desa polygon containing a zone's centre."""
+    if gdf_desa is None or gdf_desa.empty or not coords:
+        return ""
+    try:
+        ring = [tuple(p) for p in coords]
+        if len(ring) < 4:
+            return ""
+        point = Point(ring[0][0], ring[0][1])
+        hits = gdf_desa[gdf_desa.geometry.contains(point)]
+        if hits.empty:
+            from shapely.geometry import Polygon as _Polygon
+
+            hits = gdf_desa[gdf_desa.geometry.intersects(_Polygon(ring))]
+        if hits.empty:
+            return ""
+        return str(hits.iloc[0].get("ADM4_PCODE", "")).strip()
+    except Exception:
+        return ""
 
 
 def resolve_visual_evidence(image_url, report_text, is_bmkg, disaster_type, desa_name, lat, lon, event_date_str=None):
@@ -229,6 +314,8 @@ def get_dashboard_data():
             agg_dict['adm2'] = ('ADM2_EN', 'first')
         if 'ADM1_EN' in df_valid.columns:
             agg_dict['adm1'] = ('ADM1_EN', 'first')
+        if 'ADM4_PCODE' in df_valid.columns:
+            agg_dict['adm4_pcode'] = ('ADM4_PCODE', 'first')
         if 'disaster_type' in df_valid.columns:
             agg_dict['disaster_type'] = ('disaster_type', lambda x: next((v for v in x if pd.notna(v) and str(v).strip() != ''), None))
         if 'source' in df_valid.columns:
@@ -390,6 +477,7 @@ def get_dashboard_data():
                 rz_data.append({
                     "polygon": polygon,
                     "damage_polygon": damage_polygon_coords,
+                    "adm4": str(row.get('adm4_pcode', '')).strip() if pd.notna(row.get('adm4_pcode')) else '',
                     "desa": desa_name,
                     "kecamatan": kec_name,
                     "kabupaten": kab_name,
@@ -589,6 +677,7 @@ def get_dashboard_data():
                 rz_data.append({
                     "polygon": polygon,
                     "damage_polygon": damage_polygon_coords,
+                    "adm4": str(row.get('adm4_pcode', '')).strip() if pd.notna(row.get('adm4_pcode')) else '',
                     "desa": str(name),
                     "kecamatan": kec_fallback,
                     "kabupaten": kab_fallback,
@@ -623,6 +712,7 @@ def get_dashboard_data():
         print(f"[Fallback] {len(rz_data)} zona berhasil dibangun")
 
     rz_data = remove_overlaps(rz_data)
+    _attach_village_catalog(rz_data)
 
     rz_data = calculate_priority_scores(rz_data)
 
@@ -746,6 +836,7 @@ def start_scheduler_background():
         from datetime import datetime
 
         def scheduler_loop():
+            time.sleep(30)
             print(f"[{datetime.now().strftime('%H:%M:%S')}] Background scheduler started")
             check_all_sources()
             while True:
@@ -760,6 +851,7 @@ def start_scheduler_background():
 
 @app.on_event("startup")
 async def on_startup():
+    threading.Thread(target=get_dashboard_data, daemon=True).start()
     start_scheduler_background()
 
 

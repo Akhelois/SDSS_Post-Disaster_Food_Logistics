@@ -5,7 +5,7 @@ import '../styles/EmergencyLoading.css';
 const LOADING_STEPS = [
   'Sinkronisasi batas administrasi & poligon wilayah spasial...',
   'Validasi citra satelit & integrasi data bencana BMKG...',
-  'Kalkulasi estimasi populasi terdampak (WorldPop 100m)...',
+  'Kalkulasi estimasi populasi terdampak (KK × 4 jiwa, bukan WorldPop)...',
   'Optimasi alokasi rantai pasok & komoditas logistik pangan...'
 ];
 
@@ -73,7 +73,7 @@ export default function EmergencyLoadingScreen({ isVisible = true }) {
             <TbSatellite style={{ marginRight: 5, fontSize: '13px' }} /> Citra Satelit VHR
           </span>
           <span className="system-chip">
-            <TbUsers style={{ marginRight: 5, fontSize: '13px' }} /> WorldPop 100m
+            <TbUsers style={{ marginRight: 5, fontSize: '13px' }} /> Estimasi Populasi KK × 4
           </span>
           <span className="system-chip">
             <TbShieldCheck style={{ marginRight: 5, fontSize: '13px' }} /> Data BMKG & BNPB
