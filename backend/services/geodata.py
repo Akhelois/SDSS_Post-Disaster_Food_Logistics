@@ -67,22 +67,22 @@ def load_geodata(path):
 
     for attempt in range(5):
         try:
-            gdf = gpd.read_file(path).to_crs(epsg=4326)
+            import json
+            with open(path, 'r', encoding='utf-8') as f:
+                raw = json.load(f)
+            gdf = gpd.GeoDataFrame.from_features(
+                raw.get('features', []), crs="EPSG:4326"
+            )
             break
         except Exception as e:
-            if attempt < 4:
-                import time as _time
-                _time.sleep(0.5)
-                continue
             try:
-                import json
-                with open(path, 'r') as f:
-                    raw = json.load(f)
-                gdf = gpd.GeoDataFrame.from_features(
-                    raw.get('features', []), crs="EPSG:4326"
-                )
+                gdf = gpd.read_file(path).to_crs(epsg=4326)
                 break
             except Exception:
+                if attempt < 4:
+                    import time as _time
+                    _time.sleep(0.5)
+                    continue
                 print(f"Error loading geodata: {e}")
                 return None
 

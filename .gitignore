@@ -39,3 +39,6 @@ backend/model/backup/
 # Large local shapefile
 backend/data/batas_desa/IDN_Final_WGS84.shp
 backend/data/batas_desa/IDN_Final_WGS84.dbf
+
+# Local integration data and backups
+/backend/integration_store/

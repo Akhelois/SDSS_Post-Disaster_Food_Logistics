@@ -271,8 +271,12 @@ export default function DeckMap({ flyToTarget, layers, theme = 'light', onZoomCh
             <span className="tt-val">{obj.count || 1} KK ({obj.count || 1} unit)</span>
           </div>
           <div className="tt-row">
-            <span className="tt-label">Est. Terdampak</span>
-            <span className="tt-val">{formatInt(Math.max(obj.population || 0, (obj.count || 1) * 4))} jiwa (4 jiwa/KK)</span>
+            <span className="tt-label">Populasi</span>
+            <span className="tt-val">
+              {obj.population === null || obj.population === undefined || isNaN(obj.population)
+                ? 'Data tidak tersedia'
+                : `${formatInt(obj.population)} jiwa (${obj.population_is_estimate ? 'estimasi KK × 4, bukan WorldPop' : obj.population_source === 'dukcapil' ? 'Dukcapil' : 'WorldPop 100m'})`}
+            </span>
           </div>
           {obj.priority_score !== undefined && (
             <div className="tt-row">

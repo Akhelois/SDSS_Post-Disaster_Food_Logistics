@@ -49,7 +49,10 @@ def calculate_priority_scores(zones):
 
     PARAMETER (sumber resmi):
     1. Damage Density    -- Perka BNPB No. 2/2012 (JITUPASNA: jumlah kerusakan bangunan)
-    2. Population        -- WorldPop (University of Southampton, 100m gridded population)
+    2. Population        -- populasi terdampak; WorldPop 100m hanya bila nilainya
+                            tercatat di cache (sumber heatmap unggahan sementara).
+                            Selain itu dipakai estimasi KK x 4 (pop_source
+                            'Estimasi KK'), yang bukan data WorldPop.
     3. Temporal Urgency  -- Sphere Handbook 2018, Ch.6 (Golden Time 72 jam respons darurat)
 
     BOBOT (tetap/deterministik):
@@ -66,6 +69,20 @@ def calculate_priority_scores(zones):
 
     AVG_KK_SIZE = 4
 
+    store_pop_map = {}
+    try:
+        from integration.store import IntegrationStore
+        _st = IntegrationStore(paths=None)
+        _pdoc = _st.read_published("fact_population")
+        if _pdoc:
+            for _r in _pdoc.get("rows", []):
+                _ac = str(_r.get("admin_code") or "").strip().upper()
+                _val = _r.get("value")
+                if _ac and isinstance(_val, (int, float)) and float(_val) > 0:
+                    store_pop_map[_ac] = int(round(float(_val)))
+    except Exception:
+        store_pop_map = {}
+
     densities = []
     populations = []
     urgencies = []
@@ -74,12 +91,16 @@ def calculate_priority_scores(zones):
         count = z.get('sim_count', z.get('count', 0))
         desa_name = z.get('desa', '')
         polygon = z.get('polygon', [])
+        adm4_code = str(z.get('adm4_code') or z.get('adm4') or '').strip().upper()
 
-        wp_pop = get_population_for_desa(desa_name, polygon)
+        wp_pop = store_pop_map.get(adm4_code) if adm4_code else None
+        if wp_pop is None:
+            wp_pop = get_population_for_desa(desa_name, polygon)
         affected_est = max(count * AVG_KK_SIZE, AVG_KK_SIZE)
-        if wp_pop and wp_pop > 0:
-            z['population'] = min(wp_pop, max(affected_est, int(count * 4.5)))
-            z['pop_source'] = 'WorldPop'
+        capped_max = max(affected_est, int(count * 4.5))
+        if wp_pop is not None and wp_pop > 0:
+            z['population'] = min(wp_pop, capped_max)
+            z['pop_source'] = 'WorldPop' if wp_pop <= capped_max else 'Estimasi KK'
         else:
             z['population'] = affected_est
             z['pop_source'] = 'Estimasi KK'

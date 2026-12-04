@@ -6,6 +6,7 @@ import './styles/App.css';
 import DeckMap from './components/DeckMap';
 import LoadingSkeleton from './components/LoadingSkeleton';
 import EmergencyLoadingScreen from './components/EmergencyLoadingScreen';
+import DetailAlokasi from './components/DetailAlokasi';
 
 import {
   TbMap2,
@@ -23,10 +24,7 @@ import {
   TbAlertTriangle,
   TbTruck,
   TbUsers,
-  TbHome,
   TbX,
-  TbChevronRight,
-  TbPackage,
   TbClock,
   TbScale,
   TbCalculator,
@@ -53,6 +51,63 @@ function formatDecimal(val) {
 function formatInt(val) {
   if (val === null || val === undefined || isNaN(val)) return '0';
   return Math.round(Number(val)).toLocaleString();
+}
+
+const AVG_KK_SIZE = 4;
+
+// WorldPop coverage is 100 m gridded estimates. Only the metadata the app
+// actually recorded may be shown; absent fields are omitted, never invented.
+const WORLDPOP_META = Object.freeze({
+  source: 'WorldPop',
+  resolutionM: 100,
+});
+
+function hasPopulationValue(val) {
+  if (val === null || val === undefined || val === '') return false;
+  const num = Number(val);
+  return Number.isFinite(num);
+}
+
+function getPopulationSource(zone) {
+  const src = String(zone?.population_source || zone?.pop_source || '').trim().toLowerCase();
+  if (src === 'worldpop') return 'worldpop';
+  if (src === 'dukcapil') return 'dukcapil';
+  return 'household';
+}
+
+function populationSourceTag(zone) {
+  const source = getPopulationSource(zone);
+  if (source === 'worldpop') return `WorldPop ${WORLDPOP_META.resolutionM}m`;
+  if (source === 'dukcapil') return 'Dukcapil';
+  return `Estimasi KK × ${AVG_KK_SIZE}`;
+}
+
+function populationProvenanceTitle(zone) {
+  const source = getPopulationSource(zone);
+  if (source === 'worldpop') {
+    const meta = [
+      `Sumber: ${WORLDPOP_META.source}`,
+      `Resolusi: ${WORLDPOP_META.resolutionM}m`,
+      hasPopulationValue(zone?.pop_data_year) ? `Tahun data: ${zone.pop_data_year}` : null,
+      zone?.pop_release ? `Rilis: ${zone.pop_release}` : null,
+      zone?.pop_retrieved_at ? `Diambil: ${zone.pop_retrieved_at}` : null,
+      'Zonal statistics raster (bukan census, bukan data real-time)',
+    ].filter(Boolean);
+    if (meta.length === 3) {
+      meta.push('Versi rilis & tanggal pengambilan tidak tercatat pada cache');
+    }
+    return meta.join(' · ');
+  }
+  if (source === 'dukcapil') {
+    return 'Sumber: Dukcapil · Jumlah penduduk administrasi kependudukan';
+  }
+  return `Estimasi berbasis jumlah KK × ${AVG_KK_SIZE} jiwa · Bukan data WorldPop`;
+}
+
+function populationDisplay(zone, value) {
+  const val = hasPopulationValue(value) ? value : zone?.population;
+  if (!hasPopulationValue(val)) return 'Data tidak tersedia';
+  return `${formatInt(val)} Jiwa`;
 }
 
 const PROVINCE_MAPPING = [
@@ -164,134 +219,6 @@ export const getDisplayPriorityPct = (score, label) => {
   return pct;
 };
 
-function ItemizedModal({ zone, onClose }) {
-  if (!zone) return null;
-  const item = zone.itemized_logistics || {};
-
-  return (
-    <div className="modal-overlay" onClick={onClose}>
-      <div className="modal-box" onClick={(e) => e.stopPropagation()}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '18px', borderBottom: '1px solid var(--bord)', paddingBottom: '12px' }}>
-          <div>
-            <h3 style={{ margin: 0, fontSize: '15px', fontWeight: 700, color: 'var(--tp)' }}>Rincian Paket Bantuan Item Logistik Posko</h3>
-            <span style={{ fontSize: '11.5px', color: 'var(--ts)', display: 'block', marginTop: '3px' }}>
-              {[
-                `Desa ${zone.desa || ''}`,
-                zone.kecamatan || zone.adm3 ? `Kec. ${zone.kecamatan || zone.adm3}` : '',
-                zone.kabupaten || zone.adm2 ? `${zone.kabupaten || zone.adm2}` : '',
-                zone.provinsi || zone.adm1 || zone.province ? `Prov. ${zone.provinsi || zone.adm1 || zone.province}` : ''
-              ].filter(Boolean).join(', ')} · {zone.count} KK Terdampak ({formatInt(zone.population || zone.count * 4)} Jiwa) · Prioritas {zone.priority_label}
-            </span>
-          </div>
-          <button onClick={onClose} style={{ color: 'var(--ts)', fontSize: '20px', lineHeight: 1, padding: '4px' }}>
-            <TbX />
-          </button>
-        </div>
-
-        <div style={{ marginBottom: '20px' }}>
-          <h4 style={{ fontSize: '11px', color: 'var(--p-main)', marginBottom: '10px', textTransform: 'uppercase', letterSpacing: '0.4px', fontWeight: 700 }}>
-            Komoditas Pangan Pokok (Standar BNPB 10 Hari)
-          </h4>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(170px, 1fr))', gap: '8px' }}>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Beras</div>
-              <div className="quick-stat-val">{formatDecimal(item.beras_kg)} kg</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Minyak Goreng</div>
-              <div className="quick-stat-val">{formatDecimal(item.minyak_liter)} L</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Gula Pasir</div>
-              <div className="quick-stat-val">{formatDecimal(item.gula_kg)} kg</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Mie Instan</div>
-              <div className="quick-stat-val">{formatDecimal(item.indomie_pcs)} pcs</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Roma Sari Gandum</div>
-              <div className="quick-stat-val">{formatDecimal(item.roma_sari_gandum_pack)} pack</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Roma Malkist Abon</div>
-              <div className="quick-stat-val">{formatDecimal(item.roma_malkist_abon_pack)} pack</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Roma Kelapa</div>
-              <div className="quick-stat-val">{formatDecimal(item.roma_kelapa_pack)} pack</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Roma Marie Susu</div>
-              <div className="quick-stat-val">{formatDecimal(item.roma_marie_susu_pack)} pack</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Sarden Saus Tomat</div>
-              <div className="quick-stat-val">{formatDecimal(item.sarden_pcs)} kaleng</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Kornet Beef</div>
-              <div className="quick-stat-val">{formatDecimal(item.kornet_pcs)} kaleng</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Susu Full Cream</div>
-              <div className="quick-stat-val">{formatDecimal(item.susu_full_cream_pcs)} pcs</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Susu Dancow Box</div>
-              <div className="quick-stat-val">{formatDecimal(item.susu_dancow_box)} box</div>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <h4 style={{ fontSize: '11px', color: 'var(--warn-main)', marginBottom: '10px', textTransform: 'uppercase', letterSpacing: '0.4px', fontWeight: 700 }}>
-            Perlengkapan Hunian &amp; Non-Pangan
-          </h4>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(170px, 1fr))', gap: '8px' }}>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Matras Evakuasi</div>
-              <div className="quick-stat-val">{formatDecimal(item.matras_pcs)} pcs</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Kasur Lipat</div>
-              <div className="quick-stat-val">{formatDecimal(item.kasur_lipat_pcs)} pcs</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Kompor + Gas Set</div>
-              <div className="quick-stat-val">{formatDecimal(item.kompor_set)} set</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Karpet Plastik</div>
-              <div className="quick-stat-val">{formatDecimal(item.karpet_plastik_pcs)} pcs</div>
-            </div>
-            <div className="quick-stat-box">
-              <div className="quick-stat-label">Kipas Angin Posko</div>
-              <div className="quick-stat-val">{formatDecimal(item.kipas_angin_pcs)} pcs</div>
-            </div>
-          </div>
-        </div>
-
-        <div style={{ marginTop: '20px', display: 'flex', justifyContent: 'flex-end', gap: '8px' }}>
-          <button
-            onClick={onClose}
-            style={{
-              padding: '6px 16px',
-              backgroundColor: 'var(--p-main)',
-              color: '#FFFFFF',
-              borderRadius: '0px',
-              fontSize: '11.5px',
-              fontWeight: 600
-            }}
-          >
-            Tutup
-          </button>
-        </div>
-      </div>
-    </div>
-  );
-}
-
 export default function App() {
   const [data, setData] = useState(() => {
     try {
@@ -309,7 +236,6 @@ export default function App() {
   const [sidebarTab, setSidebarTab] = useState('list');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedZone, setSelectedZone] = useState(null);
-  const [showModal, setShowModal] = useState(false);
   const [previewImage, setPreviewImage] = useState(null);
   const [flyToTarget, setFlyToTarget] = useState(null);
   const [activeAuditModel, setActiveAuditModel] = useState('cnn');
@@ -319,6 +245,38 @@ export default function App() {
   const [sortOrder, setSortOrder] = useState('desc');
   const [currentPage, setCurrentPage] = useState(1);
   const [pageSize, setPageSize] = useState(10);
+  const [leftSidebarWidth, setLeftSidebarWidth] = useState(280);
+  const [rightSidebarWidth, setRightSidebarWidth] = useState(300);
+  const [resizingSide, setResizingSide] = useState(null);
+
+  const handleSidebarResizeStart = useCallback((side) => (e) => {
+    if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
+    e.preventDefault();
+    const startX = e.clientX;
+    const startWidth = side === 'left' ? leftSidebarWidth : rightSidebarWidth;
+    const otherWidth = side === 'left' ? rightSidebarWidth : leftSidebarWidth;
+    setResizingSide(side);
+    const onPointerMove = (moveEvent) => {
+      const delta = side === 'left' ? (moveEvent.clientX - startX) : (startX - moveEvent.clientX);
+      const maxForViewport = Math.max(240, window.innerWidth - otherWidth - 320);
+      const maxAllowed = Math.min(side === 'left' ? 560 : 520, maxForViewport);
+      const nextWidth = Math.max(240, Math.min(maxAllowed, startWidth + delta));
+      if (side === 'left') {
+        setLeftSidebarWidth(nextWidth);
+      } else {
+        setRightSidebarWidth(nextWidth);
+      }
+    };
+    const onPointerUp = () => {
+      setResizingSide(null);
+      window.removeEventListener('pointermove', onPointerMove);
+      window.removeEventListener('pointerup', onPointerUp);
+      window.removeEventListener('pointercancel', onPointerUp);
+    };
+    window.addEventListener('pointermove', onPointerMove);
+    window.addEventListener('pointerup', onPointerUp);
+    window.addEventListener('pointercancel', onPointerUp);
+  }, [leftSidebarWidth, rightSidebarWidth]);
 
   useEffect(() => {
     localStorage.setItem('theme', 'light');
@@ -366,22 +324,25 @@ export default function App() {
     const rawList = data?.map_data?.red_zones || [];
     if (!rawList || rawList.length === 0) return [];
 
-    const AVG_KK_SIZE = 4;
-
     const enriched = rawList.map(z => {
       const rawCount = Number(z.count) || 1;
       const simCount = Number(z.sim_count) || 0;
       const kk = Math.max(rawCount, simCount > 0 ? simCount : (rawCount === 1 ? 18 : rawCount));
-      const affectedJiwa = kk * AVG_KK_SIZE;
-      const rawPop = Number(z.population) || 0;
-      const desaTotalJiwa = rawPop > affectedJiwa ? rawPop : Math.max(affectedJiwa * 10, 2400 + (kk * 40));
+      const popSource = getPopulationSource(z);
+      // Only a value the backend explicitly attributed to a measured source is
+      // shown as-is. Anything else is the KK × 4 estimate and is labelled so.
+      const measured = popSource !== 'household' && hasPopulationValue(z.population)
+        ? Number(z.population)
+        : null;
+      const population = measured !== null ? measured : kk * AVG_KK_SIZE;
       return {
         ...z,
         count: kk,
         kk_count: kk,
-        population: affectedJiwa,
-        affected_jiwa: affectedJiwa,
-        desa_total_jiwa: desaTotalJiwa
+        population,
+        population_source: measured !== null ? popSource : 'household',
+        population_is_estimate: measured === null,
+        affected_jiwa: population
       };
     });
 
@@ -458,9 +419,29 @@ export default function App() {
     return redZones.reduce((acc, z) => acc + (z.count || 1), 0);
   }, [redZones]);
 
-  const totalJiwa = useMemo(() => {
-    return redZones.reduce((acc, z) => acc + (z.population || 4), 0);
+  const populationBreakdown = useMemo(() => {
+    const breakdown = { measured: 0, estimate: 0, count: 0, worldpop: 0, dukcapil: 0 };
+    for (const z of redZones) {
+      if (!hasPopulationValue(z.population)) continue;
+      const value = Number(z.population);
+      breakdown.count += 1;
+      if (z.population_source === 'household') {
+        breakdown.estimate += value;
+      } else {
+        breakdown.measured += value;
+        if (z.population_source === 'dukcapil') breakdown.dukcapil += value;
+        else breakdown.worldpop += value;
+      }
+    }
+    return breakdown;
   }, [redZones]);
+
+  const totalPopulationOverlayLabel = useMemo(() => {
+    if (populationBreakdown.count === 0) return 'Data tidak tersedia';
+    if (populationBreakdown.estimate === 0) return `Total dari ${populationBreakdown.count} desa berdata terukur`;
+    if (populationBreakdown.measured === 0) return `Total dari ${populationBreakdown.count} desa (seluruhnya estimasi KK) — bukan WorldPop`;
+    return `${formatInt(populationBreakdown.measured)} Jiwa terukur + ${formatInt(populationBreakdown.estimate)} Jiwa estimasi KK — bukan nilai agregat terukur`;
+  }, [populationBreakdown]);
 
   const damagePoints = useMemo(() => {
     if (rawPoints && rawPoints.length > 0) {
@@ -774,7 +755,7 @@ export default function App() {
   const handleExportCSV = () => {
     if (redZones.length === 0) return;
     const headers = [
-      'Prioritas', 'Desa', 'Jenis Bencana', 'Waktu Kejadian', 'Bangunan Rusak', 'Populasi',
+      'Prioritas', 'Desa', 'Jenis Bencana', 'Waktu Kejadian', 'Bangunan Rusak', 'KK Terdampak', 'Populasi (jiwa)', 'Sumber Populasi',
       'Beras (kg)', 'Minyak (L)', 'Gula (kg)', 'Indomie (pcs)', 'Sari Gandum (pack)',
       'Malkist Abon (pack)', 'Kelapa (pack)', 'Marie Susu (pack)', 'Sarden (kaleng)',
       'Kornet (kaleng)', 'Susu Full Cream (pcs)', 'Susu Dancow (box)', 'Matras (pcs)',
@@ -788,7 +769,7 @@ export default function App() {
         z.disaster_type,
         z.event_date ? new Date(z.event_date).toLocaleString('id-ID') : '-',
         z.count,
-        z.population || z.count * 4,
+        z.population_is_estimate ? `Estimasi KK x ${AVG_KK_SIZE}` : populationSourceTag(z),
         formatDecimal(item.beras_kg),
         formatDecimal(item.minyak_liter),
         formatDecimal(item.gula_kg),
@@ -827,13 +808,11 @@ export default function App() {
     return sortOrder === 'asc' ? ' (Asc)' : ' (Desc)';
   };
 
-  const selectedItem = selectedZone?.itemized_logistics || {};
-
   const localAuditData = useMemo(() => {
     if (!selectedZone) return null;
     const zName = selectedZone.desa || 'Wilayah';
     const count = Number(selectedZone.count || selectedZone.sim_count || 1);
-    const pop = Number(selectedZone.population || count * 4);
+    const pop = hasPopulationValue(selectedZone.population) ? Number(selectedZone.population) : null;
     const pScore = Number(selectedZone.priority_score) || 0.75;
     const pLabel = selectedZone.priority_label || 'Kritis';
     const disaster = selectedZone.disaster_type || 'Bencana Alam';
@@ -900,6 +879,7 @@ export default function App() {
       zName,
       count,
       pop,
+      population_source: selectedZone.population_source || null,
       pScore,
       pLabel,
       disaster,
@@ -1028,19 +1008,19 @@ export default function App() {
             {activeNav === 'peta' && (
               <>
                 <div className="command-telemetry-bar">
-                  <div className="telemetry-cell cell-red">
+                  <div className="telemetry-cell cell-red" title={totalPopulationOverlayLabel}>
                     <div className="telemetry-head">
-                      <span className="telemetry-tag">DATA SPASIAL WORLDPOP</span>
+                      <span className="telemetry-tag">POPULASI TERDAMPAK</span>
                       <TbUsers className="telemetry-icon" />
                     </div>
                     <div className="telemetry-metric-wrap">
                       <span className="telemetry-val">
-                        {formatInt(totalJiwa)}
+                        {populationBreakdown.count > 0 ? formatInt(populationBreakdown.measured + populationBreakdown.estimate) : '—'}
                       </span>
-                      <span className="telemetry-unit">Jiwa</span>
+                      <span className="telemetry-unit">{populationBreakdown.count > 0 ? 'Jiwa*' : 'Data tidak tersedia'}</span>
                     </div>
                     <div className="telemetry-foot">
-                      <span className="telemetry-foot-label">{formatInt(totalKK)} KK Terdampak (4 Jiwa/KK) · WorldPop 100m</span>
+                      <span className="telemetry-foot-label">{formatInt(totalKK)} KK Terdampak · Estimasi KK × {AVG_KK_SIZE} jiwa (bukan WorldPop)</span>
                     </div>
                   </div>
 
@@ -1073,10 +1053,15 @@ export default function App() {
                       <span className="telemetry-foot-label">Item Pangan &amp; Hunian (Perka No. 7/2008)</span>
                     </div>
                   </div>
+                  <div className="telemetry-foot" style={{ flexBasis: '100%', marginTop: '6px' }}>
+                    <span className="telemetry-foot-label" style={{ whiteSpace: 'normal' }}>
+                      Catatan konsistensi sumber: * = estimasi KK × {AVG_KK_SIZE} jiwa dari jumlah KK terdampak; bukan data WorldPop. WorldPop hanya ditampilkan untuk desa yang nilainya tercatat di cache WorldPop. Populasi tidak tersedia ditampilkan apa adanya, bukan nol.
+                    </span>
+                  </div>
                 </div>
 
                 <div className="workspace-layout">
-                  <aside className="sidebar-left">
+                  <aside className="sidebar-left" style={{ width: `${leftSidebarWidth}px` }}>
                     <div className="tab-bar">
                       <button
                         className={`tab-btn ${sidebarTab === 'list' ? 'active' : ''}`}
@@ -1185,8 +1170,8 @@ export default function App() {
                                         <strong>{z.count}</strong> KK Rusak
                                       </span>
                                       <span className="z-card-dot-sep">·</span>
-                                      <span className="z-card-stat">
-                                        <strong>{formatInt(z.population)}</strong> Jiwa Terdampak
+                                      <span className="z-card-stat" title={populationProvenanceTitle(z)}>
+                                        <strong>{hasPopulationValue(z.population) ? formatInt(z.population) : '—'}</strong> Jiwa{!hasPopulationValue(z.population) ? ' (tidak tersedia)' : z.population_is_estimate ? '*' : ''}
                                       </span>
                                       <span className="z-card-action">Rincian →</span>
                                     </div>
@@ -1459,11 +1444,11 @@ export default function App() {
                                                     </div>
                                                     <div className="variable-title-wrap">
                                                       <span className="variable-name">Pilar Demografi Terdampak</span>
-                                                      <span className="variable-source">WorldPop 100m · Rerata 4 Jiwa/KK (Standar BPS) | W = 33.33%</span>
+                                                      <span className="variable-source" title={populationProvenanceTitle(selectedZone)}>{populationSourceTag(selectedZone)} · {getPopulationSource(selectedZone) === 'household' ? `Rerata ${AVG_KK_SIZE} Jiwa/KK (Standar BPS)` : 'Zonal statistics 100m'} | W = 33.33%</span>
                                                     </div>
                                                   </div>
                                                   <div className="pillar-val-wrap">
-                                                    <span className="variable-val">{formatInt(selectedZone.population || selectedZone.count * 4)} Jiwa Terdampak</span>
+                                                    <span className="variable-val">{populationDisplay(selectedZone)} Terdampak</span>
                                                     <span className="pillar-norm-badge">Norm: {pPop.toFixed(4)}</span>
                                                     <span className="pillar-contrib-badge">{pctPop}%</span>
                                                   </div>
@@ -1517,98 +1502,9 @@ export default function App() {
                                   );
                                 })()}
 
-                                <div className="itemized-group-box">
-                                  <div className="itemized-group-title">
-                                    <TbPackage /> Komoditas Pangan Pokok (12 Item)
-                                  </div>
-                                  <div className="itemized-list-mini">
-                                    <div className="itemized-row-mini">
-                                      <span>Beras</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.beras_kg)} kg</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Minyak Goreng</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.minyak_liter)} L</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Gula Pasir</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.gula_kg)} kg</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Mie Instan</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.indomie_pcs)} pcs</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Roma Sari Gandum</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.roma_sari_gandum_pack)} pack</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Roma Malkist Abon</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.roma_malkist_abon_pack)} pack</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Roma Kelapa</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.roma_kelapa_pack)} pack</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Roma Marie Susu</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.roma_marie_susu_pack)} pack</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Sarden Saus Tomat</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.sarden_pcs)} klg</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Kornet Beef</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.kornet_pcs)} klg</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Susu Full Cream</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.susu_full_cream_pcs)} pcs</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Susu Dancow Box</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.susu_dancow_box)} box</span>
-                                    </div>
-                                  </div>
-                                </div>
-
-                                <div className="itemized-group-box">
-                                  <div className="itemized-group-title" style={{ color: 'var(--warn-main)' }}>
-                                    <TbHome /> Perlengkapan Hunian &amp; Non-Pangan (5 Item)
-                                  </div>
-                                  <div className="itemized-list-mini">
-                                    <div className="itemized-row-mini">
-                                      <span>Matras Evakuasi</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.matras_pcs)} pcs</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Kasur Lipat</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.kasur_lipat_pcs)} pcs</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Kompor + Gas Set</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.kompor_set)} set</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Karpet Plastik</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.karpet_plastik_pcs)} pcs</span>
-                                    </div>
-                                    <div className="itemized-row-mini">
-                                      <span>Kipas Angin Posko</span>
-                                      <span className="item-val-mini">{formatDecimal(selectedItem.kipas_angin_pcs)} pcs</span>
-                                    </div>
-                                  </div>
-                                </div>
+                                <DetailAlokasi zone={selectedZone} />
 
                                 <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
-                                  <button
-                                    className="detail-btn-action btn-view-modal"
-                                    onClick={() => setShowModal(true)}
-                                  >
-                                    <span>Buka Tampilan Dialog Penuh</span>
-                                    <TbChevronRight />
-                                  </button>
                                   <button
                                     className="detail-btn-action btn-resolve"
                                     onClick={(e) => handleResolve(e, selectedZone.desa)}
@@ -1802,6 +1698,14 @@ export default function App() {
                     </div>
                   </aside>
 
+                  <div
+                    className={`sidebar-resizer ${resizingSide === 'left' ? 'resizing' : ''}`}
+                    role="separator"
+                    aria-orientation="vertical"
+                    aria-label="Ubah lebar sidebar kiri"
+                    onPointerDown={handleSidebarResizeStart('left')}
+                  />
+
                   <div className="map-center-wrap">
                     <div className="map-canvas-container">
                       <DeckMap
@@ -1833,11 +1737,27 @@ export default function App() {
                           <span className="t-legend-marker boundary"></span>
                           <span>Batas Administrasi Desa (BIG Indonesia)</span>
                         </div>
+                        <div className="tactical-legend-item" title={totalPopulationOverlayLabel}>
+                          <span className="t-legend-marker"></span>
+                          <span>Populasi: {populationBreakdown.count === 0
+                            ? 'data tidak tersedia'
+                            : populationBreakdown.measured === 0
+                              ? `estimasi KK × ${AVG_KK_SIZE} (bukan WorldPop)`
+                              : `${formatInt(populationBreakdown.worldpop)} jiwa WorldPop${populationBreakdown.dukcapil ? ` + ${formatInt(populationBreakdown.dukcapil)} jiwa Dukcapil` : ''} + ${formatInt(populationBreakdown.estimate)} jiwa estimasi KK`}</span>
+                        </div>
                       </div>
                     </div>
                   </div>
 
-                  <aside className="sidebar-right">
+                  <div
+                    className={`sidebar-resizer ${resizingSide === 'right' ? 'resizing' : ''}`}
+                    role="separator"
+                    aria-orientation="vertical"
+                    aria-label="Ubah lebar sidebar kanan"
+                    onPointerDown={handleSidebarResizeStart('right')}
+                  />
+
+                  <aside className="sidebar-right" style={{ width: `${rightSidebarWidth}px` }}>
                     {(() => {
                       const isLocalAudit = Boolean(selectedZone && auditScope === 'local' && localAuditData);
                       return (
@@ -2113,7 +2033,7 @@ export default function App() {
                                     {isLocalAudit ? `DNN Regresi · Desa ${localAuditData.zName}` : 'Fully-Connected DNN .h5'}
                                   </span>
                                   <span className="audit-badge-arch">
-                                    {isLocalAudit ? `${localAuditData.count} KK · ${formatInt(localAuditData.pop)} Jiwa` : '7 Input → 17 Target'}
+                                    {isLocalAudit ? `${localAuditData.count} KK · ${localAuditData.pop === null ? 'Populasi tidak tersedia' : `${formatInt(localAuditData.pop)} Jiwa (${populationSourceTag(localAuditData)})`}` : '7 Input → 17 Target'}
                                   </span>
                                 </div>
 
@@ -2546,7 +2466,7 @@ export default function App() {
                           <th onClick={() => handleSort('count')} style={{ width: '130px', cursor: 'pointer' }}>
                             Kerusakan{getSortIndicator('count')}
                           </th>
-                          <th style={{ width: '110px' }}>Populasi</th>
+                          <th style={{ width: '110px' }}>Populasi (sumber)</th>
                           <th onClick={() => handleSort('beras')} style={{ width: '120px', cursor: 'pointer' }}>
                             Beras (kg){getSortIndicator('beras')}
                           </th>
@@ -2581,7 +2501,12 @@ export default function App() {
                               </td>
                               <td>{z.disaster_type || 'Bencana Alam'}</td>
                               <td>{z.count} KK ({z.count} Unit)</td>
-                              <td>{formatInt(z.population)} Jiwa</td>
+                              <td title={populationProvenanceTitle(z)}>
+                                {formatInt(z.population)}
+                                <div style={{ fontSize: '10px', color: 'var(--ts)', fontWeight: 400, marginTop: '2px', lineHeight: 1.3, whiteSpace: 'normal' }}>
+                                  {populationSourceTag(z)}{z.population_is_estimate ? ' · estimasi, bukan WorldPop' : ''}
+                                </div>
+                              </td>
                               <td style={{ fontFamily: 'var(--mono)' }}>{formatDecimal(item.beras_kg)}</td>
                               <td style={{ fontFamily: 'var(--mono)' }}>{formatDecimal(item.minyak_liter)}</td>
                               <td style={{ fontFamily: 'var(--mono)' }}>{formatDecimal(item.indomie_pcs)}</td>
@@ -2881,7 +2806,7 @@ export default function App() {
                     <div className="mcda-pillar-card">
                       <div className="mcda-pillar-pct-badge" style={{ background: 'rgba(37, 99, 235, 0.12)', color: '#2563EB', borderColor: 'rgba(37, 99, 235, 0.3)' }}>33.33%</div>
                       <div className="mcda-pillar-title">Pilar Demografi Terdampak</div>
-                      <div className="mcda-pillar-desc">Berdasarkan Perka BNPB No. 7 Tahun 2008 &amp; WorldPop 100m, merefleksikan skala populasi jiwa yang wajib mendapatkan suplai ransum dasar harian dan air bersih.</div>
+                      <div className="mcda-pillar-desc">Berdasarkan Perka BNPB No. 7 Tahun 2008 dan estimasi populasi terdampak (KK × {AVG_KK_SIZE} jiwa). WorldPop 100m hanya ditampilkan untuk desa yang nilainya tersedia dan tersimpan di cache; nilai estimasi KK tidak dilabeli WorldPop.</div>
                     </div>
                     <div className="mcda-pillar-card">
                       <div className="mcda-pillar-pct-badge" style={{ background: 'rgba(5, 150, 105, 0.12)', color: '#059669', borderColor: 'rgba(5, 150, 105, 0.3)' }}>33.33%</div>
@@ -2904,13 +2829,6 @@ export default function App() {
           Universitas Bina Nusantara · 2026 · Jason Lee (2702751580)
         </div>
       </footer>
-
-      {selectedZone && showModal && (
-        <ItemizedModal
-          zone={selectedZone}
-          onClose={() => setShowModal(false)}
-        />
-      )}
 
       {previewImage && (
         <div className="modal-overlay" onClick={() => setPreviewImage(null)}>
