@@ -403,6 +403,27 @@ class ProductionCrosswalkLinksTest(StoreCase):
             self.assertEqual(link["status"], "verified", link)
             self.assertEqual(len(str(link["kode_wilayah"])), len(link["admin_code"]) - 2)
 
+    def test_per_commodity_fallback_merges_kabupaten_and_provinsi_without_duplication(self) -> None:
+        from integration.store import IntegrationStore
+        from services.region_allocation import build_allocation
+
+        store = IntegrationStore()
+        res = build_allocation(store, "ID1105181010")
+        self.assertEqual(res.get("status"), "no_records")
+        fb = res.get("fallback") or {}
+        items = fb.get("items") or []
+        self.assertGreater(len(items), 2)
+        by_level = {}
+        seen_keys = set()
+        for r in items:
+            key = (r.get("category_code", ""), r.get("subgroup_code", ""), r.get("section", ""))
+            self.assertNotIn(key, seen_keys)
+            seen_keys.add(key)
+            lv = r.get("level", "")
+            by_level[lv] = by_level.get(lv, 0) + 1
+        self.assertGreaterEqual(by_level.get("kabupaten", 0), 1)
+        self.assertGreaterEqual(by_level.get("provinsi", 0), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

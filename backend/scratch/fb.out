@@ -1,0 +1,8 @@
+[WorldPop] Cache loaded: 8 desa
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\_python_version_support.py:242: FutureWarning: You are using a non-supported Python version (3.10.0). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+status no_records level kabupaten origin Aceh Timur attributed ID1105
+Counter({'provinsi': 212, 'kabupaten': 2})
+['access_mode', 'adm0', 'adm1', 'adm2', 'adm3', 'adm4', 'admin_code', 'attributed_to', 'baseline', 'calc_unit', 'calculator_version', 'category_code', 'desa', 'disaster_type', 'fetched_at', 'granularity', 'horizon', 'horizon_days', 'item_label', 'item_unit', 'kabupaten', 'kecamatan', 'label_source', 'level', 'measure_kind', 'origin_name', 'prediction', 'provinsi', 'scenario_id', 'section', 'source', 'source_payload_sha256', 'status', 'subgroup_code', 'subgroup_label', 'unit', 'value']
+{'category_code': 'air_minum', 'level': 'kabupaten', 'attributed_to': 'ID1105', 'origin_name': 'Aceh Timur', 'status': 'available'}
+pred prediction_unavailable

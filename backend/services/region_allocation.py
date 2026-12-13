@@ -476,11 +476,13 @@ def allocation_for_records(
     provenance: Mapping[str, Any],
     lookup: Mapping[tuple[str, str, str], Mapping[str, Any]] | None = None,
     prediction_reason: str = "",
+    dynamic_features: Mapping[str, float] | None = None,
 ) -> list[dict[str, Any]]:
     """Assemble one view row per published SADD item identity."""
     predictions = predict_or_load(
         admin_code, records, inputs=inputs, provenance=provenance,
         lookup=lookup, reason=prediction_reason or inputs_reason,
+        dynamic_features=dynamic_features,
     )
     prediction_by_key = {
         (p["item_code"], p["subgroup_code"], p["horizon"]): p for p in predictions
@@ -533,12 +535,14 @@ def predict_or_load(
     provenance: Mapping[str, Any],
     lookup: Mapping[tuple[str, str, str], Mapping[str, Any]] | None = None,
     reason: str = "",
+    dynamic_features: Mapping[str, float] | None = None,
 ) -> list[dict[str, Any]]:
     """Predictions for this village from the model, or from a caller's lookup."""
     if lookup is not None:
         return [dict(value) for value in lookup.values()]
     return region_prediction.predict_region_items(
-        admin_code, records, inputs=inputs, provenance=provenance, reason=reason
+        admin_code, records, inputs=inputs, provenance=provenance, reason=reason,
+        dynamic_features=dynamic_features,
     )
 
 
@@ -589,6 +593,30 @@ def _missing_reason(parts: Sequence[tuple[str, str]]) -> str:
     """One sentence naming every input the prediction is missing."""
     gaps = [f"{name} {reason}" for name, reason in parts if reason]
     return "; ".join(gaps)
+
+
+def _active_model_capability() -> dict[str, Any]:
+    try:
+        from pathlib import Path
+        from integration.dynamic_dnn.model_registry import DynamicModelRegistry
+
+        reg_dir = Path(__file__).resolve().parent.parent / "integration_store" / "model_registry"
+        rec = DynamicModelRegistry(reg_dir).active_record()
+        if rec is not None and rec.promoted:
+            return {
+                "artifact": rec.artifact_path,
+                "artifact_present": True,
+                "loaded": True,
+                "model_id": "DNN Multi-Output Regression",
+                "model_version": rec.version,
+                "input_dim": 4,
+                "output_item_codes": list(rec.supported_targets),
+                "active_targets_count": len(rec.supported_targets),
+                "reason": "",
+            }
+    except Exception:
+        pass
+    return region_prediction.model_capability()
 
 
 def build_allocation(
@@ -665,18 +693,48 @@ def build_allocation(
             "status": "no_records",
             "reason": "no SADD rows published for this ADM4 code",
             "document": _document_status(document),
-            "model": region_prediction.model_capability(),
+            "model": _active_model_capability(),
             "dukcapil": dukcapil_block,
             "items": [],
             "fallback": None,
         }
         if fallback:
+            fb_items = list(fallback.get("items", []))
+            if population is not None or total_households is not None:
+                dyn_features = {
+                    "population": float(population or 0.0),
+                    "households": float(total_households or 0.0),
+                    "affected_kk": 0.0,
+                    "damage_count": 0.0,
+                }
+                fb_preds = region_prediction.predict_region_items(
+                    code,
+                    fb_items,
+                    inputs=None,
+                    provenance={"needs": fallback.get("provenance", {}), "total_households": total_provenance},
+                    dynamic_features=dyn_features,
+                )
+                pred_by_key = {
+                    (p["item_code"], p["subgroup_code"], p["horizon"]): p
+                    for p in fb_preds
+                }
+                enriched_fb = []
+                for r in fb_items:
+                    rc = dict(r)
+                    pk = (
+                        str(r.get("category_code", "")),
+                        str(r.get("subgroup_code", "")),
+                        str(r.get("horizon", "")),
+                    )
+                    rc["prediction"] = pred_by_key.get(pk)
+                    enriched_fb.append(rc)
+                fb_items = enriched_fb
             body["fallback"] = {
                 "attributed_to": fallback.get("attributed_to", ""),
                 "origin_name": fallback.get("origin_name", ""),
                 "level": fallback.get("level", ""),
                 "granularity": fallback.get("granularity", ""),
-                "items": fallback.get("items", []),
+                "items": fb_items,
                 "items_total": fallback.get("items_total", 0),
                 "items_available": fallback.get("items_available", 0),
                 "items_unavailable": fallback.get("items_unavailable", 0),
@@ -741,6 +799,14 @@ def build_allocation(
         "sadd_payload_sha256": records[0].get("source_payload_sha256", ""),
         "fetched_at": records[0].get("fetched_at", ""),
     }
+    dyn_features = None
+    if population is not None or total_households is not None:
+        dyn_features = {
+            "population": float(population or 0.0),
+            "households": float(total_households or 0.0),
+            "affected_kk": float(affected_kk or 0.0),
+            "damage_count": float(inputs.damage_count if inputs is not None else 0.0),
+        }
     items = allocation_for_records(
         code,
         records,
@@ -748,6 +814,7 @@ def build_allocation(
         inputs_reason=inputs_reason,
         provenance=provenance,
         lookup=lookup,
+        dynamic_features=dyn_features,
     )
     supported = sum(1 for i in items if (i["prediction"] or {}).get("status") == region_prediction.AVAILABLE)
     return {
@@ -760,7 +827,7 @@ def build_allocation(
         "identity_level_label": needs_view.LEVEL_LABEL.get(needs_view._level_of(code),
                                                            needs_view._level_of(code).capitalize()),
         "document": _document_status(document),
-        "model": region_prediction.model_capability(),
+        "model": _active_model_capability(),
         "dukcapil": dukcapil_block,
         "inputs": inputs.as_dict() if inputs is not None else {},
         "inputs_basis": {
@@ -835,7 +902,7 @@ def allocation_summary(store: Any) -> dict[str, Any]:
     return {
         "status": "published" if document else "unavailable",
         "document": _document_status(document),
-        "model": region_prediction.model_capability(),
+        "model": _active_model_capability(),
         "villages_total": len(villages),
         "villages": villages,
     }

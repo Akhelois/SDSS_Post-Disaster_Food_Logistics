@@ -712,6 +712,12 @@ def fallback_for(
         except Exception:
             pass
     resolved = hierarchy if hierarchy is not None else _hierarchy_index(store)
+    seen_keys: set[tuple[str, str, str]] = set()
+    merged_records: list[dict[str, Any]] = []
+    primary_ancestor = ""
+    primary_level = ""
+    primary_name = ""
+    primary_granularity = ""
     for ancestor in fallback_chain(code):
         level = _level_of(ancestor)
         if not level:
@@ -720,19 +726,39 @@ def fallback_for(
         if not records:
             continue
         name = resolved.name(ancestor) if resolved is not None else ""
+        if not primary_ancestor:
+            primary_ancestor = ancestor
+            primary_level = level
+            primary_name = name
+            primary_granularity = records[0].get("granularity", "")
+        for rec in records:
+            key = (
+                str(rec.get("category_code", "")),
+                str(rec.get("subgroup_code", "")),
+                str(rec.get("section", "")),
+            )
+            if key in seen_keys:
+                continue
+            seen_keys.add(key)
+            stamped = dict(rec)
+            stamped["level"] = level
+            stamped["origin_name"] = name
+            stamped["attributed_to"] = ancestor
+            merged_records.append(stamped)
+    if merged_records:
         return {
             "fallback": True,
             "requested_code": code,
-            "attributed_to": ancestor,
-            "level": level,
-            "granularity": records[0].get("granularity", ""),
-            "origin_name": name,
-            "items": records,
-            "items_total": len(records),
-            "items_available": sum(1 for r in records if r["status"] == AVAILABLE),
-            "items_unavailable": sum(1 for r in records if r["status"] == UNAVAILABLE),
-            "period": _period_summary(records),
-            "provenance": _provenance_summary(records),
+            "attributed_to": primary_ancestor,
+            "level": primary_level,
+            "granularity": primary_granularity,
+            "origin_name": primary_name,
+            "items": merged_records,
+            "items_total": len(merged_records),
+            "items_available": sum(1 for r in merged_records if r["status"] == AVAILABLE),
+            "items_unavailable": sum(1 for r in merged_records if r["status"] == UNAVAILABLE),
+            "period": _period_summary(merged_records),
+            "provenance": _provenance_summary(merged_records),
             "note": (
                 "nearest coarser region with published rows; shown at its own "
                 "level, never copied down to the requested village"

@@ -82,21 +82,30 @@ function PredictionCell({ prediction }) {
     return <em className="da-missing">tidak tersedia</em>;
   }
   if (prediction.status !== 'available') {
+    const catLabel = prediction.prediction_category === 'menunggu_data_pelatihan'
+      ? 'Menunggu data pelatihan'
+      : prediction.prediction_category === 'menunggu_validasi_model'
+        ? 'Menunggu validasi model'
+        : prediction.prediction_category === 'belum_didukung_model'
+          ? 'Belum didukung model'
+          : (prediction.prediction_category === 'input_belum_tersedia' || prediction.prediction_category === 'input_missing')
+            ? 'Input belum tersedia'
+            : (prediction.prediction_category === 'inference_gagal' || prediction.prediction_category === 'inference_failed')
+              ? 'Inference gagal'
+              : prediction.prediction_category === 'model_not_found'
+                ? 'Model tidak ditemukan'
+                : prediction.prediction_category === 'target_not_registered'
+                  ? 'Target belum terdaftar'
+                  : (PRED_STATUS_TEXT[prediction.status] || prediction.status);
     return (
       <div className="da-pred-unavailable" title={prediction.reason || ''}>
-        <em className="da-missing">{PRED_STATUS_TEXT[prediction.status] || prediction.status}</em>
-        {prediction.reason && <span className="da-pred-reason">{prediction.reason}</span>}
+        <em className="da-missing">{catLabel}</em>
       </div>
     );
   }
   return (
     <div className="da-pred">
       <Quantity value={prediction.predicted_quantity} unit={prediction.unit} status="available" />
-      {prediction.conversion_rule && (
-        <span className="da-pred-rule" title="Model keluaran total-kejadian, dikonversi linear terhadap horizon baris SADD">
-          ×{prediction.conversion_rule === 'linear_daily' ? 'd/hari' : prediction.conversion_rule}
-        </span>
-      )}
     </div>
   );
 }
@@ -138,7 +147,9 @@ function SourceFoot({ data, error }) {
       </div>
       <div className="da-source-row">
         <span>
-          {model.model_id || 'model'} · {model.loaded ? `${model.output_item_codes.length} keluaran` : 'artefak tidak dimuat'}
+          {model.model_id || 'model'}
+          {model.model_version ? ` (${model.model_version})` : ''} ·{' '}
+          {model.loaded ? `${model.active_targets_count || (model.output_item_codes || []).length} target aktif` : 'artefak tidak dimuat'}
           {inputs.affected_kk ? ` · input KK terdampak ${formatQty(inputs.affected_kk)}` : ''}
           {inputs.total_population ? ` · populasi ${formatQty(inputs.total_population)}` : ''}
         </span>
@@ -220,18 +231,30 @@ function BasisBlock({ basis, dukcapil }) {
   );
 }
 
-function FallbackTable({ block }) {
+function FallbackTable({ block, desaName }) {
   if (!block || !Array.isArray(block.items) || block.items.length === 0) return null;
   const levelLabel = block.level_label || LEVEL_LABEL[block.level] || block.level || '—';
   const originName = block.origin_name || block.attributed_to || '—';
-  const rows = block.items.filter((r) => r.measure_kind === 'calculator_estimate' || r.section === 'estimasi');
-  const displayRows = rows.length > 0 ? rows : block.items;
+  const byCombo = new Map();
+  for (const r of block.items) {
+    const key = `${r.category_code || ''}::${r.subgroup_code || ''}`;
+    const isEst = r.measure_kind === 'calculator_estimate' || r.section === 'estimasi';
+    if (!byCombo.has(key) || isEst) {
+      byCombo.set(key, r);
+    }
+  }
+  const displayRows = Array.from(byCombo.values());
 
   return (
     <div className="da-fallback">
       <div className="da-fallback-note">
         Data SADD tingkat desa belum tersedia. Menampilkan <strong>Data SADD {levelLabel} — {originName}</strong>{' '}
         (<code>{block.attributed_to}</code>) sebagai referensi induk, bukan data desa ini.
+        {desaName && (
+          <div style={{ marginTop: 4 }}>
+            Referensi: SADD {levelLabel} {originName} ({block.attributed_to}) | Prediksi: Dynamic DNN untuk Desa {desaName}
+          </div>
+        )}
       </div>
       <table className="da-table da-table-fallback">
         <thead>
@@ -239,6 +262,7 @@ function FallbackTable({ block }) {
             <th>Komoditas</th>
             <th>Subgroup / Periode</th>
             <th className="da-col-estimasi">Nilai SADD ({levelLabel})</th>
+            <th className="da-col-prediction">Prediksi SDSS (Desa)</th>
             <th>Sumber</th>
           </tr>
         </thead>
@@ -248,6 +272,8 @@ function FallbackTable({ block }) {
             const subgroup = record.subgroup_label || humanizeSlug(record.subgroup_code);
             const unit = record.item_unit || record.calc_unit || record.unit || '';
             const horizonText = formatHorizon(record.horizon, record.horizon_days, record.period_label || record.horizon_label);
+            const rowLevelLabel = record.level_label || LEVEL_LABEL[record.level || record.admin_level] || levelLabel;
+            const rowOrigin = record.origin_name || record.admin_name || '';
             return (
               <tr key={`fb-${idx}-${record.category_code}-${record.subgroup_code}`} className="da-row">
                 <td>
@@ -258,11 +284,16 @@ function FallbackTable({ block }) {
                   <span className="da-horizon">{horizonText}</span>
                 </td>
                 <td className="da-col-estimasi">
-                  <Quantity value={record.value ?? record.item_value} unit={unit} status={record.status || 'available'} hideZero />
+                  <Quantity value={record.value ?? record.item_value} unit={unit} status={record.status || 'available'} />
+                </td>
+                <td className="da-col-prediction">
+                  <PredictionCell prediction={record.prediction} />
                 </td>
                 <td className="da-identity">
-                  <span className="da-sadd-badge da-sadd-fallback">{levelLabel}</span>
-                  <span className="da-horizon">{SADD_SOURCE_LABEL[record.source] || record.source || 'SADD'}</span>
+                  <span className="da-sadd-badge da-sadd-fallback">{rowLevelLabel}</span>
+                  <span className="da-horizon">
+                    {rowOrigin ? `${rowOrigin} — ` : ''}{SADD_SOURCE_LABEL[record.source] || record.source || 'SADD'}
+                  </span>
                 </td>
               </tr>
             );
@@ -351,7 +382,7 @@ export default function DetailAlokasi({ zone }) {
             <BasisBlock basis={data?.inputs_basis} dukcapil={data?.dukcapil} />
           </div>
           <div className="da-body-scroll">
-            <FallbackTable block={fallbackBlock} />
+            <FallbackTable block={fallbackBlock} desaName={zone?.desa || adm4} />
           </div>
           <div className="da-foot">
             <SourceFoot data={data} />

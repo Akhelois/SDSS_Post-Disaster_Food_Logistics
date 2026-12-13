@@ -10,6 +10,8 @@
   gap: 8px;
   padding: 10px;
   min-width: 0;
+  max-height: min(62vh, 520px);
+  overflow: hidden;
 }
 
 .da-sticky-top {
@@ -43,8 +45,10 @@
 
 .da-body-scroll {
   flex: 1 1 auto;
+  min-height: 180px;
   overflow-x: auto;
-  overflow-y: visible;
+  overflow-y: auto;
+  overscroll-behavior: contain;
   scrollbar-gutter: stable;
   scrollbar-width: thin;
   border: 1px solid var(--bord);
@@ -154,7 +158,7 @@
   font-weight: 700;
   letter-spacing: .3px;
   text-transform: uppercase;
-  padding: 6px 6px;
+  padding: 7px 8px;
   border-bottom: 1px solid var(--bord);
   background: var(--surf2);
   color: var(--ts);

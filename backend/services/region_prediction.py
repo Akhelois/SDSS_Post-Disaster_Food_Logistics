@@ -454,6 +454,7 @@ def predict_region_items(
     inputs: Inputs | None,
     provenance: Mapping[str, Any] | None = None,
     reason: str = "",
+    dynamic_features: Mapping[str, float] | None = None,
 ) -> list[dict[str, Any]]:
     """One prediction per (item, subgroup, horizon) row published for a village.
 
@@ -466,19 +467,119 @@ def predict_region_items(
     code = admin_code(admin_code_value)
     prov = dict(provenance or {})
 
+    from pathlib import Path
+    from integration.dynamic_dnn.model_registry import DynamicModelRegistry
+    from integration.dynamic_dnn.pipeline import infer_dynamic_batch
+    from integration.dynamic_dnn.target_registry import TargetRegistry, build_target_id
+
+    store_root = Path(__file__).resolve().parent.parent / "integration_store"
+    reg_dir = store_root / "model_registry"
+    mreg = DynamicModelRegistry(reg_dir)
+    active_rec = mreg.active_record()
+
+    if active_rec is not None and active_rec.promoted and dynamic_features is not None:
+        feat_vec = [
+            float(dynamic_features.get("population") or 0.0),
+            float(dynamic_features.get("households") or 0.0),
+            float(dynamic_features.get("affected_kk") or 0.0),
+            float(dynamic_features.get("damage_count") or 0.0),
+        ]
+        row_tids = []
+        for record in records:
+            cat = str(record.get("category_code", "") or "")
+            sub = str(record.get("subgroup_code", "") or "")
+            sec = str(record.get("section", "") or "")
+            hor = str(record.get("horizon", "") or "")
+            unit = str(record.get("calc_unit") or record.get("item_unit") or record.get("unit") or "")
+            row_tids.append(build_target_id(cat, sub, sec, hor, unit))
+        if all(mreg.supports_target(tid) for tid in row_tids):
+            try:
+                batch_preds = infer_dynamic_batch(store_root, row_tids, feat_vec)
+                dyn_out: list[dict[str, Any]] = []
+                for record, tid in zip(records, row_tids):
+                    qty = batch_preds.get(tid)
+                    if qty is not None:
+                        import math
+                        raw_qty = max(0.0, float(qty))
+                        ceil_qty = int(math.ceil(raw_qty)) if raw_qty > 0.0 else 0
+                        rec = _record(
+                            code=code,
+                            source_record=record,
+                            quantity=ceil_qty,
+                            conversion="multi_output_regression",
+                            inputs=None,
+                            provenance=prov,
+                            reason="",
+                        )
+                        rec["raw_predicted_quantity"] = round(raw_qty, 4)
+                        rec["model_id"] = "DNN Multi-Output Regression"
+                        rec["model_version"] = active_rec.version
+                        rec["model_artifact"] = active_rec.artifact_path
+                        rec["target_id"] = tid
+                        rec["prediction_category"] = "prediction_available"
+                        dyn_out.append(rec)
+                if len(dyn_out) == len(records):
+                    return dyn_out
+            except Exception as exc:
+                err_out: list[dict[str, Any]] = []
+                for record in records:
+                    rec = _record(
+                        code=code,
+                        source_record=record,
+                        quantity=None,
+                        conversion="",
+                        inputs=None,
+                        provenance=prov,
+                        reason=f"Inference gagal: {exc}",
+                    )
+                    rec["prediction_category"] = "inference_failed"
+                    err_out.append(rec)
+                return err_out
+
     if inputs is None:
-        return [
-            _record(
+        from pathlib import Path
+        from integration.dynamic_dnn.model_registry import DynamicModelRegistry
+        from integration.dynamic_dnn.target_registry import TargetRegistry, build_target_id
+
+        reg_dir = Path(__file__).resolve().parent.parent / "integration_store" / "model_registry"
+        treg = TargetRegistry(reg_dir / "target_registry.json")
+        mreg = DynamicModelRegistry(reg_dir)
+
+        out_rows = []
+        for record in records:
+            cat = str(record.get("category_code", "") or "")
+            sub = str(record.get("subgroup_code", "") or "")
+            sec = str(record.get("section", "") or "")
+            hor = str(record.get("horizon", "") or "")
+            unit = str(record.get("calc_unit") or record.get("item_unit") or record.get("unit") or "")
+            tid = build_target_id(cat, sub, sec, hor, unit)
+            supported, _ = capability_for(cat, unit)
+            if mreg.supports_target(tid) or supported:
+                row_reason = reason or "Input belum tersedia: KK terdampak / kerusakan bangunan belum tersedia"
+                pred_cat = "input_belum_tersedia"
+            else:
+                entry = treg.get(tid)
+                if entry and entry.status == "trained":
+                    row_reason = entry.reason or "Menunggu validasi model"
+                    pred_cat = "menunggu_validasi_model"
+                elif entry:
+                    row_reason = entry.reason or "Menunggu data pelatihan"
+                    pred_cat = "menunggu_data_pelatihan"
+                else:
+                    row_reason = "Menunggu data pelatihan dan pendaftaran target SADD"
+                    pred_cat = "menunggu_data_pelatihan"
+            rec = _record(
                 code=code,
                 source_record=record,
                 quantity=None,
                 conversion="",
                 inputs=None,
                 provenance=prov,
-                reason=reason or "model inputs unavailable for this village",
+                reason=row_reason,
             )
-            for record in records
-        ]
+            rec["prediction_category"] = pred_cat
+            out_rows.append(rec)
+        return out_rows
 
     # The SADD rows for a village repeat the same (item, subgroup, horizon) for
     # both sections. Predict once per distinct identity so estimasi and bencana

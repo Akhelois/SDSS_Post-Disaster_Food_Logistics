@@ -7,6 +7,7 @@ import DeckMap from './components/DeckMap';
 import LoadingSkeleton from './components/LoadingSkeleton';
 import EmergencyLoadingScreen from './components/EmergencyLoadingScreen';
 import DetailAlokasi from './components/DetailAlokasi';
+import DashboardSummary from './components/DashboardSummary';
 
 import {
   TbMap2,
@@ -245,7 +246,7 @@ export default function App() {
   const [sortOrder, setSortOrder] = useState('desc');
   const [currentPage, setCurrentPage] = useState(1);
   const [pageSize, setPageSize] = useState(10);
-  const [leftSidebarWidth, setLeftSidebarWidth] = useState(280);
+  const [leftSidebarWidth, setLeftSidebarWidth] = useState(360);
   const [rightSidebarWidth, setRightSidebarWidth] = useState(300);
   const [resizingSide, setResizingSide] = useState(null);
 
@@ -952,7 +953,7 @@ export default function App() {
             onClick={() => setActiveNav('model')}
           >
             <TbChartDots3 />
-            <span>Audit Model AI</span>
+            <span>Audit Model</span>
           </button>
         </nav>
 
@@ -1053,9 +1054,19 @@ export default function App() {
                       <span className="telemetry-foot-label">Item Pangan &amp; Hunian (Perka No. 7/2008)</span>
                     </div>
                   </div>
-                  <div className="telemetry-foot" style={{ flexBasis: '100%', marginTop: '6px' }}>
-                    <span className="telemetry-foot-label" style={{ whiteSpace: 'normal' }}>
-                      Catatan konsistensi sumber: * = estimasi KK × {AVG_KK_SIZE} jiwa dari jumlah KK terdampak; bukan data WorldPop. WorldPop hanya ditampilkan untuk desa yang nilainya tercatat di cache WorldPop. Populasi tidak tersedia ditampilkan apa adanya, bukan nol.
+                  <div
+                    className="telemetry-foot"
+                    title={`WorldPop 100m: ${formatInt(populationBreakdown.worldpop)} jiwa · Dukcapil: ${formatInt(populationBreakdown.dukcapil)} jiwa · Estimasi KK terdampak (× ${AVG_KK_SIZE} jiwa): ${formatInt(populationBreakdown.estimate)} jiwa. Data tidak tersedia ditampilkan apa adanya, bukan nol.`}
+                    style={{ flexBasis: '100%', padding: '3px 14px', borderTop: '1px solid var(--bord)' }}
+                  >
+                    <span className="telemetry-foot-label">
+                      {populationBreakdown.count === 0
+                        ? 'Sumber populasi: data tidak tersedia.'
+                        : populationBreakdown.worldpop > 0 && populationBreakdown.estimate > 0
+                          ? `Sumber populasi: ${formatInt(populationBreakdown.worldpop)} jiwa WorldPop 100m + ${formatInt(populationBreakdown.estimate)} jiwa estimasi KK terdampak (× ${AVG_KK_SIZE} jiwa).`
+                          : populationBreakdown.worldpop > 0
+                            ? `Sumber populasi: ${formatInt(populationBreakdown.worldpop)} jiwa WorldPop 100m.`
+                            : `Sumber populasi: estimasi KK terdampak × ${AVG_KK_SIZE} jiwa (bukan data WorldPop).`}
                     </span>
                   </div>
                 </div>
@@ -1766,7 +1777,7 @@ export default function App() {
                             <div className="panel-header-row">
                               <div>
                                 <span className="panel-box-title">
-                                  {isLocalAudit ? 'Audit Model AI (Lokal)' : 'Audit Performa Model AI'}
+                                  {isLocalAudit ? 'Audit Model' : 'Audit Performa Model'}
                                 </span>
                                 {isLocalAudit ? (
                                   <span className="audit-zone-subtitle">Desa {localAuditData.zName}</span>
@@ -1829,7 +1840,7 @@ export default function App() {
                               >
                                 <span className="audit-switcher-title">Alokasi Logistik</span>
                                 <span className="audit-switcher-sub">
-                                  {isLocalAudit ? 'DNN · Alokasi Desa' : 'DNN Item · Regresi'}
+                                  {isLocalAudit ? 'Alokasi Desa' : 'Alokasi Logistik'}
                                 </span>
                               </button>
                             </div>
@@ -2220,7 +2231,7 @@ export default function App() {
                               onClick={() => setActiveNav('model')}
                             >
                               <TbChartDots3 />
-                              <span>Buka Komparasi Lengkap di Evaluasi Model AI</span>
+                              <span>Buka Komparasi Lengkap di Evaluasi Model</span>
                             </button>
                           </div>
 
@@ -2472,7 +2483,7 @@ export default function App() {
                           </th>
                           <th style={{ width: '110px' }}>Minyak (L)</th>
                           <th style={{ width: '110px' }}>Mie (pcs)</th>
-                          <th style={{ width: '110px' }}>Matras</th>
+                          <th style={{ width: '110px' }}>Matras (unit)</th>
                           <th onClick={() => handleSort('priority_score')} style={{ width: '100px', cursor: 'pointer' }}>
                             Skor{getSortIndicator('priority_score')}
                           </th>

@@ -1,0 +1,6 @@
+[WorldPop] Cache loaded: 8 desa
+patched? tests.test_phase2y_dynamic_allocation <function Phase2YCase.stub_inference.<locals>.<lambda> at 0x000001E255D14C10>
+calls 1
+status available reason 
+category None
+inputs {'damage_count': 50.0, 'affected_kk': 10.0, 'total_population': 300.0, 'disaster_type': 'Banjir', 'severity_level': 3.0, 'emergency_duration': 10.0, 'vulnerability_idx': 0.5}
