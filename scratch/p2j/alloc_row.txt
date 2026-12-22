@@ -1,0 +1,147 @@
+[WorldPop] Cache loaded: 8 desa
+published items 107
+[
+ {
+  "identity": {
+   "admin_code": "ID1102011004",
+   "item_code": "air_minum",
+   "item_name": "Air Minum",
+   "recipient_group": "Umum",
+   "subgroup_code": "umum",
+   "unit": "Liter",
+   "horizon": "need_7d",
+   "horizon_days": 7
+  },
+  "period": {
+   "horizon": "need_7d",
+   "days": 7,
+   "label": "7 hari"
+  },
+  "estimasi": {
+   "admin_code": "ID1102011004",
+   "item_label": "Air Minum",
+   "category_code": "air_minum",
+   "subgroup_label": "Umum",
+   "subgroup_code": "umum",
+   "section": "estimasi",
+   "horizon": "need_7d",
+   "horizon_days": 7,
+   "unit": "calc_unit",
+   "item_unit": "Liter",
+   "calc_unit": "liter",
+   "value": 49280.0,
+   "status": "available",
+   "reason": null,
+   "published_values": [
+    49280.0
+   ],
+   "measure_kind": "calculator_estimate",
+   "source": "inalogpal_sadd",
+   "provenance": {
+    "source": "inalogpal_sadd",
+    "measure_kind": "calculator_estimate",
+    "label_source": "",
+    "source_payload_sha256": "3ea949609d321b665cc698bf007c06cbe4dd5cedf32880511a3cf310aa960fc6",
+    "access_mode": "manual_export",
+    "fetched_at": "2026-12-04T04:21:20Z",
+    "calculator_version": ""
+   },
+   "horizon_label": "7 hari",
+   "level": "desa"
+  },
+  "data_real": {
+   "admin_code": "ID1102011004",
+   "item_label": "Air Minum",
+   "category_code": "air_minum",
+   "subgroup_label": "Umum",
+   "subgroup_code": "umum",
+   "section": "bencana",
+   "horizon": "need_7d",
+   "horizon_days": 7,
+   "unit": "calc_unit",
+   "item_unit": "Liter",
+   "calc_unit": "liter",
+   "value": 0.0,
+   "status": "available",
+   "reason": null,
+   "published_values": [
+    0.0
+   ],
+   "measure_kind": "reported_need",
+   "source": "inalogpal_sadd",
+   "provenance": {
+    "source": "inalogpal_sadd",
+    "measure_kind": "reported_need",
+    "label_source": "",
+    "source_payload_sha256": "3ea949609d321b665cc698bf007c06cbe4dd5cedf32880511a3cf310aa960fc6",
+    "access_mode": "manual_export",
+    "fetched_at": "2026-12-04T04:21:20Z",
+    "calculator_version": ""
+   },
+   "horizon_label": "7 hari",
+   "level": "desa"
+  },
+  "prediction": {
+   "admin_code": "ID1102011004",
+   "item_code": "air_minum",
+   "item_name": "Air Minum",
+   "recipient_group": "Umum",
+   "subgroup_code": "umum",
+   "unit": "Liter",
+   "horizon": "need_7d",
+   "predicted_quantity": 233.0,
+   "status": "available",
+   "reason": "",
+   "conversion_rule": "multi_output_regression",
+   "model_id": "DNN Multi-Output Regression",
+   "model_version": "v20261209_060357",
+   "prediction_timestamp": "2026-12-18T14:00:11+07:00",
+   "scenario": {},
+   "inputs": {
+    "population": 439.2,
+    "households": 0.0,
+    "affected_kk": 0.0,
+    "damage_count": 0.0
+   },
+   "source_data_provenance": {
+    "needs": {
+     "published": true,
+     "dataset": "fact_needs",
+     "batch_id": "20261204T115845-84ec32",
+     "payload_sha256": "d7fee15e9869260f691cd512d724fe06c7a7e2ab70f026b9edadddbaad890023",
+     "document_sha256": "4bb811f814a3af166861a180abc1dd6782a678ee66b594d54a091191d607f5c7",
+     "published_at": "2026-12-04T11:58:54+07:00",
+     "dataset_version": "SADD-HTTP-COARSE-7a01eb60cdc6",
+     "rows": 122762
+    },
+    "population": {
+     "status": "published",
+     "year": "2025",
+     "release": "R2025A_100m",
+     "source": "worldpop",
+     "unit": "people",
+     "retrieved_at_utc": "2026-11-30T10:13:00+00:00",
+     "derivation": "",
+     "population_status": "estimated"
+    },
+    "impact_document": {
+     "status": "unavailable",
+     "reason": "fact_impact not published"
+    },
+    "affected_households": {
+     "status": "unavailable",
+     "reason": "no adopted disaster-impact record supplied",
+     "source": "impact"
+    },
+    "affected_people": {
+     "status": "published",
+     "rule": "umum",
+     "measure": "people",
+     "row_baseline": 352.0,
+     "note": "SADD 'Umum' affected-population baseline (jiwa)"
+    },
+    "damage_count": {
+     "status": "unavailable",
+     "reason": "no verified building-damage record supplied",
+     "source": "verified"
+

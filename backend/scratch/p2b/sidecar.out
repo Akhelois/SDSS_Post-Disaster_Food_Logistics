@@ -1,0 +1,5 @@
+records: 12293
+status: {'SINGLE_ADM4_SPATIAL_MATCH': 12273, 'OUTSIDE_BOUNDARY': 20}
+collisions: 0
+boundary sha256: d417430ad925675fb55cee8721e50bfb470671054b6af1244eb3866639bd909a
+written: scratch/p2b/spatial_provenance.json 5057920 bytes

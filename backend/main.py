@@ -8,6 +8,7 @@ from shapely.ops import unary_union
 import os
 import threading
 import time
+import math
 from datetime import datetime
 
 from config import LOGISTIK_PER_KK, OUTPUT_GEOJSON
@@ -718,26 +719,49 @@ def get_dashboard_data():
 
     from services.itemized_logistics import predict_itemized_logistics_batch
     batch_records = []
-    for z in rz_data:
+    batch_zone_indices = []
+    for zone_index, z in enumerate(rz_data):
         sc = z.get('sim_count', z.get('count', 1))
         pop = z.get('population', sc * 4)
         elapsed = z.get('elapsed_hours', 0)
+
+        try:
+            damage_count_value = float(sc)
+            population_value = float(pop)
+            usable_prediction_inputs = (
+                math.isfinite(damage_count_value)
+                and damage_count_value >= 0
+                and math.isfinite(population_value)
+                and population_value > 0
+            )
+        except (TypeError, ValueError):
+            usable_prediction_inputs = False
+
+        if not usable_prediction_inputs:
+            z['itemized_logistics'] = {
+                'status': 'prediction_unavailable',
+                'reason': 'positive population input unavailable',
+            }
+            continue
+
         severity = 4 if z.get('has_bmkg') else (3 if z.get('has_petabencana') else 2)
-        duration = max(3, min(30, int(7 + (sc / 10))))
-        vuln = min(1.0, 0.3 + (sc / 200.0) + (0.1 if elapsed > 48 else 0))
+        duration = max(3, min(30, int(7 + (damage_count_value / 10))))
+        vuln = min(1.0, 0.3 + (damage_count_value / 200.0) + (0.1 if elapsed > 48 else 0))
         batch_records.append({
-            'damage_count': sc,
-            'affected_kk': sc,
-            'total_population': pop,
+            'admin_code': z.get('adm4_code') or z.get('adm4') or '',
+            'damage_count': damage_count_value,
+            'affected_kk': damage_count_value,
+            'total_population': population_value,
             'disaster_type': z.get('disaster_type', 'Bencana Alam'),
             'severity_level': severity,
             'emergency_duration': duration,
             'vulnerability_idx': round(vuln, 3)
         })
+        batch_zone_indices.append(zone_index)
 
     batch_preds = predict_itemized_logistics_batch(batch_records)
-    for z, pred in zip(rz_data, batch_preds):
-        z['itemized_logistics'] = pred
+    for zone_index, pred in zip(batch_zone_indices, batch_preds):
+        rz_data[zone_index]['itemized_logistics'] = pred
 
     disaster_types = list(set(r['disaster_type'] for r in rz_data if 'disaster_type' in r))
     disaster_summary = ', '.join(sorted(disaster_types)) if disaster_types else 'Bencana Alam'

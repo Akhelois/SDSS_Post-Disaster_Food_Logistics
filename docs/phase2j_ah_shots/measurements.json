@@ -1,0 +1,1196 @@
+{
+ "desktop": {
+  "Lubuk_Buaya": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 203
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 107
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 186
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 1358,
+      "sw": 1358
+     },
+     {
+      "cw": 1358,
+      "sw": 1358
+     }
+    ],
+    "doc": {
+     "sw": 1440,
+     "cw": 1440
+    },
+    "rootScroll": {
+     "sw": 1378,
+     "cw": 1378
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4Lubuk BuayaADM4ID1371110021Koto Tangah \u00b7 Kota Padang \u00b7 Sumatera BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.0%Scene ditemukan286SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2023-08-21GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLE07_L2SP_128060_20230821_02_T2Landsat Collection 2 Level-22023-08-210.030 m128S2A_MSIL2A_20220329T032541_R018_T47MPV_20240522T155340Sentinel-2 L2A2022-03-290.410 m47MPVS2A_MSIL2A_20220329T032541_R018_T47MPV_20220329T142911Sentinel-2 L2A2022-03-290.410 m47MPVLC08_L2SP_127061_20241029_02_T1Landsat Collection 2 Level-22024-10-292.630 m1273 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation21.507terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Sumatera Barat (ID13)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 1440,
+     "cw": 1440
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "Lubuk BuayaADM4ID1371110021Koto Tangah \u00b7 Kota Padang \u00b7 Sumatera BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra286 scene \u00b7 awan 0.0%Akusisi2023-08-21 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Senyiur": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 203
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 107
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 186
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 1358,
+      "sw": 1358
+     },
+     {
+      "cw": 1358,
+      "sw": 1358
+     }
+    ],
+    "doc": {
+     "sw": 1440,
+     "cw": 1440
+    },
+    "rootScroll": {
+     "sw": 1378,
+     "cw": 1378
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4SenyiurADM4ID5203010011Keruak \u00b7 Lombok Timur \u00b7 Nusa Tenggara BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.0%Scene ditemukan546SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2023-06-19GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLE07_L2SP_116066_20230619_02_T1Landsat Collection 2 Level-22023-06-190.030 m116LE07_L2SP_116066_20231017_02_T1Landsat Collection 2 Level-22023-10-171.030 m116S2A_MSIL2A_20230830T021541_R003_T50LMR_20240912T052017Sentinel-2 L2A2023-08-301.110 m50LMRS2A_MSIL2A_20230830T021541_R003_T50LMR_20230830T081341Sentinel-2 L2A2023-08-301.710 m50LMR3 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation4.009terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Nusa Tenggara Barat (ID52)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 1440,
+     "cw": 1440
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "SenyiurADM4ID5203010011Keruak \u00b7 Lombok Timur \u00b7 Nusa Tenggara BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra546 scene \u00b7 awan 0.0%Akusisi2023-06-19 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Waesala": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 203
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 107
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 186
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 1358,
+      "sw": 1358
+     },
+     {
+      "cw": 1358,
+      "sw": 1358
+     }
+    ],
+    "doc": {
+     "sw": 1440,
+     "cw": 1440
+    },
+    "rootScroll": {
+     "sw": 1378,
+     "cw": 1378
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4WaesalaADM4ID8106010010Huamual Belakang \u00b7 Seram Bagian Barat \u00b7 MalukuResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.6%Scene ditemukan421SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2022-07-14GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLC09_L2SP_109063_20220714_02_T2Landsat Collection 2 Level-22022-07-140.630 m109S2A_MSIL2A_20231007T015621_R117_T52MCB_20231007T071928Sentinel-2 L2A2023-10-071.710 m52MCBS2A_MSIL2A_20231027T015621_R117_T52MCB_20240830T185340Sentinel-2 L2A2023-10-271.910 m52MCBS2A_MSIL2A_20231116T015621_R117_T52MCB_20240902T192652Sentinel-2 L2A2023-11-162.210 m52MCB3 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation9.263terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Maluku (ID81)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 1440,
+     "cw": 1440
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "WaesalaADM4ID8106010010Huamual Belakang \u00b7 Seram Bagian Barat \u00b7 MalukuResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra421 scene \u00b7 awan 0.6%Akusisi2022-07-14 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Gebang_Raya": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 203
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 107
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 186
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 1358,
+      "sw": 1358
+     },
+     {
+      "cw": 1358,
+      "sw": 1358
+     }
+    ],
+    "doc": {
+     "sw": 1440,
+     "cw": 1440
+    },
+    "rootScroll": {
+     "sw": 1378,
+     "cw": 1378
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4Gebang RayaADM4ID3671042002Periuk \u00b7 Kota Tangerang \u00b7 BantenResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.3%Scene ditemukan480SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2024-08-31GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLC09_L2SP_122064_20240831_02_T1Landsat Collection 2 Level-22024-08-310.330 m122LC08_L2SP_122065_20230906_02_T1Landsat Collection 2 Level-22023-09-060.430 m122LC08_L2SP_122065_20230720_02_T1Landsat Collection 2 Level-22023-07-200.730 m122S2B_MSIL2A_20250826T025529_R032_T48MXU_20250826T063629Sentinel-2 L2A2025-08-260.710 m48MXU3 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation34.624terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Banten (ID36)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": null
+  },
+  "Loli_Saluran": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 100
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 203
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "5 \u00b7 Hasil Prediksi",
+      "gap": 6,
+      "h": 184
+     },
+     {
+      "title": "6 \u00b7 Distribusi Probabilitas",
+      "gap": 6,
+      "h": 64
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 614
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 117
+     }
+    ],
+    "bars": [
+     {
+      "label": "MAE",
+      "value": "170.209"
+     },
+     {
+      "label": "RMSE",
+      "value": "170.209"
+     },
+     {
+      "label": "|Bias|",
+      "value": "170.209"
+     },
+     {
+      "label": "Prediksi nol",
+      "value": "0"
+     }
+    ],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 1358,
+      "sw": 1358
+     },
+     {
+      "cw": 1358,
+      "sw": 1358
+     },
+     {
+      "cw": 1358,
+      "sw": 1358
+     }
+    ],
+    "doc": {
+     "sw": 1440,
+     "cw": 1440
+    },
+    "rootScroll": {
+     "sw": 1378,
+     "cw": 1378
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4Loli SaluranADM4ID7205080031Banawa \u00b7 Donggala \u00b7 Sulawesi TengahResNet50-UNetPrediksi tersedia (training split)DNNDibandingkan dengan SADD_REFERENCESADDSADD desaxbd_damage_experiment (compact_unet_6ch) \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiPrediksi kerusakan dari model tervalidasi (test Dice 0.41) pada pasangan pre/post xBD yang benar-benar ada. Akurasi tingkat desa belum dihitung: ground truth per desa tidak tersedia.Modelxbd_damage_experiment (compact_unet_6ch) (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiDijalankanMask diproduksiYa2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.0%Scene ditemukan636SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2024-01-05GeoreferensiTerverifikasi (WGS84)SceneSumberAkuisisiCloud %ResolusiTileLE07_L2SP_114060_20240105_02_T2Landsat Collection 2 Level-22024-01-050.030 m114S2B_MSIL2A_20240727T022329_R103_T50MQE_20240727T042508Sentinel-2 L2A2024-07-270.910 m50MQES2A_MSIL2A_20231105T022331_R103_T50MQE_20241017T103927Sentinel-2 L2A2023-11-051.310 m50MQES2B_MSIL2A_20230424T022329_R103_T50MQE_20240831T111058Sentinel-2 L2A2023-04-242.910 m50MQE3 \u00b7 Validitas ModelvalidModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postPasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.4 \u00b7 Ground Truth dan AkurasiMasker referensi tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungReferensimasker xBD held-out test splitMetrik tidak ditampilkan: masker referensi ada, tetapi model belum lolos validasi, sehingga angka bukan akurasi..5 \u00b7 Hasil PrediksiLuas prediksi1.738,3 m\u00b2Piksel prediksi436Scene dipakai4Modelxbd_damage_experiment (compact_unet_6ch) \u00b7 lolos validasiGeoreferensiTerverifikasi (WGS84)palu-tsunami_000000000 m\u00b2p\u0304 0.004palu-tsunami_00000001940,9 m\u00b2p\u0304 0.009palu-tsunami_00000090797,4 m\u00b2p\u0304 0.010palu-tsunami_000000920 m\u00b2p\u0304 0.004Akurasi tingkat desa belum dihitung: luas ini hasil inferensi, bukan angka akurasi. Model dievaluasi pada test split independen (Dice 0,41).6 \u00b7 Distribusi Probabilitast=0.5Mean0.0066Min\u2014Max\u2014Median\u2014Std. deviasi\u2014Piksel \u2265 0.5\u2014DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikDibandingkan dengan SADD_REFERENCEModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia1 barisPasangan sebanding1 barisGround truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation1.841terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingaffected households no adopted disaster-impact record supplied; damaged buildings no verified building-damage record suppliedPerbandingan dua estimasi pada identitas target yang sama (komoditas, subgroup, periode, satuan). Ini bukan akurasi: SADD adalah estimasi kalkulator.0 dari 1 prediksi bernilai 0 (0.0%)Satuan literMAE 170.209 \u00b7 n=1x: SADD estimasi (liter)y: prediksi DNN (liter)Garis diagonal = kesesuaian sempurna; titik adalah baris yang identik identitasnya.MAE170.209RMSE170.209|Bias|170.209Prediksi nol0Bias negatif: model mengurangi rata-rata 170.209 liter.KomoditasPeriodeSADD (estimasi)Prediksi|selisih|air minum7 hari170.520311170.209Kebutuhan Bantuan SADDSADD desaSumberbaris desa ID7205080031Skalakebutuhan desa iniCakupan1 kategori \u00b7 1 barisKomoditasSatuanSectionSubgroupPeriodeAir MinumLiterEstimasiumum7 hariMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "has-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 1440,
+     "cw": 1440
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "Loli SaluranADM4ID7205080031Banawa \u00b7 Donggala \u00b7 Sulawesi TengahResNet50-UNetPrediksi tersedia (training split)DNNDibandingkan dengan SADD_REFERENCESADDSADD desaCitra636 scene \u00b7 awan 0.0%Akusisi2024-01-05 \u00b7 30 mPrediksi logistik1 komoditasPembandingSADD estimasi \u00b7 MAE 170.209Ground truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  }
+ },
+ "narrow": {
+  "Lubuk_Buaya": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 235
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 137
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 216
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 942,
+      "sw": 942
+     },
+     {
+      "cw": 942,
+      "sw": 942
+     }
+    ],
+    "doc": {
+     "sw": 1024,
+     "cw": 1024
+    },
+    "rootScroll": {
+     "sw": 962,
+     "cw": 962
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4Lubuk BuayaADM4ID1371110021Koto Tangah \u00b7 Kota Padang \u00b7 Sumatera BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.0%Scene ditemukan286SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2023-08-21GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLE07_L2SP_128060_20230821_02_T2Landsat Collection 2 Level-22023-08-210.030 m128S2A_MSIL2A_20220329T032541_R018_T47MPV_20240522T155340Sentinel-2 L2A2022-03-290.410 m47MPVS2A_MSIL2A_20220329T032541_R018_T47MPV_20220329T142911Sentinel-2 L2A2022-03-290.410 m47MPVLC08_L2SP_127061_20241029_02_T1Landsat Collection 2 Level-22024-10-292.630 m1273 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation21.507terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Sumatera Barat (ID13)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 1024,
+     "cw": 1024
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "Lubuk BuayaADM4ID1371110021Koto Tangah \u00b7 Kota Padang \u00b7 Sumatera BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra286 scene \u00b7 awan 0.0%Akusisi2023-08-21 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Senyiur": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 235
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 137
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 216
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 942,
+      "sw": 942
+     },
+     {
+      "cw": 942,
+      "sw": 942
+     }
+    ],
+    "doc": {
+     "sw": 1024,
+     "cw": 1024
+    },
+    "rootScroll": {
+     "sw": 962,
+     "cw": 962
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4SenyiurADM4ID5203010011Keruak \u00b7 Lombok Timur \u00b7 Nusa Tenggara BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.0%Scene ditemukan546SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2023-06-19GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLE07_L2SP_116066_20230619_02_T1Landsat Collection 2 Level-22023-06-190.030 m116LE07_L2SP_116066_20231017_02_T1Landsat Collection 2 Level-22023-10-171.030 m116S2A_MSIL2A_20230830T021541_R003_T50LMR_20240912T052017Sentinel-2 L2A2023-08-301.110 m50LMRS2A_MSIL2A_20230830T021541_R003_T50LMR_20230830T081341Sentinel-2 L2A2023-08-301.710 m50LMR3 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation4.009terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Nusa Tenggara Barat (ID52)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 1024,
+     "cw": 1024
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "SenyiurADM4ID5203010011Keruak \u00b7 Lombok Timur \u00b7 Nusa Tenggara BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra546 scene \u00b7 awan 0.0%Akusisi2023-06-19 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Waesala": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 235
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 137
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 216
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 942,
+      "sw": 942
+     },
+     {
+      "cw": 942,
+      "sw": 942
+     }
+    ],
+    "doc": {
+     "sw": 1024,
+     "cw": 1024
+    },
+    "rootScroll": {
+     "sw": 962,
+     "cw": 962
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4WaesalaADM4ID8106010010Huamual Belakang \u00b7 Seram Bagian Barat \u00b7 MalukuResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.6%Scene ditemukan421SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2022-07-14GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLC09_L2SP_109063_20220714_02_T2Landsat Collection 2 Level-22022-07-140.630 m109S2A_MSIL2A_20231007T015621_R117_T52MCB_20231007T071928Sentinel-2 L2A2023-10-071.710 m52MCBS2A_MSIL2A_20231027T015621_R117_T52MCB_20240830T185340Sentinel-2 L2A2023-10-271.910 m52MCBS2A_MSIL2A_20231116T015621_R117_T52MCB_20240902T192652Sentinel-2 L2A2023-11-162.210 m52MCB3 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation9.263terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Maluku (ID81)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 1024,
+     "cw": 1024
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "WaesalaADM4ID8106010010Huamual Belakang \u00b7 Seram Bagian Barat \u00b7 MalukuResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra421 scene \u00b7 awan 0.6%Akusisi2022-07-14 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Gebang_Raya": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 235
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 137
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 216
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 942,
+      "sw": 942
+     },
+     {
+      "cw": 942,
+      "sw": 942
+     }
+    ],
+    "doc": {
+     "sw": 1024,
+     "cw": 1024
+    },
+    "rootScroll": {
+     "sw": 962,
+     "cw": 962
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4Gebang RayaADM4ID3671042002Periuk \u00b7 Kota Tangerang \u00b7 BantenResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.3%Scene ditemukan480SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2024-08-31GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLC09_L2SP_122064_20240831_02_T1Landsat Collection 2 Level-22024-08-310.330 m122LC08_L2SP_122065_20230906_02_T1Landsat Collection 2 Level-22023-09-060.430 m122LC08_L2SP_122065_20230720_02_T1Landsat Collection 2 Level-22023-07-200.730 m122S2B_MSIL2A_20250826T025529_R032_T48MXU_20250826T063629Sentinel-2 L2A2025-08-260.710 m48MXU3 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation34.624terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Banten (ID36)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 1024,
+     "cw": 1024
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "Gebang RayaADM4ID3671042002Periuk \u00b7 Kota Tangerang \u00b7 BantenResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra480 scene \u00b7 awan 0.3%Akusisi2024-08-31 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Loli_Saluran": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 115
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 235
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 115
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "5 \u00b7 Hasil Prediksi",
+      "gap": 6,
+      "h": 184
+     },
+     {
+      "title": "6 \u00b7 Distribusi Probabilitas",
+      "gap": 6,
+      "h": 64
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 629
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 117
+     }
+    ],
+    "bars": [
+     {
+      "label": "MAE",
+      "value": "170.209"
+     },
+     {
+      "label": "RMSE",
+      "value": "170.209"
+     },
+     {
+      "label": "|Bias|",
+      "value": "170.209"
+     },
+     {
+      "label": "Prediksi nol",
+      "value": "0"
+     }
+    ],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 942,
+      "sw": 942
+     },
+     {
+      "cw": 942,
+      "sw": 942
+     },
+     {
+      "cw": 942,
+      "sw": 942
+     }
+    ],
+    "doc": {
+     "sw": 1024,
+     "cw": 1024
+    },
+    "rootScroll": {
+     "sw": 962,
+     "cw": 962
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4Loli SaluranADM4ID7205080031Banawa \u00b7 Donggala \u00b7 Sulawesi TengahResNet50-UNetPrediksi tersedia (training split)DNNDibandingkan dengan SADD_REFERENCESADDSADD desaxbd_damage_experiment (compact_unet_6ch) \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiPrediksi kerusakan dari model tervalidasi (test Dice 0.41) pada pasangan pre/post xBD yang benar-benar ada. Akurasi tingkat desa belum dihitung: ground truth per desa tidak tersedia.Modelxbd_damage_experiment (compact_unet_6ch) (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiDijalankanMask diproduksiYa2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.0%Scene ditemukan636SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2024-01-05GeoreferensiTerverifikasi (WGS84)SceneSumberAkuisisiCloud %ResolusiTileLE07_L2SP_114060_20240105_02_T2Landsat Collection 2 Level-22024-01-050.030 m114S2B_MSIL2A_20240727T022329_R103_T50MQE_20240727T042508Sentinel-2 L2A2024-07-270.910 m50MQES2A_MSIL2A_20231105T022331_R103_T50MQE_20241017T103927Sentinel-2 L2A2023-11-051.310 m50MQES2B_MSIL2A_20230424T022329_R103_T50MQE_20240831T111058Sentinel-2 L2A2023-04-242.910 m50MQE3 \u00b7 Validitas ModelvalidModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postPasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.4 \u00b7 Ground Truth dan AkurasiMasker referensi tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungReferensimasker xBD held-out test splitMetrik tidak ditampilkan: masker referensi ada, tetapi model belum lolos validasi, sehingga angka bukan akurasi..5 \u00b7 Hasil PrediksiLuas prediksi1.738,3 m\u00b2Piksel prediksi436Scene dipakai4Modelxbd_damage_experiment (compact_unet_6ch) \u00b7 lolos validasiGeoreferensiTerverifikasi (WGS84)palu-tsunami_000000000 m\u00b2p\u0304 0.004palu-tsunami_00000001940,9 m\u00b2p\u0304 0.009palu-tsunami_00000090797,4 m\u00b2p\u0304 0.010palu-tsunami_000000920 m\u00b2p\u0304 0.004Akurasi tingkat desa belum dihitung: luas ini hasil inferensi, bukan angka akurasi. Model dievaluasi pada test split independen (Dice 0,41).6 \u00b7 Distribusi Probabilitast=0.5Mean0.0066Min\u2014Max\u2014Median\u2014Std. deviasi\u2014Piksel \u2265 0.5\u2014DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikDibandingkan dengan SADD_REFERENCEModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia1 barisPasangan sebanding1 barisGround truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation1.841terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingaffected households no adopted disaster-impact record supplied; damaged buildings no verified building-damage record suppliedPerbandingan dua estimasi pada identitas target yang sama (komoditas, subgroup, periode, satuan). Ini bukan akurasi: SADD adalah estimasi kalkulator.0 dari 1 prediksi bernilai 0 (0.0%)Satuan literMAE 170.209 \u00b7 n=1x: SADD estimasi (liter)y: prediksi DNN (liter)Garis diagonal = kesesuaian sempurna; titik adalah baris yang identik identitasnya.MAE170.209RMSE170.209|Bias|170.209Prediksi nol0Bias negatif: model mengurangi rata-rata 170.209 liter.KomoditasPeriodeSADD (estimasi)Prediksi|selisih|air minum7 hari170.520311170.209Kebutuhan Bantuan SADDSADD desaSumberbaris desa ID7205080031Skalakebutuhan desa iniCakupan1 kategori \u00b7 1 barisKomoditasSatuanSectionSubgroupPeriodeAir MinumLiterEstimasiumum7 hariMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "has-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 1024,
+     "cw": 1024
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "Loli SaluranADM4ID7205080031Banawa \u00b7 Donggala \u00b7 Sulawesi TengahResNet50-UNetPrediksi tersedia (training split)DNNDibandingkan dengan SADD_REFERENCESADDSADD desaCitra636 scene \u00b7 awan 0.0%Akusisi2024-01-05 \u00b7 30 mPrediksi logistik1 komoditasPembandingSADD estimasi \u00b7 MAE 170.209Ground truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  }
+ },
+ "mobile": {
+  "Lubuk_Buaya": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 133
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 256
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 155
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 279
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 686,
+      "sw": 686
+     },
+     {
+      "cw": 686,
+      "sw": 686
+     }
+    ],
+    "doc": {
+     "sw": 768,
+     "cw": 768
+    },
+    "rootScroll": {
+     "sw": 706,
+     "cw": 706
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4Lubuk BuayaADM4ID1371110021Koto Tangah \u00b7 Kota Padang \u00b7 Sumatera BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.0%Scene ditemukan286SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2023-08-21GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLE07_L2SP_128060_20230821_02_T2Landsat Collection 2 Level-22023-08-210.030 m128S2A_MSIL2A_20220329T032541_R018_T47MPV_20240522T155340Sentinel-2 L2A2022-03-290.410 m47MPVS2A_MSIL2A_20220329T032541_R018_T47MPV_20220329T142911Sentinel-2 L2A2022-03-290.410 m47MPVLC08_L2SP_127061_20241029_02_T1Landsat Collection 2 Level-22024-10-292.630 m1273 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation21.507terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Sumatera Barat (ID13)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 768,
+     "cw": 768
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "Lubuk BuayaADM4ID1371110021Koto Tangah \u00b7 Kota Padang \u00b7 Sumatera BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra286 scene \u00b7 awan 0.0%Akusisi2023-08-21 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Senyiur": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 133
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 256
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 155
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 279
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 686,
+      "sw": 686
+     },
+     {
+      "cw": 686,
+      "sw": 686
+     }
+    ],
+    "doc": {
+     "sw": 768,
+     "cw": 768
+    },
+    "rootScroll": {
+     "sw": 706,
+     "cw": 706
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4SenyiurADM4ID5203010011Keruak \u00b7 Lombok Timur \u00b7 Nusa Tenggara BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.0%Scene ditemukan546SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2023-06-19GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLE07_L2SP_116066_20230619_02_T1Landsat Collection 2 Level-22023-06-190.030 m116LE07_L2SP_116066_20231017_02_T1Landsat Collection 2 Level-22023-10-171.030 m116S2A_MSIL2A_20230830T021541_R003_T50LMR_20240912T052017Sentinel-2 L2A2023-08-301.110 m50LMRS2A_MSIL2A_20230830T021541_R003_T50LMR_20230830T081341Sentinel-2 L2A2023-08-301.710 m50LMR3 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation4.009terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Nusa Tenggara Barat (ID52)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 768,
+     "cw": 768
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "SenyiurADM4ID5203010011Keruak \u00b7 Lombok Timur \u00b7 Nusa Tenggara BaratResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra546 scene \u00b7 awan 0.0%Akusisi2023-06-19 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Waesala": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 133
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 267
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 155
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 279
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 686,
+      "sw": 686
+     },
+     {
+      "cw": 686,
+      "sw": 686
+     }
+    ],
+    "doc": {
+     "sw": 768,
+     "cw": 768
+    },
+    "rootScroll": {
+     "sw": 706,
+     "cw": 706
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4WaesalaADM4ID8106010010Huamual Belakang \u00b7 Seram Bagian Barat \u00b7 MalukuResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.6%Scene ditemukan421SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2022-07-14GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLC09_L2SP_109063_20220714_02_T2Landsat Collection 2 Level-22022-07-140.630 m109S2A_MSIL2A_20231007T015621_R117_T52MCB_20231007T071928Sentinel-2 L2A2023-10-071.710 m52MCBS2A_MSIL2A_20231027T015621_R117_T52MCB_20240830T185340Sentinel-2 L2A2023-10-271.910 m52MCBS2A_MSIL2A_20231116T015621_R117_T52MCB_20240902T192652Sentinel-2 L2A2023-11-162.210 m52MCB3 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation9.263terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Maluku (ID81)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 768,
+     "cw": 768
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "WaesalaADM4ID8106010010Huamual Belakang \u00b7 Seram Bagian Barat \u00b7 MalukuResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra421 scene \u00b7 awan 0.6%Akusisi2022-07-14 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Gebang_Raya": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 133
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 246
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 155
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 279
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 331
+     }
+    ],
+    "bars": [],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 686,
+      "sw": 686
+     },
+     {
+      "cw": 686,
+      "sw": 686
+     }
+    ],
+    "doc": {
+     "sw": 768,
+     "cw": 768
+    },
+    "rootScroll": {
+     "sw": 706,
+     "cw": 706
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4Gebang RayaADM4ID3671042002Periuk \u00b7 Kota Tangerang \u00b7 BantenResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukResNet50-UNet \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiKeluaran model tidak bergantung pada citra masukan; model tidak dipakai untuk prediksi dan tidak ada mask yang dibuat.ModelResNet50-UNet (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiTidak dijalankanMask diproduksiTidak2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.3%Scene ditemukan480SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2024-08-31GeoreferensiBelum terverifikasiSceneSumberAkuisisiCloud %ResolusiTileLC09_L2SP_122064_20240831_02_T1Landsat Collection 2 Level-22024-08-310.330 m122LC08_L2SP_122065_20230906_02_T1Landsat Collection 2 Level-22023-09-060.430 m122LC08_L2SP_122065_20230720_02_T1Landsat Collection 2 Level-22023-07-200.730 m122S2B_MSIL2A_20250826T025529_R032_T48MXU_20250826T063629Sentinel-2 L2A2025-08-260.710 m48MXU3 \u00b7 Validitas Modelbelum validModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postTidak ada pasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.Model tidak dipakai menghasilkan mask, sehingga luas prediksi dan metrik akurasi tidak ditampilkan.4 \u00b7 Ground Truth dan AkurasiGround truth tidak tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungMetrik tidak ditampilkan: tidak ada ground truth independen untuk desa ini dan model belum valid.DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikPrediksi tanpa pembandingModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia214 barisPasangan sebanding0 (tidak ada target identik)Ground truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation34.624terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingBELUM ADA GROUND TRUTH desa. Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.Kebutuhan Bantuan SADDSADD indukSumberProvinsi Banten (ID36)Skalarujukan induk, bukan kebutuhan desaCakupan71 kategori \u00b7 214 barisTidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.KomoditasSatuanSectionSubgroupPeriodeAir MinumLiterbencana, Estimasiumum7 hariAmbulanceUnitbencana, Estimasiumumper kejadianBahan Pokok Lainnya (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBantalUnitbencana, Estimasiumumper kejadianBed Rawat InapUnitbencana, Estimasiumumper kejadianBeras (Kg)Kgbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariBidanOrangbencana, Estimasiumumper kejadianDokterOrangbencana, Estimasiumumper kejadianEmberUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGayungUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianGerobak DorongUnitbencana, Estimasiumumper kejadianHandukPcsbencana, Estimasiumumper kejadianJambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianKeran AirUnitbencana, Estimasiumumper kejadianKit Ibu HamilSetbencana, Estimasiibu hamilper kejadianKit IndividuSetbencana, Estimasiumumper kejadianKit Kesehatan ReproduksiSetbencana, Estimasiumumper kejadianKit Neonatal (Bayi Baru Lahir)Setbencana, Estimasibayiper kejadianKursiUnitbencana, Estimasiumumper kejadianLampu Penerangan Untuk JambanUnitbencana, Estimasidisabilitas, laki laki, perempuanper kejadianLauk Pauk (Kkal)KKalbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariLotion Bayi/Anak <2th 250mlPcsbencana, Estimasibayiper kejadianMatras/VelbedUnitbencana, Estimasiumumper kejadianMejaUnitbencana, Estimasiumumper kejadianPakaian 2setSetbencana, Estimasianak laki laki usia 5 12, anak perempuan usia 5 12, bayi laki laki, bayi perempuan, laki laki, laki laki dewasa 18 19 59, lansia laki laki 60, lansia perempuan 60, perempuan, perempuan dewasa 18 19 59, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPakaian IbadahSetbencana, Estimasilaki laki, perempuan, remaja laki laki usia 13 17, remaja perempuan usia 13 17per kejadianPaket Tenda Terpal Dengan VelbedUnitbencana, Estimasiumumper kejadianPaket Tenda Terpal Tanpa VelbedUnitbencana, Estimasiumumper kejadianPasta Gigi 75ml/100grPcsbencana, Estimasiumumper kejadianPekerja Sosial (Layanan Sosial)Orangbencana, Estimasiumumper kejadianPelUnitbencana, Estimasiumumper kejadianPembalut (sekali pakai)Packbencana, Estimasiperempuan dewasa 18 19 59per kejadianPemotong KukuPcsbencana, Estimasiumumper kejadianPerawatOrangbencana, Estimasiumumper kejadianPispotPcsbencana, Estimasibayiper kejadianPlastik SampahLembarbencana, Estimasidisabilitas, laki laki, perempuan7 hariPopok AnakPcsbencana, Estimasibayi7 hariPopok DewasaPcsbencana, Estimasilansia7 hariRuang Ramah PasutriSetbencana, Estimasiumumper kejadianSabun Cuci 200grPcsbencana, Estimasiumumper kejadianSabun Cuci PiringPcsbencana, Estimasiumumper kejadianSabun Mandi 250grPcsbencana, Estimasiumumper kejadianSapuUnitbencana, Estimasiumumper kejadianSekopUnitbencana, Estimasiumumper kejadianSelimutUnitbencana, Estimasiumumper kejadianSenterUnitbencana, Estimasiumumper kejadianShampoo 250mlPcsbencana, Estimasiumumper kejadianSiap Saji (Paket)Paketbencana, Estimasiibu hamil, ibu menyusui, lansia, umum7 hariSikat GigiPcsbencana, Estimasiumumper kejadianSpesialis Kesehatan Jiwa (Psikiater Dan Psikolog)Orangbencana, Estimasiumumper kejadianTandon Air (1.000 liter)Unitbencana, Estimasiumumper kejadianTempat Penyimpanan Pendingin (Cold Storage)Unitbencana, Estimasiumumper kejadianTempat SampahUnitbencana, Estimasiumumper kejadianTenaga Ahli GiziOrangbencana, Estimasiumumper kejadianTenaga FarmasiOrangbencana, Estimasiumumper kejadianTenaga Kesehatan LingkunganOrangbencana, Estimasiumumper kejadianTenaga Kesehatan MasyarakatOrangbencana, Estimasiumumper kejadianTenda IbadahUnitbencana, Estimasiumumper kejadianTenda Ibu Hamil Beresiko TinggiUnitbencana, Estimasiibu hamilper kejadianTenda KeluargaUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat InapUnitbencana, Estimasiumumper kejadianTenda Kesehatan Rawat JalanUnitbencana, Estimasiumumper kejadianTenda Kesehatan ReproduksiUnitbencana, Estimasiumumper kejadianTenda LayananUnitbencana, Estimasiumumper kejadianTenda PengungsiUnitbencana, Estimasiumumper kejadianTenda Pleton Dengan VelbedUnitbencana, Estimasiumumper kejadianTenda Pleton Tanpa VelbedUnitbencana, Estimasiumumper kejadianTenda Ramah Perempuan Dan AnakUnitbencana, Estimasiumumper kejadianTensimeterUnitbencana, Estimasiumumper kejadianTikarUnitbencana, Estimasiumumper kejadianVelbedUnitbencana, Estimasiumumper kejadianMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "no-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 768,
+     "cw": 768
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "Gebang RayaADM4ID3671042002Periuk \u00b7 Kota Tangerang \u00b7 BantenResNet50-UNetModel tidak valid (input-invariant)DNNPrediksi tanpa pembandingSADDSADD indukCitra480 scene \u00b7 awan 0.3%Akusisi2024-08-31 \u00b7 30 mPrediksi logistik214 komoditasPembandingBELUM ADA GROUND TRUTHGround truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  },
+  "Loli_Saluran": {
+   "full": {
+    "sections": [
+     {
+      "title": "1 \u00b7 Status Segmentasi",
+      "gap": 6,
+      "h": 163
+     },
+     {
+      "title": "2 \u00b7 Citra dan Scene",
+      "gap": 6,
+      "h": 267
+     },
+     {
+      "title": "3 \u00b7 Validitas Model",
+      "gap": 6,
+      "h": 133
+     },
+     {
+      "title": "4 \u00b7 Ground Truth dan Akurasi",
+      "gap": 6,
+      "h": 85
+     },
+     {
+      "title": "5 \u00b7 Hasil Prediksi",
+      "gap": 6,
+      "h": 231
+     },
+     {
+      "title": "6 \u00b7 Distribusi Probabilitas",
+      "gap": 6,
+      "h": 96
+     },
+     {
+      "title": "Evaluasi DNN Logistik",
+      "gap": 6,
+      "h": 677
+     },
+     {
+      "title": "Kebutuhan Bantuan SADD",
+      "gap": 6,
+      "h": 117
+     }
+    ],
+    "bars": [
+     {
+      "label": "MAE",
+      "value": "170.209"
+     },
+     {
+      "label": "RMSE",
+      "value": "170.209"
+     },
+     {
+      "label": "|Bias|",
+      "value": "170.209"
+     },
+     {
+      "label": "Prediksi nol",
+      "value": "0"
+     }
+    ],
+    "cm": [],
+    "tables": [
+     {
+      "cw": 686,
+      "sw": 686
+     },
+     {
+      "cw": 686,
+      "sw": 686
+     },
+     {
+      "cw": 686,
+      "sw": 686
+     }
+    ],
+    "doc": {
+     "sw": 768,
+     "cw": 768
+    },
+    "rootScroll": {
+     "sw": 706,
+     "cw": 706
+    },
+    "text": "Audit Model \u00b7 Evaluasi Per DaerahSetiap ADM4 memiliki status CNN, DNN dan SADD. Metrik hanya dihitung bila referensi tersedia.ADM4Loli SaluranADM4ID7205080031Banawa \u00b7 Donggala \u00b7 Sulawesi TengahResNet50-UNetPrediksi tersedia (training split)DNNDibandingkan dengan SADD_REFERENCESADDSADD desaxbd_damage_experiment (compact_unet_6ch) \u00b7 building_damage_segmentation256\u00d7256\u00d76 \u2192 256\u00d7256\u00d711 \u00b7 Status SegmentasiPrediksi kerusakan dari model tervalidasi (test Dice 0.41) pada pasangan pre/post xBD yang benar-benar ada. Akurasi tingkat desa belum dihitung: ground truth per desa tidak tersedia.Modelxbd_damage_experiment (compact_unet_6ch) (15111febdba088e1)Taskbuilding_damage_segmentationSumber citraLandsat Collection 2 Level-2InferensiDijalankanMask diproduksiYa2 \u00b7 Citra dan Scene4 sceneCitraLayak pakaiAwan terbaik0.0%Scene ditemukan636SumberLandsat Collection 2 Level-2 \u00b7 Sentinel-2 L2AResolusi10, 30 mTanggal terbaik2024-01-05GeoreferensiTerverifikasi (WGS84)SceneSumberAkuisisiCloud %ResolusiTileLE07_L2SP_114060_20240105_02_T2Landsat Collection 2 Level-22024-01-050.030 m114S2B_MSIL2A_20240727T022329_R103_T50MQE_20240727T042508Sentinel-2 L2A2024-07-270.910 m50MQES2A_MSIL2A_20231105T022331_R103_T50MQE_20241017T103927Sentinel-2 L2A2023-11-051.310 m50MQES2B_MSIL2A_20230424T022329_R103_T50MQE_20240831T111058Sentinel-2 L2A2023-04-242.910 m50MQE3 \u00b7 Validitas ModelvalidModel tidak valid (input-invariant)StatusTidak lolos validasiTugas modelbuilding_damage_segmentationKesesuaian inputButuh pasangan pre/post 6 kanalPasangan pre/postPasangan terverifikasiVarians spasial tetap99.977%Varians dipicu input0.0227%Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini.4 \u00b7 Ground Truth dan AkurasiMasker referensi tersediaGround truthBELUM ADA GROUND TRUTHAkurasitidak dihitungReferensimasker xBD held-out test splitMetrik tidak ditampilkan: masker referensi ada, tetapi model belum lolos validasi, sehingga angka bukan akurasi..5 \u00b7 Hasil PrediksiLuas prediksi1.738,3 m\u00b2Piksel prediksi436Scene dipakai4Modelxbd_damage_experiment (compact_unet_6ch) \u00b7 lolos validasiGeoreferensiTerverifikasi (WGS84)palu-tsunami_000000000 m\u00b2p\u0304 0.004palu-tsunami_00000001940,9 m\u00b2p\u0304 0.009palu-tsunami_00000090797,4 m\u00b2p\u0304 0.010palu-tsunami_000000920 m\u00b2p\u0304 0.004Akurasi tingkat desa belum dihitung: luas ini hasil inferensi, bukan angka akurasi. Model dievaluasi pada test split independen (Dice 0,41).6 \u00b7 Distribusi Probabilitast=0.5Mean0.0066Min\u2014Max\u2014Median\u2014Std. deviasi\u2014Piksel \u2265 0.5\u2014DNN Logistik \u00b7 ADM44 input \u2192 214 targetEvaluasi DNN LogistikDibandingkan dengan SADD_REFERENCEModelDNN Multi-Output Regression (v20261209_060357)Prediksi tersedia1 barisPasangan sebanding1 barisGround truthbelum tersediaReferensiSADD estimasi (bukan ground truth)Fitur yang masuk ke modelpopulation1.841terukurhouseholds0tidak terukuraffected kk0konstan saat trainingdamage count0konstan saat trainingaffected households no adopted disaster-impact record supplied; damaged buildings no verified building-damage record suppliedPerbandingan dua estimasi pada identitas target yang sama (komoditas, subgroup, periode, satuan). Ini bukan akurasi: SADD adalah estimasi kalkulator.0 dari 1 prediksi bernilai 0 (0.0%)Satuan literMAE 170.209 \u00b7 n=1x: SADD estimasi (liter)y: prediksi DNN (liter)Garis diagonal = kesesuaian sempurna; titik adalah baris yang identik identitasnya.MAE170.209RMSE170.209|Bias|170.209Prediksi nol0Bias negatif: model mengurangi rata-rata 170.209 liter.KomoditasPeriodeSADD (estimasi)Prediksi|selisih|air minum7 hari170.520311170.209Kebutuhan Bantuan SADDSADD desaSumberbaris desa ID7205080031Skalakebutuhan desa iniCakupan1 kategori \u00b7 1 barisKomoditasSatuanSectionSubgroupPeriodeAir MinumLiterEstimasiumum7 hariMCDA dipisahkan dari evaluasi ini: MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi.",
+    "decimals": "has-decimal"
+   },
+   "sidebar": {
+    "sections": [],
+    "bars": [],
+    "cm": [],
+    "tables": [],
+    "doc": {
+     "sw": 768,
+     "cw": 768
+    },
+    "rootScroll": {
+     "sw": 303,
+     "cw": 303
+    },
+    "text": "Loli SaluranADM4ID7205080031Banawa \u00b7 Donggala \u00b7 Sulawesi TengahResNet50-UNetPrediksi tersedia (training split)DNNDibandingkan dengan SADD_REFERENCESADDSADD desaCitra636 scene \u00b7 awan 0.0%Akusisi2024-01-05 \u00b7 30 mPrediksi logistik1 komoditasPembandingSADD estimasi \u00b7 MAE 170.209Ground truthBELUM ADA GROUND TRUTH",
+    "decimals": "no-decimal"
+   }
+  }
+ }
+}

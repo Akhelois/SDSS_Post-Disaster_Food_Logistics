@@ -1,0 +1,32 @@
+features: 12301
+records with wilayah == 'Tidak Diketahui': 2
+{
+ "source": null,
+ "scene_id": "evt_7.0s_107.5e_20260803",
+ "event_date": null,
+ "processed_at": "2026-08-24T12:02:47.235828",
+ "confidence": 0.3774,
+ "disaster_type": null,
+ "wilayah": null,
+ "ADM4_EN": "Tarumajaya",
+ "ADM3_EN": "Kertasari",
+ "ADM2_EN": "Bandung",
+ "ADM1_EN": "Jawa Barat",
+ "ADM4_PCODE": "ID3204050003"
+}
+  lon/lat: 107.66465131578948 -7.240506578947368 | nhits: 1 | adm4: ID3204050003 | key: f5fd7cd45b639bd4
+{
+ "source": null,
+ "scene_id": "evt_7.0s_107.5e_20260803",
+ "event_date": null,
+ "processed_at": "2026-08-24T12:02:47.235828",
+ "confidence": 0.3837,
+ "disaster_type": null,
+ "wilayah": null,
+ "ADM4_EN": "Tarumajaya",
+ "ADM3_EN": "Kertasari",
+ "ADM2_EN": "Bandung",
+ "ADM1_EN": "Jawa Barat",
+ "ADM4_PCODE": "ID3204050003"
+}
+  lon/lat: 107.69590131578948 -7.240506578947368 | nhits: 1 | adm4: ID3204050003 | key: c90662d35ac10d28

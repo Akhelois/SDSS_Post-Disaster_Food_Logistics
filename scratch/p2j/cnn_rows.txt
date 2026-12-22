@@ -1,0 +1,20 @@
+ID7205080013 Loli Oge refpx 131 predpx 65310 dice 0.003973 recall 0.992366 n 1
+ID7210120009 Jono Oge refpx 2007 predpx 27612 dice 0.135251 recall 0.998007 n 1
+ID7210120008 Sidera refpx 0 predpx 37698 dice 0.0 recall None n 1
+ID7271031001 Talise refpx 146 predpx 203933 dice 0.001431 recall 1.0 n 5
+ID7210120013 Mpanau refpx 1703 predpx 63947 dice 0.051881 recall 1.0 n 1
+ID7271020005 Petobo refpx 10516 predpx 131983 dice 0.146878 recall 0.99515 n 3
+ID7271040002 Taipa refpx 170 predpx 1984 dice 0.154132 recall 0.976471 n 1
+ID7271012002 Kabonena refpx 961 predpx 86404 dice 0.021862 recall 0.993757 n 2
+ID7271010011 Lere refpx 5489 predpx 44138 dice 0.219437 recall 0.991984 n 1
+ID7271012003 Silae refpx 48 predpx 56869 dice 0.001511 recall 0.895833 n 2
+ID7271012006 Watusampu refpx 601 predpx 65031 dice 0.018314 recall 1.0 n 1
+ID7271030002 Besusu Tengah refpx 0 predpx 19689 dice 0.0 recall None n 1
+ID7271030003 Besusu Timur refpx 0 predpx 7312 dice 0.0 recall None n 1
+ID7271031008 Talise Valangguni refpx 0 predpx 1628 dice 0.0 recall None n 1
+ID7271031006 Tondo refpx 0 predpx 157656 dice 0.0 recall None n 3
+ID7271012004 Tipo refpx 0 predpx 65310 dice 0.0 recall None n 1
+ID7210150009 Kalora refpx 0 predpx 8519 dice 0.0 recall None n 1
+ID7271010008 Balaroa refpx 875 predpx 3465 dice 0.401382 recall 0.995429 n 1
+ID7271012001 Donggala Kodi refpx 85 predpx 61845 dice 0.002745 recall 1.0 n 1
+ID7271012005 Buluri refpx 0 predpx 65310 dice 0.0 recall None n 1

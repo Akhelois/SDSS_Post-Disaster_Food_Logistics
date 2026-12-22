@@ -1,0 +1,10 @@
+['schema_version', 'generated_at_utc', 'snapshot', 'cnn', 'itemized', 'dnn_reference', 'compute', 'ground_truth', 'items']
+schema_version int 2
+generated_at_utc str 2026-12-16T01:57:06Z
+snapshot dict ['zones_total', 'zones_with_outputs', 'zones_without_outputs', 'source']
+cnn dict ['artifact', 'params', 'input_hw', 'input_channels', 'mask_threshold', 'images_on_disk', 'post_disaster_images', 'complete_pairs', 'scene', 'latency_ms']
+itemized dict ['expected_artifact', 'artifact_present', 'model_loaded', 'active_model', 'outputs_source', 'fallback_rule', 'zones_matching_fallback', 'zones_total', 'output_dim', 'note']
+dnn_reference dict ['artifact', 'present', 'params', 'input_dim', 'output_dim', 'used_by_payload', 'note']
+compute dict ['cnn_median_ms', 'cnn_p95_ms', 'cnn_n', 'dnn_vector_median_ms', 'dnn_vector_p95_ms', 'dnn_vector_n', 'dnn_load_s', 'batch_81912', 'segmentasi_batch8', 'spatial_join_1000']
+ground_truth dict ['label_files', 'test_set_manifest', 'status', 'reason']
+items list 17

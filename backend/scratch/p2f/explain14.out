@@ -1,0 +1,14 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+ zonedrop ADM4=Baleendah count=1 bmkg=False pb=True sources=['PetaBencana']
+ zonedrop ADM4=Bengkel count=1 bmkg=True pb=False sources=['BMKG']
+ zonedrop ADM4=Kehli count=2 bmkg=True pb=False sources=['BMKG', 'NASA FIRMS']
+ zonedrop ADM4=Lubuk Betung Inderapura count=1 bmkg=True pb=False sources=['BMKG']
+ zonedrop ADM4=Ndehes count=1 bmkg=True pb=False sources=['BMKG']
+ zonedrop ADM4=Sendangsari count=1 bmkg=True pb=False sources=['BMKG']
+ zonedrop ADM4=Surau Gadang count=1 bmkg=False pb=True sources=['PetaBencana']
+ zonedrop ADM4=Tamalanrea Indah count=1 bmkg=False pb=True sources=['PetaBencana']
+ zonedrop ADM4=Tamansari count=1 bmkg=False pb=True sources=['PetaBencana']
+ zonedrop ADM4=Telutu Jaya count=1 bmkg=True pb=False sources=['BMKG']
+ zonedrop ADM4=Tolinggula Pantai count=2 bmkg=True pb=False sources=['BMKG', 'NASA FIRMS']
+ zonedrop ADM4=Wimoni count=1 bmkg=True pb=False sources=['BMKG']

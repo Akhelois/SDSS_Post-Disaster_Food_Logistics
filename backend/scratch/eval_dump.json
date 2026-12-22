@@ -1,0 +1,5990 @@
+{
+ "ID3508130005": {
+  "admin_code": "ID3508130005",
+  "status": "evaluated",
+  "identity": {
+   "desa": "Kutorenon",
+   "kecamatan": "Sukodono",
+   "kabupaten": "Lumajang",
+   "provinsi": "Jawa Timur"
+  },
+  "badges": {
+   "cnn": "MODEL_INPUT_INVARIANT",
+   "dnn": "PREDICTION_ONLY",
+   "sadd": "SADD_FALLBACK",
+   "building": "NO_SEGMENTATION",
+   "damage": "NO_VERIFIED_PAIR"
+  },
+  "cnn": {
+   "status": "MODEL_INPUT_INVARIANT",
+   "reason": "Citra tersedia, tetapi model produksi terbukti input-invariant: keluaran tidak bergantung pada citra masukan, sehingga tidak ada mask kerusakan yang dapat dihasilkan. Tidak ada prediksi yang diklaim.",
+   "identity": {
+    "desa": "Kutorenon",
+    "kecamatan": "Sukodono",
+    "kabupaten": "Lumajang",
+    "provinsi": "Jawa Timur"
+   },
+   "model_name": "ResNet50-UNet",
+   "model_hash": "15111febdba088e1",
+   "model_validated": false,
+   "model_verdict": "MODEL_INPUT_INVARIANT",
+   "task_type": "building_damage_segmentation",
+   "image_source": "Landsat Collection 2 Level-2",
+   "reference_source": "Landsat Collection 2 Level-2",
+   "imagery_usability": "USABLE",
+   "best_cloud_cover": 0.0,
+   "scenes_found": 537,
+   "source_mix": [
+    "Landsat Collection 2 Level-2",
+    "Sentinel-2 L2A"
+   ],
+   "resolutions_m": [
+    10,
+    30
+   ],
+   "input_compatibility": "MODEL_REQUIRES_PRE_POST_PAIR_6CH",
+   "pair_status": "NO_VERIFIED_PAIR",
+   "acquisition_date": "2023-07-21T00:21:17.275320Z",
+   "dataset_split": null,
+   "scenes": [
+    "LE07_L2SP_117065_20230721_02_T1",
+    "S2B_MSIL2A_20231027T022809_R046_T49MGM_20241108T115608",
+    "S2B_MSIL2A_20231027T022809_R046_T49MGM_20231027T070940",
+    "S2B_MSIL2A_20240812T022539_R046_T49MGM_20240812T062557"
+   ],
+   "scene_details": [
+    {
+     "scene_id": "LE07_L2SP_117065_20230721_02_T1",
+     "acquisition_date": "2023-07-21T00:21:17.275320Z",
+     "platform": "landsat-7",
+     "mgrs_tile": "117",
+     "collection": "landsat-c2-l2",
+     "image_source": "Landsat Collection 2 Level-2",
+     "cloud_cover": 0.0,
+     "image_resolution_m": 30,
+     "crs": null
+    },
+    {
+     "scene_id": "S2B_MSIL2A_20231027T022809_R046_T49MGM_20241108T115608",
+     "acquisition_date": "2023-10-27T02:28:09.024000Z",
+     "platform": "Sentinel-2B",
+     "mgrs_tile": "49MGM",
+     "collection": "sentinel-2-l2a",
+     "image_source": "Sentinel-2 L2A",
+     "cloud_cover": 0.01,
+     "image_resolution_m": 10,
+     "crs": null
+    },
+    {
+     "scene_id": "S2B_MSIL2A_20231027T022809_R046_T49MGM_20231027T070940",
+     "acquisition_date": "2023-10-27T02:28:09.024000Z",
+     "platform": "Sentinel-2B",
+     "mgrs_tile": "49MGM",
+     "collection": "sentinel-2-l2a",
+     "image_source": "Sentinel-2 L2A",
+     "cloud_cover": 0.01,
+     "image_resolution_m": 10,
+     "crs": null
+    },
+    {
+     "scene_id": "S2B_MSIL2A_20240812T022539_R046_T49MGM_20240812T062557",
+     "acquisition_date": "2024-08-12T02:25:39.024000Z",
+     "platform": "Sentinel-2B",
+     "mgrs_tile": "49MGM",
+     "collection": "sentinel-2-l2a",
+     "image_source": "Sentinel-2 L2A",
+     "cloud_cover": 0.22,
+     "image_resolution_m": 10,
+     "crs": null
+    }
+   ],
+   "sample_count": 4,
+   "inference_status": "NOT_RUN",
+   "prediction_scenes": null,
+   "prediction": null,
+   "pixel_count": null,
+   "probability_statistics": null,
+   "predicted_area": null,
+   "georeference_status": "SPATIAL_MAPPING_UNVERIFIED",
+   "ground_truth": {
+    "status": "GROUND_TRUTH_UNAVAILABLE",
+    "label": "BELUM ADA GROUND TRUTH",
+    "accuracy": null
+   },
+   "model_validation": {
+    "status": "MODEL_INPUT_INVARIANT",
+    "input_invariance": 0.999772840745395,
+    "input_driven_share": 0.00022715925460503605,
+    "note": "Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini."
+   },
+   "metrics": null
+  },
+  "damage": {
+   "adm4_code": "ID3508130005",
+   "status": "NO_VERIFIED_PAIR",
+   "reason": "Tidak ada pasangan citra pre/post xBD yang terverifikasi untuk desa ini; segmentasi kerusakan tidak dijalankan.",
+   "scenes": [],
+   "experiment": {
+    "model_name": "xbd_damage_experiment (compact_unet_6ch)",
+    "model_artifact": "backend/integration_store/segmentation/experiments/model_xbd_damage_best.keras",
+    "task": "building_damage_segmentation",
+    "input": "pre/post 6-channel pair, 256x256",
+    "label_rule": "mask >= 2 (xBD minor/major/destroyed)",
+    "split": "sha256(scene_id) 70/15/15, no scene in two splits",
+    "validated": true,
+    "criteria": {
+     "test_dice_above_0_30": true,
+     "test_iou_above_0_20": true,
+     "responds_to_input": true,
+     "labels_corrected": true,
+     "no_self_pairing": true,
+     "no_split_leakage": true,
+     "eligible_for_promotion": true
+    },
+    "test_scenes": 423,
+    "metrics": {
+     "dice": 0.4129,
+     "iou": 0.3508,
+     "precision": 0.4695,
+     "recall": 0.669,
+     "f1": 0.4602,
+     "micro": {
+      "dice": 0.4885,
+      "iou": 0.3232,
+      "precision": 0.4044,
+      "recall": 0.6167,
+      "f1": 0.4885,
+      "tp": 273486,
+      "fp": 402833,
+      "fn": 169950,
+      "tn": 26875459
+     }
+    },
+    "per_class_recall": {
+     "2": 0.5198,
+     "3": 0.6886,
+     "4": 0.637
+    },
+    "input_dependence": {
+     "zero_input_mean_abs_diff": 0.003134,
+     "random_input_mean_abs_diff": 0.010934,
+     "channel_swapped_mean_abs_diff": 0.003452,
+     "base_output_std": 0.012382,
+     "responds_to_input": true
+    },
+    "promotion": "ELIGIBLE \u2014 manual promotion via version registry required"
+   },
+   "ground_truth": "UNAVAILABLE"
+  },
+  "coverage": {
+   "adm4_code": "ID3508130005",
+   "desa": "Kutorenon",
+   "kecamatan": "Sukodono",
+   "kabupaten": "Lumajang",
+   "provinsi": "Jawa Timur",
+   "centroid": [
+    113.232427,
+    -8.092731
+   ],
+   "bounds": [
+    113.221585,
+    -8.108034,
+    113.241466,
+    -8.07756
+   ],
+   "population": {
+    "value": 8041.26,
+    "status": "estimated",
+    "year": 2025,
+    "release": "R2025A_100m",
+    "source": "worldpop",
+    "unit": "people"
+   },
+   "footprint": {
+    "status": "PRESENT",
+    "building_count": 0,
+    "footprint_area_m2": 0.0,
+    "source": "Microsoft Global Building Footprints"
+   },
+   "building_segmentation": {
+    "status": "ABSENT",
+    "model": null,
+    "imagery": null,
+    "zoom": null,
+    "resolution_m": null,
+    "building_pixels": null,
+    "building_area_m2": null,
+    "mask_path": null,
+    "overlay_path": null,
+    "geojson_path": null,
+    "ground_truth": "FOOTPRINT_CROSSCHECK_ONLY"
+   },
+   "damage_segmentation": {
+    "status": "NO_VERIFIED_PAIR",
+    "model": null,
+    "predicted_pixels": null,
+    "predicted_area_m2": null,
+    "ground_truth": "UNAVAILABLE"
+   },
+   "legacy_model": {
+    "status": "MODEL_INPUT_INVARIANT",
+    "model": null,
+    "verdict": null,
+    "note": "model history only; not a segmentation result"
+   }
+  },
+  "dnn": {
+   "status": "PREDICTION_ONLY",
+   "reason": "Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback).",
+   "model": {
+    "model_id": "DNN Multi-Output Regression",
+    "model_version": "v20261209_060357",
+    "artifact": "integration_store\\model_registry\\dynamic_dnn_v20261209_060357.keras",
+    "input_dim": 4,
+    "active_targets_count": 214
+   },
+   "reference_label": "SADD_REFERENCE",
+   "reference_scope": "SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.",
+   "predictions_available": 214,
+   "inputs": null,
+   "feature_gaps": "",
+   "comparison_groups": [],
+   "comparison_pairs": 0,
+   "unit_scope": "Error dihitung per satuan; satuan berbeda tidak digabung.",
+   "reference_kind": "SADD_ESTIMATE",
+   "ground_truth": "UNAVAILABLE",
+   "batch_precomputed": true,
+   "reported_reference": {
+    "status": "NO_REPORTED_REFERENCE",
+    "reason": "Tidak ada baris Data Real (measure_kind=reported_need) terbit untuk desa ini; tidak ada pembanding aktual, jadi tidak ada MAE/RMSE yang dihitung.",
+    "reference_kind": "SADD_REPORTED_NEED",
+    "reference_scope": "no_records",
+    "reference_label": "Data Real SADD (entri operator, kebutuhan \u2014 bukan konsumsi, bukan stok)",
+    "predictions_available": 214,
+    "reference_rows": 0,
+    "comparison_pairs": 0,
+    "groups": [],
+    "unit_scope": "Error dihitung per satuan; satuan berbeda tidak digabung.",
+    "ground_truth": "OPERATOR_REPORTED_NEED"
+   },
+   "batch": {
+    "adm4_code": "ID3508130005",
+    "desa": "Kutorenon",
+    "status": "PREDICTION_AVAILABLE",
+    "model_version": "v20261209_060357",
+    "model_artifact": "integration_store/model_registry/dynamic_dnn_v20261209_060357.keras",
+    "features": {
+     "vector": [
+      8041.26,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "order": [
+      "population",
+      "households",
+      "affected_kk",
+      "damage_count"
+     ],
+     "measured": {
+      "population": 8041.26,
+      "households": 0.0
+     },
+     "constant": {
+      "affected_kk": 0.0,
+      "damage_count": 0.0
+     },
+     "note": "households 0.0 = the constant the artefact was trained on when Dukcapil did not cover this village; affected_kk/damage_count carry zero training variance and are never fed a measured value"
+    },
+    "predictions": {
+     "air_minum::umum::bencana::need_7d::liter": 1.7167,
+     "air_minum::umum::estimasi::need_7d::liter": 655.381,
+     "ambulance::umum::bencana::need_event::unit": 63.5816,
+     "ambulance::umum::estimasi::need_event::unit": 0.0,
+     "bahan_pokok_lainnya_kg::ibu_hamil::bencana::need_7d::kg": 110.2932,
+     "bahan_pokok_lainnya_kg::ibu_hamil::estimasi::need_7d::kg": 0.0,
+     "bahan_pokok_lainnya_kg::ibu_menyusui::bencana::need_7d::kg": 14.2389,
+     "bahan_pokok_lainnya_kg::ibu_menyusui::estimasi::need_7d::kg": 0.0,
+     "bahan_pokok_lainnya_kg::lansia::bencana::need_7d::kg": 8.2168,
+     "bahan_pokok_lainnya_kg::lansia::estimasi::need_7d::kg": 0.0,
+     "bahan_pokok_lainnya_kg::umum::bencana::need_7d::kg": 0.0,
+     "bahan_pokok_lainnya_kg::umum::estimasi::need_7d::kg": 238.3022,
+     "bantal::umum::bencana::need_event::unit": 0.0,
+     "bantal::umum::estimasi::need_event::unit": 85.7577,
+     "bed_rawat_inap::umum::bencana::need_event::unit": 0.0,
+     "bed_rawat_inap::umum::estimasi::need_event::unit": 150.1253,
+     "beras_kg::ibu_hamil::bencana::need_7d::kg": 17.7478,
+     "beras_kg::ibu_hamil::estimasi::need_7d::kg": 0.0,
+     "beras_kg::ibu_menyusui::bencana::need_7d::kg": 0.0,
+     "beras_kg::ibu_menyusui::estimasi::need_7d::kg": 0.0,
+     "beras_kg::lansia::bencana::need_7d::kg": 0.0,
+     "beras_kg::lansia::estimasi::need_7d::kg": 0.0,
+     "beras_kg::umum::bencana::need_7d::kg": 0.0,
+     "beras_kg::umum::estimasi::need_7d::kg": 231.8014,
+     "bidan::umum::bencana::need_event::orang": 0.0,
+     "bidan::umum::estimasi::need_event::orang": 0.0,
+     "dokter::umum::bencana::need_event::orang": 44.1228,
+     "dokter::umum::estimasi::need_event::orang": 0.0,
+     "ember::disabilitas::bencana::need_event::unit": 0.0,
+     "ember::disabilitas::estimasi::need_event::unit": 85.459,
+     "ember::laki_laki::bencana::need_event::unit": 0.0,
+     "ember::laki_laki::estimasi::need_event::unit": 102.8266,
+     "ember::perempuan::bencana::need_event::unit": 0.0,
+     "ember::perempuan::estimasi::need_event::unit": 0.0,
+     "gayung::disabilitas::bencana::need_event::unit": 0.0,
+     "gayung::disabilitas::estimasi::need_event::unit": 14.4656,
+     "gayung::laki_laki::bencana::need_event::unit": 68.5067,
+     "gayung::laki_laki::estimasi::need_event::unit": 67.6466,
+     "gayung::perempuan::bencana::need_event::unit": 14.8483,
+     "gayung::perempuan::estimasi::need_event::unit": 119.1476,
+     "gerobak_dorong::umum::bencana::need_event::unit": 58.4285,
+     "gerobak_dorong::umum::estimasi::need_event::unit": 32.351,
+     "handuk::umum::bencana::need_event::pcs": 0.0,
+     "handuk::umum::estimasi::need_event::pcs": 0.0,
+     "jamban::disabilitas::bencana::need_event::unit": 0.0,
+     "jamban::disabilitas::estimasi::need_event::unit": 46.7359,
+     "jamban::laki_laki::bencana::need_event::unit": 4.3778,
+     "jamban::laki_laki::estimasi::need_event::unit": 0.0,
+     "jamban::perempuan::bencana::need_event::unit": 1.66,
+     "jamban::perempuan::estimasi::need_event::unit": 0.0,
+     "keran_air::umum::bencana::need_event::unit": 0.0,
+     "keran_air::umum::estimasi::need_event::unit": 147.6083,
+     "kit_ibu_hamil::ibu_hamil::bencana::need_event::set": 0.0,
+     "kit_ibu_hamil::ibu_hamil::estimasi::need_event::set": 0.0,
+     "kit_individu::umum::bencana::need_event::set": 12.5139,
+     "kit_individu::umum::estimasi::need_event::set": 0.0,
+     "kit_kesehatan_reproduksi::umum::bencana::need_event::set": 11.3549,
+     "kit_kesehatan_reproduksi::umum::estimasi::need_event::set": 0.0,
+     "kit_neonatal_bayi_baru_lahir::bayi::bencana::need_event::set": 0.0,
+     "kit_neonatal_bayi_baru_lahir::bayi::estimasi::need_event::set": 159.6806,
+     "kursi::umum::bencana::need_event::unit": 0.0,
+     "kursi::umum::estimasi::need_event::unit": 70.3292,
+     "lampu_penerangan_untuk_jamban::disabilitas::bencana::need_event::unit": 0.0,
+     "lampu_penerangan_untuk_jamban::disabilitas::estimasi::need_event::unit": 0.0,
+     "lampu_penerangan_untuk_jamban::laki_laki::bencana::need_event::unit": 33.0205,
+     "lampu_penerangan_untuk_jamban::laki_laki::estimasi::need_event::unit": 196.1655,
+     "lampu_penerangan_untuk_jamban::perempuan::bencana::need_event::unit": 12.9117,
+     "lampu_penerangan_untuk_jamban::perempuan::estimasi::need_event::unit": 177.4079,
+     "lauk_pauk_kkal::ibu_hamil::bencana::need_7d::kkal": 46.163,
+     "lauk_pauk_kkal::ibu_hamil::estimasi::need_7d::kkal": 0.0,
+     "lauk_pauk_kkal::ibu_menyusui::bencana::need_7d::kkal": 0.0,
+     "lauk_pauk_kkal::ibu_menyusui::estimasi::need_7d::kkal": 244.3616,
+     "lauk_pauk_kkal::lansia::bencana::need_7d::kkal": 0.0,
+     "lauk_pauk_kkal::lansia::estimasi::need_7d::kkal": 0.0,
+     "lauk_pauk_kkal::umum::bencana::need_7d::kkal": 0.0,
+     "lauk_pauk_kkal::umum::estimasi::need_7d::kkal": 256.4618,
+     "lotion_bayi_anak_2th_250ml::bayi::bencana::need_event::pcs": 0.0,
+     "lotion_bayi_anak_2th_250ml::bayi::estimasi::need_event::pcs": 0.0,
+     "matras_velbed::umum::bencana::need_event::unit": 8.0939,
+     "matras_velbed::umum::estimasi::need_event::unit": 167.5164,
+     "meja::umum::bencana::need_event::unit": 0.0,
+     "meja::umum::estimasi::need_event::unit": 0.0,
+     "pakaian_2set::anak_laki_laki_usia_5_12::bencana::need_event::set": 0.0,
+     "pakaian_2set::anak_laki_laki_usia_5_12::estimasi::need_event::set": 0.0,
+     "pakaian_2set::anak_perempuan_usia_5_12::bencana::need_event::set": 9.6279,
+     "pakaian_2set::anak_perempuan_usia_5_12::estimasi::need_event::set": 122.5163,
+     "pakaian_2set::bayi_laki_laki::bencana::need_event::set": 0.0,
+     "pakaian_2set::bayi_laki_laki::estimasi::need_event::set": 43.1667,
+     "pakaian_2set::bayi_perempuan::bencana::need_event::set": 3.4042,
+     "pakaian_2set::bayi_perempuan::estimasi::need_event::set": 0.0,
+     "pakaian_2set::laki_laki::bencana::need_event::set": 0.0,
+     "pakaian_2set::laki_laki::estimasi::need_event::set": 0.0,
+     "pakaian_2set::laki_laki_dewasa_18_19_59::bencana::need_event::set": 18.2192,
+     "pakaian_2set::laki_laki_dewasa_18_19_59::estimasi::need_event::set": 131.1561,
+     "pakaian_2set::lansia_laki_laki_60::bencana::need_event::set": 0.0,
+     "pakaian_2set::lansia_laki_laki_60::estimasi::need_event::set": 0.0,
+     "pakaian_2set::lansia_perempuan_60::bencana::need_event::set": 0.0,
+     "pakaian_2set::lansia_perempuan_60::estimasi::need_event::set": 0.0,
+     "pakaian_2set::perempuan::bencana::need_event::set": 0.0,
+     "pakaian_2set::perempuan::estimasi::need_event::set": 96.4485,
+     "pakaian_2set::perempuan_dewasa_18_19_59::bencana::need_event::set": 60.3144,
+     "pakaian_2set::perempuan_dewasa_18_19_59::estimasi::need_event::set": 129.3601,
+     "pakaian_2set::remaja_laki_laki_usia_13_17::bencana::need_event::set": 13.6637,
+     "pakaian_2set::remaja_laki_laki_usia_13_17::estimasi::need_event::set": 0.0,
+     "pakaian_2set::remaja_perempuan_usia_13_17::bencana::need_event::set": 0.0,
+     "pakaian_2set::remaja_perempuan_usia_13_17::estimasi::need_event::set": 165.4002,
+     "pakaian_ibadah::laki_laki::bencana::need_event::set": 0.0,
+     "pakaian_ibadah::laki_laki::estimasi::need_event::set": 0.0,
+     "pakaian_ibadah::perempuan::bencana::need_event::set": 28.8877,
+     "pakaian_ibadah::perempuan::estimasi::need_event::set": 128.7908,
+     "pakaian_ibadah::remaja_laki_laki_usia_13_17::bencana::need_event::set": 0.0,
+     "pakaian_ibadah::remaja_laki_laki_usia_13_17::estimasi::need_event::set": 53.1277,
+     "pakaian_ibadah::remaja_perempuan_usia_13_17::bencana::need_event::set": 0.0,
+     "pakaian_ibadah::remaja_perempuan_usia_13_17::estimasi::need_event::set": 0.0,
+     "paket_tenda_terpal_dengan_velbed::umum::bencana::need_event::unit": 0.0,
+     "paket_tenda_terpal_dengan_velbed::umum::estimasi::need_event::unit": 0.0,
+     "paket_tenda_terpal_tanpa_velbed::umum::bencana::need_event::unit": 29.0943,
+     "paket_tenda_terpal_tanpa_velbed::umum::estimasi::need_event::unit": 7.057,
+     "pasta_gigi_75ml_100gr::umum::bencana::need_event::pcs": 0.0,
+     "pasta_gigi_75ml_100gr::umum::estimasi::need_event::pcs": 181.8451,
+     "pekerja_sosial_layanan_sosial::umum::bencana::need_event::orang": 0.0,
+     "pekerja_sosial_layanan_sosial::umum::estimasi::need_event::orang": 0.0,
+     "pel::umum::bencana::need_event::unit": 24.2966,
+     "pel::umum::estimasi::need_event::unit": 49.4892,
+     "pembalut_sekali_pakai::perempuan_dewasa_18_19_59::bencana::need_event::pack": 0.0,
+     "pembalut_sekali_pakai::perempuan_dewasa_18_19_59::estimasi::need_event::pack": 0.0,
+     "pemotong_kuku::umum::bencana::need_event::pcs": 8.092,
+     "pemotong_kuku::umum::estimasi::need_event::pcs": 0.0,
+     "perawat::umum::bencana::need_event::orang": 0.0,
+     "perawat::umum::estimasi::need_event::orang": 0.0,
+     "pispot::bayi::bencana::need_event::pcs": 0.0,
+     "pispot::bayi::estimasi::need_event::pcs": 13.4456,
+     "plastik_sampah::disabilitas::bencana::need_7d::lembar": 45.8043,
+     "plastik_sampah::disabilitas::estimasi::need_7d::lembar": 176.3687,
+     "plastik_sampah::laki_laki::bencana::need_7d::lembar": 0.0,
+     "plastik_sampah::laki_laki::estimasi::need_7d::lembar": 9.8667,
+     "plastik_sampah::perempuan::bencana::need_7d::lembar": 0.0,
+     "plastik_sampah::perempuan::estimasi::need_7d::lembar": 0.0,
+     "popok_anak::bayi::bencana::need_7d::pcs": 0.0,
+     "popok_anak::bayi::estimasi::need_7d::pcs": 204.1311,
+     "popok_dewasa::lansia::bencana::need_7d::pcs": 0.0,
+     "popok_dewasa::lansia::estimasi::need_7d::pcs": 0.0,
+     "ruang_ramah_pasutri::umum::bencana::need_event::set": 0.0,
+     "ruang_ramah_pasutri::umum::estimasi::need_event::set": 0.0,
+     "sabun_cuci_200gr::umum::bencana::need_event::pcs": 0.0,
+     "sabun_cuci_200gr::umum::estimasi::need_event::pcs": 0.0,
+     "sabun_cuci_piring::umum::bencana::need_event::pcs": 0.0,
+     "sabun_cuci_piring::umum::estimasi::need_event::pcs": 0.0,
+     "sabun_mandi_250gr::umum::bencana::need_event::pcs": 0.0,
+     "sabun_mandi_250gr::umum::estimasi::need_event::pcs": 0.0,
+     "sapu::umum::bencana::need_event::unit": 32.9965,
+     "sapu::umum::estimasi::need_event::unit": 105.1122,
+     "sekop::umum::bencana::need_event::unit": 0.0,
+     "sekop::umum::estimasi::need_event::unit": 97.9575,
+     "selimut::umum::bencana::need_event::unit": 0.0,
+     "selimut::umum::estimasi::need_event::unit": 0.0,
+     "senter::umum::bencana::need_event::unit": 0.0,
+     "senter::umum::estimasi::need_event::unit": 0.0,
+     "shampoo_250ml::umum::bencana::need_event::pcs": 39.0337,
+     "shampoo_250ml::umum::estimasi::need_event::pcs": 0.0,
+     "siap_saji_paket::ibu_hamil::bencana::need_7d::paket": 0.0,
+     "siap_saji_paket::ibu_hamil::estimasi::need_7d::paket": 0.0,
+     "siap_saji_paket::ibu_menyusui::bencana::need_7d::paket": 0.0,
+     "siap_saji_paket::ibu_menyusui::estimasi::need_7d::paket": 176.7312,
+     "siap_saji_paket::lansia::bencana::need_7d::paket": 0.0,
+     "siap_saji_paket::lansia::estimasi::need_7d::paket": 112.9815,
+     "siap_saji_paket::umum::bencana::need_7d::paket": 0.0,
+     "siap_saji_paket::umum::estimasi::need_7d::paket": 0.0,
+     "sikat_gigi::umum::bencana::need_event::pcs": 5.9218,
+     "sikat_gigi::umum::estimasi::need_event::pcs": 88.5608,
+     "spesialis_kesehatan_jiwa_psikiater_dan_psikolog::umum::bencana::need_event::orang": 0.0,
+     "spesialis_kesehatan_jiwa_psikiater_dan_psikolog::umum::estimasi::need_event::orang": 0.0,
+     "tandon_air_1_000_liter::umum::bencana::need_event::unit": 0.0,
+     "tandon_air_1_000_liter::umum::estimasi::need_event::unit": 0.0,
+     "tempat_penyimpanan_pendingin_cold_storage::umum::bencana::need_event::unit": 0.0,
+     "tempat_penyimpanan_pendingin_cold_storage::umum::estimasi::need_event::unit": 0.0,
+     "tempat_sampah::umum::bencana::need_event::unit": 34.3099,
+     "tempat_sampah::umum::estimasi::need_event::unit": 67.058,
+     "tenaga_ahli_gizi::umum::bencana::need_event::orang": 0.0,
+     "tenaga_ahli_gizi::umum::estimasi::need_event::orang": 24.2008,
+     "tenaga_farmasi::umum::bencana::need_event::orang": 32.6391,
+     "tenaga_farmasi::umum::estimasi::need_event::orang": 0.0,
+     "tenaga_kesehatan_lingkungan::umum::bencana::need_event::orang": 0.0,
+     "tenaga_kesehatan_lingkungan::umum::estimasi::need_event::orang": 0.0,
+     "tenaga_kesehatan_masyarakat::umum::bencana::need_event::orang": 0.0,
+     "tenaga_kesehatan_masyarakat::umum::estimasi::need_event::orang": 0.0,
+     "tenda_ibadah::umum::bencana::need_event::unit": 0.0,
+     "tenda_ibadah::umum::estimasi::need_event::unit": 0.0,
+     "tenda_ibu_hamil_beresiko_tinggi::ibu_hamil::bencana::need_event::unit": 0.0,
+     "tenda_ibu_hamil_beresiko_tinggi::ibu_hamil::estimasi::need_event::unit": 0.0,
+     "tenda_keluarga::umum::bencana::need_event::unit": 0.0,
+     "tenda_keluarga::umum::estimasi::need_event::unit": 187.8223,
+     "tenda_kesehatan_rawat_inap::umum::bencana::need_event::unit": 0.0,
+     "tenda_kesehatan_rawat_inap::umum::estimasi::need_event::unit": 0.0,
+     "tenda_kesehatan_rawat_jalan::umum::bencana::need_event::unit": 0.0,
+     "tenda_kesehatan_rawat_jalan::umum::estimasi::need_event::unit": 80.716,
+     "tenda_kesehatan_reproduksi::umum::bencana::need_event::unit": 0.0,
+     "tenda_kesehatan_reproduksi::umum::estimasi::need_event::unit": 0.0,
+     "tenda_layanan::umum::bencana::need_event::unit": 5.7021,
+     "tenda_layanan::umum::estimasi::need_event::unit": 0.2758,
+     "tenda_pengungsi::umum::bencana::need_event::unit": 0.0,
+     "tenda_pengungsi::umum::estimasi::need_event::unit": 80.2927,
+     "tenda_pleton_dengan_velbed::umum::bencana::need_event::unit": 61.0586,
+     "tenda_pleton_dengan_velbed::umum::estimasi::need_event::unit": 0.0,
+     "tenda_pleton_tanpa_velbed::umum::bencana::need_event::unit": 0.0,
+     "tenda_pleton_tanpa_velbed::umum::estimasi::need_event::unit": 0.0,
+     "tenda_ramah_perempuan_dan_anak::umum::bencana::need_event::unit": 0.0,
+     "tenda_ramah_perempuan_dan_anak::umum::estimasi::need_event::unit": 41.0587,
+     "tensimeter::umum::bencana::need_event::unit": 0.0,
+     "tensimeter::umum::estimasi::need_event::unit": 0.0,
+     "tikar::umum::bencana::need_event::unit": 0.0,
+     "tikar::umum::estimasi::need_event::unit": 175.4167,
+     "velbed::umum::bencana::need_event::unit": 0.0,
+     "velbed::umum::estimasi::need_event::unit": 0.0
+    },
+    "nonzero_predictions": {
+     "air_minum::umum::bencana::need_7d::liter": 1.7167,
+     "air_minum::umum::estimasi::need_7d::liter": 655.381,
+     "ambulance::umum::bencana::need_event::unit": 63.5816,
+     "bahan_pokok_lainnya_kg::ibu_hamil::bencana::need_7d::kg": 110.2932,
+     "bahan_pokok_lainnya_kg::ibu_menyusui::bencana::need_7d::kg": 14.2389,
+     "bahan_pokok_lainnya_kg::lansia::bencana::need_7d::kg": 8.2168,
+     "bahan_pokok_lainnya_kg::umum::estimasi::need_7d::kg": 238.3022,
+     "bantal::umum::estimasi::need_event::unit": 85.7577,
+     "bed_rawat_inap::umum::estimasi::need_event::unit": 150.1253,
+     "beras_kg::ibu_hamil::bencana::need_7d::kg": 17.7478,
+     "beras_kg::umum::estimasi::need_7d::kg": 231.8014,
+     "dokter::umum::bencana::need_event::orang": 44.1228,
+     "ember::disabilitas::estimasi::need_event::unit": 85.459,
+     "ember::laki_laki::estimasi::need_event::unit": 102.8266,
+     "gayung::disabilitas::estimasi::need_event::unit": 14.4656,
+     "gayung::laki_laki::bencana::need_event::unit": 68.5067,
+     "gayung::laki_laki::estimasi::need_event::unit": 67.6466,
+     "gayung::perempuan::bencana::need_event::unit": 14.8483,
+     "gayung::perempuan::estimasi::need_event::unit": 119.1476,
+     "gerobak_dorong::umum::bencana::need_event::unit": 58.4285,
+     "gerobak_dorong::umum::estimasi::need_event::unit": 32.351,
+     "jamban::disabilitas::estimasi::need_event::unit": 46.7359,
+     "jamban::laki_laki::bencana::need_event::unit": 4.3778,
+     "jamban::perempuan::bencana::need_event::unit": 1.66,
+     "keran_air::umum::estimasi::need_event::unit": 147.6083,
+     "kit_individu::umum::bencana::need_event::set": 12.5139,
+     "kit_kesehatan_reproduksi::umum::bencana::need_event::set": 11.3549,
+     "kit_neonatal_bayi_baru_lahir::bayi::estimasi::need_event::set": 159.6806,
+     "kursi::umum::estimasi::need_event::unit": 70.3292,
+     "lampu_penerangan_untuk_jamban::laki_laki::bencana::need_event::unit": 33.0205,
+     "lampu_penerangan_untuk_jamban::laki_laki::estimasi::need_event::unit": 196.1655,
+     "lampu_penerangan_untuk_jamban::perempuan::bencana::need_event::unit": 12.9117,
+     "lampu_penerangan_untuk_jamban::perempuan::estimasi::need_event::unit": 177.4079,
+     "lauk_pauk_kkal::ibu_hamil::bencana::need_7d::kkal": 46.163,
+     "lauk_pauk_kkal::ibu_menyusui::estimasi::need_7d::kkal": 244.3616,
+     "lauk_pauk_kkal::umum::estimasi::need_7d::kkal": 256.4618,
+     "matras_velbed::umum::bencana::need_event::unit": 8.0939,
+     "matras_velbed::umum::estimasi::need_event::unit": 167.5164,
+     "pakaian_2set::anak_perempuan_usia_5_12::bencana::need_event::set": 9.6279,
+     "pakaian_2set::anak_perempuan_usia_5_12::estimasi::need_event::set": 122.5163,
+     "pakaian_2set::bayi_laki_laki::estimasi::need_event::set": 43.1667,
+     "pakaian_2set::bayi_perempuan::bencana::need_event::set": 3.4042,
+     "pakaian_2set::laki_laki_dewasa_18_19_59::bencana::need_event::set": 18.2192,
+     "pakaian_2set::laki_laki_dewasa_18_19_59::estimasi::need_event::set": 131.1561,
+     "pakaian_2set::perempuan::estimasi::need_event::set": 96.4485,
+     "pakaian_2set::perempuan_dewasa_18_19_59::bencana::need_event::set": 60.3144,
+     "pakaian_2set::perempuan_dewasa_18_19_59::estimasi::need_event::set": 129.3601,
+     "pakaian_2set::remaja_laki_laki_usia_13_17::bencana::need_event::set": 13.6637,
+     "pakaian_2set::remaja_perempuan_usia_13_17::estimasi::need_event::set": 165.4002,
+     "pakaian_ibadah::perempuan::bencana::need_event::set": 28.8877,
+     "pakaian_ibadah::perempuan::estimasi::need_event::set": 128.7908,
+     "pakaian_ibadah::remaja_laki_laki_usia_13_17::estimasi::need_event::set": 53.1277,
+     "paket_tenda_terpal_tanpa_velbed::umum::bencana::need_event::unit": 29.0943,
+     "paket_tenda_terpal_tanpa_velbed::umum::estimasi::need_event::unit": 7.057,
+     "pasta_gigi_75ml_100gr::umum::estimasi::need_event::pcs": 181.8451,
+     "pel::umum::bencana::need_event::unit": 24.2966,
+     "pel::umum::estimasi::need_event::unit": 49.4892,
+     "pemotong_kuku::umum::bencana::need_event::pcs": 8.092,
+     "pispot::bayi::estimasi::need_event::pcs": 13.4456,
+     "plastik_sampah::disabilitas::bencana::need_7d::lembar": 45.8043,
+     "plastik_sampah::disabilitas::estimasi::need_7d::lembar": 176.3687,
+     "plastik_sampah::laki_laki::estimasi::need_7d::lembar": 9.8667,
+     "popok_anak::bayi::estimasi::need_7d::pcs": 204.1311,
+     "sapu::umum::bencana::need_event::unit": 32.9965,
+     "sapu::umum::estimasi::need_event::unit": 105.1122,
+     "sekop::umum::estimasi::need_event::unit": 97.9575,
+     "shampoo_250ml::umum::bencana::need_event::pcs": 39.0337,
+     "siap_saji_paket::ibu_menyusui::estimasi::need_7d::paket": 176.7312,
+     "siap_saji_paket::lansia::estimasi::need_7d::paket": 112.9815,
+     "sikat_gigi::umum::bencana::need_event::pcs": 5.9218,
+     "sikat_gigi::umum::estimasi::need_event::pcs": 88.5608,
+     "tempat_sampah::umum::bencana::need_event::unit": 34.3099,
+     "tempat_sampah::umum::estimasi::need_event::unit": 67.058,
+     "tenaga_ahli_gizi::umum::estimasi::need_event::orang": 24.2008,
+     "tenaga_farmasi::umum::bencana::need_event::orang": 32.6391,
+     "tenda_keluarga::umum::estimasi::need_event::unit": 187.8223,
+     "tenda_kesehatan_rawat_jalan::umum::estimasi::need_event::unit": 80.716,
+     "tenda_layanan::umum::bencana::need_event::unit": 5.7021,
+     "tenda_layanan::umum::estimasi::need_event::unit": 0.2758,
+     "tenda_pengungsi::umum::estimasi::need_event::unit": 80.2927,
+     "tenda_pleton_dengan_velbed::umum::bencana::need_event::unit": 61.0586,
+     "tenda_ramah_perempuan_dan_anak::umum::estimasi::need_event::unit": 41.0587,
+     "tikar::umum::estimasi::need_event::unit": 175.4167
+    },
+    "informative_heads": 83,
+    "ground_truth": "UNAVAILABLE"
+   }
+  },
+  "sadd": {
+   "status": "SADD_FALLBACK",
+   "reason": "Tidak ada baris SADD terbit untuk desa ini; ditampilkan level induk terdekat sebagai rujukan, bukan kebutuhan aktual desa.",
+   "level": "provinsi",
+   "level_label": "Provinsi",
+   "origin_code": "ID35",
+   "origin_name": "Jawa Timur",
+   "as_village_need": false,
+   "note": "nearest level with published rows; shown at its own level, never copied down or re-coded into the requested region",
+   "provenance": {
+    "access_mode": [
+     "manual_export"
+    ],
+    "measure_kind": [
+     "calculator_estimate",
+     "reported_need"
+    ],
+    "source": [
+     "inalogpal_sadd"
+    ],
+    "source_payload_sha256": [
+     "213ff5e855c651d70c2ff71ac1bb9ce9d85189d2ad4f94d2a7317db42d5d7b4c",
+     "35a9331e23658e94f3eb74ffca0fe612c6fb423560b195c5619ead16a5316f19",
+     "4b6b4895983d602fb4c041e12097a5e0d003789927cd17a3deeb1b1a6457f461",
+     "6a8567768e68df694baca8525d882be3721fcd27e66c8e0da1eca07a12999f70",
+     "70b571eb0b2b7ab686ee63282dd4adab51982bd87624381f50f25676b9a0994a",
+     "720e93b9b08682b0ced1287b8d5c0bd3993dc79d35e18d217d6c20f314f183bb",
+     "806306761b1818f221c0345ff3dfe7f8ccd061ed2eb59841211d3673922c050e",
+     "c051b48241280818c284bfd975ce6cc9ca2689ca1e6271a847d700c1387052fb"
+    ]
+   },
+   "categories": [
+    {
+     "category_code": "air_minum",
+     "item_label": "Air Minum",
+     "unit": "Liter",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "ambulance",
+     "item_label": "Ambulance",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "bahan_pokok_lainnya_kg",
+     "item_label": "Bahan Pokok Lainnya (Kg)",
+     "unit": "Kg",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil",
+      "ibu_menyusui",
+      "lansia",
+      "umum"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "bantal",
+     "item_label": "Bantal",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "bed_rawat_inap",
+     "item_label": "Bed Rawat Inap",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "beras_kg",
+     "item_label": "Beras (Kg)",
+     "unit": "Kg",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil",
+      "ibu_menyusui",
+      "lansia",
+      "umum"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "bidan",
+     "item_label": "Bidan",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "dokter",
+     "item_label": "Dokter",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "ember",
+     "item_label": "Ember",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "disabilitas",
+      "laki_laki",
+      "perempuan"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "gayung",
+     "item_label": "Gayung",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "disabilitas",
+      "laki_laki",
+      "perempuan"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "gerobak_dorong",
+     "item_label": "Gerobak Dorong",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "handuk",
+     "item_label": "Handuk",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "jamban",
+     "item_label": "Jamban",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "disabilitas",
+      "laki_laki",
+      "perempuan"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "keran_air",
+     "item_label": "Keran Air",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "kit_ibu_hamil",
+     "item_label": "Kit Ibu Hamil",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "kit_individu",
+     "item_label": "Kit Individu",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "kit_kesehatan_reproduksi",
+     "item_label": "Kit Kesehatan Reproduksi",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "kit_neonatal_bayi_baru_lahir",
+     "item_label": "Kit Neonatal (Bayi Baru Lahir)",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "bayi"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "kursi",
+     "item_label": "Kursi",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "lampu_penerangan_untuk_jamban",
+     "item_label": "Lampu Penerangan Untuk Jamban",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "disabilitas",
+      "laki_laki",
+      "perempuan"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "lauk_pauk_kkal",
+     "item_label": "Lauk Pauk (Kkal)",
+     "unit": "KKal",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil",
+      "ibu_menyusui",
+      "lansia",
+      "umum"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "lotion_bayi_anak_2th_250ml",
+     "item_label": "Lotion Bayi/Anak <2th 250ml",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "bayi"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "matras_velbed",
+     "item_label": "Matras/Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "meja",
+     "item_label": "Meja",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "pakaian_2set",
+     "item_label": "Pakaian 2set",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "anak_laki_laki_usia_5_12",
+      "anak_perempuan_usia_5_12",
+      "bayi_laki_laki",
+      "bayi_perempuan",
+      "laki_laki",
+      "laki_laki_dewasa_18_19_59",
+      "lansia_laki_laki_60",
+      "lansia_perempuan_60",
+      "perempuan",
+      "perempuan_dewasa_18_19_59",
+      "remaja_laki_laki_usia_13_17",
+      "remaja_perempuan_usia_13_17"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "pakaian_ibadah",
+     "item_label": "Pakaian Ibadah",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "laki_laki",
+      "perempuan",
+      "remaja_laki_laki_usia_13_17",
+      "remaja_perempuan_usia_13_17"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "paket_tenda_terpal_dengan_velbed",
+     "item_label": "Paket Tenda Terpal Dengan Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "paket_tenda_terpal_tanpa_velbed",
+     "item_label": "Paket Tenda Terpal Tanpa Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "pasta_gigi_75ml_100gr",
+     "item_label": "Pasta Gigi 75ml/100gr",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "pekerja_sosial_layanan_sosial",
+     "item_label": "Pekerja Sosial (Layanan Sosial)",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "pel",
+     "item_label": "Pel",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "pembalut_sekali_pakai",
+     "item_label": "Pembalut (sekali pakai)",
+     "unit": "Pack",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "perempuan_dewasa_18_19_59"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "pemotong_kuku",
+     "item_label": "Pemotong Kuku",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "perawat",
+     "item_label": "Perawat",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "pispot",
+     "item_label": "Pispot",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "bayi"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "plastik_sampah",
+     "item_label": "Plastik Sampah",
+     "unit": "Lembar",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "disabilitas",
+      "laki_laki",
+      "perempuan"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "popok_anak",
+     "item_label": "Popok Anak",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "bayi"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "popok_dewasa",
+     "item_label": "Popok Dewasa",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "lansia"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "ruang_ramah_pasutri",
+     "item_label": "Ruang Ramah Pasutri",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "sabun_cuci_200gr",
+     "item_label": "Sabun Cuci 200gr",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "sabun_cuci_piring",
+     "item_label": "Sabun Cuci Piring",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "sabun_mandi_250gr",
+     "item_label": "Sabun Mandi 250gr",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "sapu",
+     "item_label": "Sapu",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "sekop",
+     "item_label": "Sekop",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "selimut",
+     "item_label": "Selimut",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "senter",
+     "item_label": "Senter",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "shampoo_250ml",
+     "item_label": "Shampoo 250ml",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "siap_saji_paket",
+     "item_label": "Siap Saji (Paket)",
+     "unit": "Paket",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil",
+      "ibu_menyusui",
+      "lansia",
+      "umum"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "sikat_gigi",
+     "item_label": "Sikat Gigi",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "spesialis_kesehatan_jiwa_psikiater_dan_psikolog",
+     "item_label": "Spesialis Kesehatan Jiwa (Psikiater Dan Psikolog)",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tandon_air_1_000_liter",
+     "item_label": "Tandon Air (1.000 liter)",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tempat_penyimpanan_pendingin_cold_storage",
+     "item_label": "Tempat Penyimpanan Pendingin (Cold Storage)",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tempat_sampah",
+     "item_label": "Tempat Sampah",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenaga_ahli_gizi",
+     "item_label": "Tenaga Ahli Gizi",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenaga_farmasi",
+     "item_label": "Tenaga Farmasi",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenaga_kesehatan_lingkungan",
+     "item_label": "Tenaga Kesehatan Lingkungan",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenaga_kesehatan_masyarakat",
+     "item_label": "Tenaga Kesehatan Masyarakat",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_ibadah",
+     "item_label": "Tenda Ibadah",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_ibu_hamil_beresiko_tinggi",
+     "item_label": "Tenda Ibu Hamil Beresiko Tinggi",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_keluarga",
+     "item_label": "Tenda Keluarga",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_kesehatan_rawat_inap",
+     "item_label": "Tenda Kesehatan Rawat Inap",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_kesehatan_rawat_jalan",
+     "item_label": "Tenda Kesehatan Rawat Jalan",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_kesehatan_reproduksi",
+     "item_label": "Tenda Kesehatan Reproduksi",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_layanan",
+     "item_label": "Tenda Layanan",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_pengungsi",
+     "item_label": "Tenda Pengungsi",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_pleton_dengan_velbed",
+     "item_label": "Tenda Pleton Dengan Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_pleton_tanpa_velbed",
+     "item_label": "Tenda Pleton Tanpa Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tenda_ramah_perempuan_dan_anak",
+     "item_label": "Tenda Ramah Perempuan Dan Anak",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tensimeter",
+     "item_label": "Tensimeter",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "tikar",
+     "item_label": "Tikar",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    },
+    {
+     "category_code": "velbed",
+     "item_label": "Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "provinsi"
+     ]
+    }
+   ],
+   "categories_total": 71,
+   "rows_total": 214
+  },
+  "itemized_scope": {
+   "artifact": "model/itemized_logistics_dl_model.h5",
+   "artifact_present": false,
+   "output_items": 17,
+   "used_by_payload": false
+  },
+  "building": {
+   "adm4_code": "ID3508130005",
+   "adm4_name": "Kutorenon",
+   "adm3_name": "Sukodono",
+   "adm2_name": "Lumajang",
+   "adm1_name": "Jawa Timur",
+   "building_count": 0,
+   "footprint_area_m2": 0.0,
+   "source": "Microsoft Global Building Footprints",
+   "licence": "ODbL (Microsoft GlobalMLBuildingFootprints release)",
+   "vintage": "release date of the dataset, not a survey date",
+   "semantics": "building presence, never a damage label"
+  },
+  "mcda": {
+   "status": "SEPARATE_FROM_CNN_DNN",
+   "note": "MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi."
+  },
+  "allocation": {
+   "status": "no_records",
+   "items_total": null,
+   "predictions_available": null,
+   "inputs_reason": null
+  }
+ },
+ "ID6201060001": {
+  "admin_code": "ID6201060001",
+  "status": "evaluated",
+  "identity": {
+   "desa": "Sungai Cabang",
+   "kecamatan": "Kumai",
+   "kabupaten": "Kotawaringin Barat",
+   "provinsi": "Kalimantan Tengah"
+  },
+  "badges": {
+   "cnn": "MODEL_INPUT_INVARIANT",
+   "dnn": "SADD_REFERENCE_COMPARED",
+   "sadd": "SADD_LOCAL",
+   "building": "NO_SEGMENTATION",
+   "damage": "NO_VERIFIED_PAIR"
+  },
+  "cnn": {
+   "status": "MODEL_INPUT_INVARIANT",
+   "reason": "Citra tersedia, tetapi model produksi terbukti input-invariant: keluaran tidak bergantung pada citra masukan, sehingga tidak ada mask kerusakan yang dapat dihasilkan. Tidak ada prediksi yang diklaim.",
+   "identity": {
+    "desa": "Sungai Cabang",
+    "kecamatan": "Kumai",
+    "kabupaten": "Kotawaringin Barat",
+    "provinsi": "Kalimantan Tengah"
+   },
+   "model_name": "ResNet50-UNet",
+   "model_hash": "15111febdba088e1",
+   "model_validated": false,
+   "model_verdict": "MODEL_INPUT_INVARIANT",
+   "task_type": "building_damage_segmentation",
+   "image_source": "Landsat Collection 2 Level-2",
+   "reference_source": "Landsat Collection 2 Level-2",
+   "imagery_usability": "USABLE",
+   "best_cloud_cover": 0.0,
+   "scenes_found": 605,
+   "source_mix": [
+    "Landsat Collection 2 Level-2",
+    "Sentinel-2 L2A"
+   ],
+   "resolutions_m": [
+    10,
+    30
+   ],
+   "input_compatibility": "MODEL_REQUIRES_PRE_POST_PAIR_6CH",
+   "pair_status": "NO_VERIFIED_PAIR",
+   "acquisition_date": "2022-05-31T01:19:23.028197Z",
+   "dataset_split": null,
+   "scenes": [
+    "LE07_L2SP_120063_20220531_02_T2",
+    "LE07_L2SP_120063_20231126_02_T2",
+    "LC09_L2SP_119062_20220517_02_T2",
+    "LC09_L2SP_119063_20250525_02_T2"
+   ],
+   "scene_details": [
+    {
+     "scene_id": "LE07_L2SP_120063_20220531_02_T2",
+     "acquisition_date": "2022-05-31T01:19:23.028197Z",
+     "platform": "landsat-7",
+     "mgrs_tile": "120",
+     "collection": "landsat-c2-l2",
+     "image_source": "Landsat Collection 2 Level-2",
+     "cloud_cover": 0.0,
+     "image_resolution_m": 30,
+     "crs": null
+    },
+    {
+     "scene_id": "LE07_L2SP_120063_20231126_02_T2",
+     "acquisition_date": "2023-11-26T00:21:02.974836Z",
+     "platform": "landsat-7",
+     "mgrs_tile": "120",
+     "collection": "landsat-c2-l2",
+     "image_source": "Landsat Collection 2 Level-2",
+     "cloud_cover": 0.0,
+     "image_resolution_m": 30,
+     "crs": null
+    },
+    {
+     "scene_id": "LC09_L2SP_119062_20220517_02_T2",
+     "acquisition_date": "2022-05-17T02:40:18.596581Z",
+     "platform": "landsat-9",
+     "mgrs_tile": "119",
+     "collection": "landsat-c2-l2",
+     "image_source": "Landsat Collection 2 Level-2",
+     "cloud_cover": 0.74,
+     "image_resolution_m": 30,
+     "crs": null
+    },
+    {
+     "scene_id": "LC09_L2SP_119063_20250525_02_T2",
+     "acquisition_date": "2025-05-25T02:40:38.025939Z",
+     "platform": "landsat-9",
+     "mgrs_tile": "119",
+     "collection": "landsat-c2-l2",
+     "image_source": "Landsat Collection 2 Level-2",
+     "cloud_cover": 1.56,
+     "image_resolution_m": 30,
+     "crs": null
+    }
+   ],
+   "sample_count": 4,
+   "inference_status": "NOT_RUN",
+   "prediction_scenes": null,
+   "prediction": null,
+   "pixel_count": null,
+   "probability_statistics": null,
+   "predicted_area": null,
+   "georeference_status": "SPATIAL_MAPPING_UNVERIFIED",
+   "ground_truth": {
+    "status": "GROUND_TRUTH_UNAVAILABLE",
+    "label": "BELUM ADA GROUND TRUTH",
+    "accuracy": null
+   },
+   "model_validation": {
+    "status": "MODEL_INPUT_INVARIANT",
+    "input_invariance": 0.999772840745395,
+    "input_driven_share": 0.00022715925460503605,
+    "note": "Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini."
+   },
+   "metrics": null
+  },
+  "damage": {
+   "adm4_code": "ID6201060001",
+   "status": "NO_VERIFIED_PAIR",
+   "reason": "Tidak ada pasangan citra pre/post xBD yang terverifikasi untuk desa ini; segmentasi kerusakan tidak dijalankan.",
+   "scenes": [],
+   "experiment": {
+    "model_name": "xbd_damage_experiment (compact_unet_6ch)",
+    "model_artifact": "backend/integration_store/segmentation/experiments/model_xbd_damage_best.keras",
+    "task": "building_damage_segmentation",
+    "input": "pre/post 6-channel pair, 256x256",
+    "label_rule": "mask >= 2 (xBD minor/major/destroyed)",
+    "split": "sha256(scene_id) 70/15/15, no scene in two splits",
+    "validated": true,
+    "criteria": {
+     "test_dice_above_0_30": true,
+     "test_iou_above_0_20": true,
+     "responds_to_input": true,
+     "labels_corrected": true,
+     "no_self_pairing": true,
+     "no_split_leakage": true,
+     "eligible_for_promotion": true
+    },
+    "test_scenes": 423,
+    "metrics": {
+     "dice": 0.4129,
+     "iou": 0.3508,
+     "precision": 0.4695,
+     "recall": 0.669,
+     "f1": 0.4602,
+     "micro": {
+      "dice": 0.4885,
+      "iou": 0.3232,
+      "precision": 0.4044,
+      "recall": 0.6167,
+      "f1": 0.4885,
+      "tp": 273486,
+      "fp": 402833,
+      "fn": 169950,
+      "tn": 26875459
+     }
+    },
+    "per_class_recall": {
+     "2": 0.5198,
+     "3": 0.6886,
+     "4": 0.637
+    },
+    "input_dependence": {
+     "zero_input_mean_abs_diff": 0.003134,
+     "random_input_mean_abs_diff": 0.010934,
+     "channel_swapped_mean_abs_diff": 0.003452,
+     "base_output_std": 0.012382,
+     "responds_to_input": true
+    },
+    "promotion": "ELIGIBLE \u2014 manual promotion via version registry required"
+   },
+   "ground_truth": "UNAVAILABLE"
+  },
+  "coverage": {
+   "adm4_code": "ID6201060001",
+   "desa": "Sungai Cabang",
+   "kecamatan": "Kumai",
+   "kabupaten": "Kotawaringin Barat",
+   "provinsi": "Kalimantan Tengah",
+   "centroid": [
+    111.868312,
+    -3.345373
+   ],
+   "bounds": [
+    111.768676,
+    -3.533783,
+    111.983694,
+    -3.156887
+   ],
+   "population": {
+    "value": 698.14,
+    "status": "estimated",
+    "year": 2025,
+    "release": "R2025A_100m",
+    "source": "worldpop",
+    "unit": "people"
+   },
+   "footprint": {
+    "status": "PRESENT",
+    "building_count": 370,
+    "footprint_area_m2": 26476.5,
+    "source": "Microsoft Global Building Footprints"
+   },
+   "building_segmentation": {
+    "status": "ABSENT",
+    "model": null,
+    "imagery": null,
+    "zoom": null,
+    "resolution_m": null,
+    "building_pixels": null,
+    "building_area_m2": null,
+    "mask_path": null,
+    "overlay_path": null,
+    "geojson_path": null,
+    "ground_truth": "FOOTPRINT_CROSSCHECK_ONLY"
+   },
+   "damage_segmentation": {
+    "status": "NO_VERIFIED_PAIR",
+    "model": null,
+    "predicted_pixels": null,
+    "predicted_area_m2": null,
+    "ground_truth": "UNAVAILABLE"
+   },
+   "legacy_model": {
+    "status": "MODEL_INPUT_INVARIANT",
+    "model": null,
+    "verdict": null,
+    "note": "model history only; not a segmentation result"
+   }
+  },
+  "dnn": {
+   "status": "SADD_REFERENCE_COMPARED",
+   "reason": "",
+   "model": {
+    "model_id": "DNN Multi-Output Regression",
+    "model_version": "v20261209_060357",
+    "artifact": "integration_store\\model_registry\\dynamic_dnn_v20261209_060357.keras",
+    "input_dim": 4,
+    "active_targets_count": 214
+   },
+   "reference_label": "SADD_REFERENCE",
+   "reference_scope": "SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.",
+   "predictions_available": 107,
+   "inputs": {
+    "vector": {
+     "population": 698.14,
+     "households": 0.0,
+     "affected_kk": 0.0,
+     "damage_count": 0.0
+    },
+    "order": [
+     "population",
+     "households",
+     "affected_kk",
+     "damage_count"
+    ],
+    "measured": {
+     "population": 698.14,
+     "households": 0.0
+    },
+    "training_constant": {
+     "affected_kk": 0.0,
+     "damage_count": 0.0
+    },
+    "raw_output": null,
+    "clamped": null
+   },
+   "feature_gaps": "affected households no adopted disaster-impact record supplied; damaged buildings no verified building-damage record supplied",
+   "comparison_groups": [
+    {
+     "unit": "kg",
+     "n": 8,
+     "mae": 501.0775,
+     "rmse": 813.8331,
+     "bias": -501.0775,
+     "r2": -0.4346,
+     "zero_prediction_share": 75.0,
+     "rows": [
+      {
+       "category_code": "bahan_pokok_lainnya_kg",
+       "subgroup_code": "ibu_hamil",
+       "horizon": "need_7d",
+       "sadd_reference": 21.0,
+       "prediction": 0.0,
+       "abs_error": 21.0,
+       "signed_error": -21.0
+      },
+      {
+       "category_code": "bahan_pokok_lainnya_kg",
+       "subgroup_code": "ibu_menyusui",
+       "horizon": "need_7d",
+       "sadd_reference": 175.0,
+       "prediction": 0.0,
+       "abs_error": 175.0,
+       "signed_error": -175.0
+      },
+      {
+       "category_code": "bahan_pokok_lainnya_kg",
+       "subgroup_code": "lansia",
+       "horizon": "need_7d",
+       "sadd_reference": 203.0,
+       "prediction": 0.0,
+       "abs_error": 203.0,
+       "signed_error": -203.0
+      },
+      {
+       "category_code": "bahan_pokok_lainnya_kg",
+       "subgroup_code": "umum",
+       "horizon": "need_7d",
+       "sadd_reference": 1694.0,
+       "prediction": 89.8454,
+       "abs_error": 1604.1546,
+       "signed_error": -1604.1546
+      },
+      {
+       "category_code": "beras_kg",
+       "subgroup_code": "ibu_hamil",
+       "horizon": "need_7d",
+       "sadd_reference": 21.0,
+       "prediction": 0.0,
+       "abs_error": 21.0,
+       "signed_error": -21.0
+      },
+      {
+       "category_code": "beras_kg",
+       "subgroup_code": "ibu_menyusui",
+       "horizon": "need_7d",
+       "sadd_reference": 175.0,
+       "prediction": 0.0,
+       "abs_error": 175.0,
+       "signed_error": -175.0
+      },
+      {
+       "category_code": "beras_kg",
+       "subgroup_code": "lansia",
+       "horizon": "need_7d",
+       "sadd_reference": 203.0,
+       "prediction": 0.0,
+       "abs_error": 203.0,
+       "signed_error": -203.0
+      },
+      {
+       "category_code": "beras_kg",
+       "subgroup_code": "umum",
+       "horizon": "need_7d",
+       "sadd_reference": 1694.0,
+       "prediction": 87.5343,
+       "abs_error": 1606.4657,
+       "signed_error": -1606.4657
+      }
+     ],
+     "rows_total": 8
+    },
+    {
+     "unit": "kkal",
+     "n": 4,
+     "mae": 2209154.3827,
+     "rmse": 3539796.915,
+     "bias": -2209154.3827,
+     "r2": -0.6379,
+     "zero_prediction_share": 50.0,
+     "rows": [
+      {
+       "category_code": "lauk_pauk_kkal",
+       "subgroup_code": "ibu_hamil",
+       "horizon": "need_7d",
+       "sadd_reference": 89964.0,
+       "prediction": 0.0,
+       "abs_error": 89964.0,
+       "signed_error": -89964.0
+      },
+      {
+       "category_code": "lauk_pauk_kkal",
+       "subgroup_code": "ibu_menyusui",
+       "horizon": "need_7d",
+       "sadd_reference": 967295.0,
+       "prediction": 93.2699,
+       "abs_error": 967201.7301,
+       "signed_error": -967201.7301
+      },
+      {
+       "category_code": "lauk_pauk_kkal",
+       "subgroup_code": "lansia",
+       "horizon": "need_7d",
+       "sadd_reference": 814247.0,
+       "prediction": 0.0,
+       "abs_error": 814247.0,
+       "signed_error": -814247.0
+      },
+      {
+       "category_code": "lauk_pauk_kkal",
+       "subgroup_code": "umum",
+       "horizon": "need_7d",
+       "sadd_reference": 6965301.0,
+       "prediction": 96.1995,
+       "abs_error": 6965204.8005,
+       "signed_error": -6965204.8005
+      }
+     ],
+     "rows_total": 4
+    },
+    {
+     "unit": "lembar",
+     "n": 3,
+     "mae": 122.8716,
+     "rmse": 139.6074,
+     "bias": -122.8716,
+     "r2": -15.1254,
+     "zero_prediction_share": 33.33,
+     "rows": [
+      {
+       "category_code": "plastik_sampah",
+       "subgroup_code": "disabilitas",
+       "horizon": "need_7d",
+       "sadd_reference": 98.0,
+       "prediction": 68.8388,
+       "abs_error": 29.1612,
+       "signed_error": -29.1612
+      },
+      {
+       "category_code": "plastik_sampah",
+       "subgroup_code": "laki_laki",
+       "horizon": "need_7d",
+       "sadd_reference": 175.0,
+       "prediction": 3.5464,
+       "abs_error": 171.4536,
+       "signed_error": -171.4536
+      },
+      {
+       "category_code": "plastik_sampah",
+       "subgroup_code": "perempuan",
+       "horizon": "need_7d",
+       "sadd_reference": 168.0,
+       "prediction": 0.0,
+       "abs_error": 168.0,
+       "signed_error": -168.0
+      }
+     ],
+     "rows_total": 3
+    },
+    {
+     "unit": "liter",
+     "n": 1,
+     "mae": 135133.0057,
+     "rmse": 135133.0057,
+     "bias": -135133.0057,
+     "r2": null,
+     "zero_prediction_share": 0.0,
+     "rows": [
+      {
+       "category_code": "air_minum",
+       "subgroup_code": "umum",
+       "horizon": "need_7d",
+       "sadd_reference": 135380.0,
+       "prediction": 246.9943,
+       "abs_error": 135133.0057,
+       "signed_error": -135133.0057
+      }
+     ],
+     "rows_total": 1
+    },
+    {
+     "unit": "orang",
+     "n": 9,
+     "mae": 17.6362,
+     "rmse": 46.4455,
+     "bias": -15.9194,
+     "r2": -0.1564,
+     "zero_prediction_share": 88.89,
+     "rows": [
+      {
+       "category_code": "bidan",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 2.0,
+       "prediction": 0.0,
+       "abs_error": 2.0,
+       "signed_error": -2.0
+      },
+      {
+       "category_code": "dokter",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 1.0,
+       "prediction": 0.0,
+       "abs_error": 1.0,
+       "signed_error": -1.0
+      },
+      {
+       "category_code": "pekerja_sosial_layanan_sosial",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 139.0,
+       "prediction": 0.0,
+       "abs_error": 139.0,
+       "signed_error": -139.0
+      },
+      {
+       "category_code": "perawat",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 5.0,
+       "prediction": 0.0,
+       "abs_error": 5.0,
+       "signed_error": -5.0
+      },
+      {
+       "category_code": "spesialis_kesehatan_jiwa_psikiater_dan_psikolog",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 1.0,
+       "prediction": 0.0,
+       "abs_error": 1.0,
+       "signed_error": -1.0
+      },
+      {
+       "category_code": "tenaga_ahli_gizi",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 1.0,
+       "prediction": 8.7255,
+       "abs_error": 7.7255,
+       "signed_error": 7.7255
+      },
+      {
+       "category_code": "tenaga_farmasi",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 1.0,
+       "prediction": 0.0,
+       "abs_error": 1.0,
+       "signed_error": -1.0
+      },
+      {
+       "category_code": "tenaga_kesehatan_lingkungan",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 1.0,
+       "prediction": 0.0,
+       "abs_error": 1.0,
+       "signed_error": -1.0
+      },
+      {
+       "category_code": "tenaga_kesehatan_masyarakat",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 1.0,
+       "prediction": 0.0,
+       "abs_error": 1.0,
+       "signed_error": -1.0
+      }
+     ],
+     "rows_total": 9
+    },
+    {
+     "unit": "pack",
+     "n": 1,
+     "mae": 576.0,
+     "rmse": 576.0,
+     "bias": -576.0,
+     "r2": null,
+     "zero_prediction_share": 100.0,
+     "rows": [
+      {
+       "category_code": "pembalut_sekali_pakai",
+       "subgroup_code": "perempuan_dewasa_18_19_59",
+       "horizon": "need_event",
+       "sadd_reference": 576.0,
+       "prediction": 0.0,
+       "abs_error": 576.0,
+       "signed_error": -576.0
+      }
+     ],
+     "rows_total": 1
+    },
+    {
+     "unit": "paket",
+     "n": 4,
+     "mae": 6206.2998,
+     "rmse": 10268.4643,
+     "bias": -6206.2998,
+     "r2": -0.5808,
+     "zero_prediction_share": 50.0,
+     "rows": [
+      {
+       "category_code": "siap_saji_paket",
+       "subgroup_code": "ibu_hamil",
+       "horizon": "need_7d",
+       "sadd_reference": 210.0,
+       "prediction": 0.0,
+       "abs_error": 210.0,
+       "signed_error": -210.0
+      },
+      {
+       "category_code": "siap_saji_paket",
+       "subgroup_code": "ibu_menyusui",
+       "horizon": "need_7d",
+       "sadd_reference": 2037.0,
+       "prediction": 65.65,
+       "abs_error": 1971.35,
+       "signed_error": -1971.35
+      },
+      {
+       "category_code": "siap_saji_paket",
+       "subgroup_code": "lansia",
+       "horizon": "need_7d",
+       "sadd_reference": 2380.0,
+       "prediction": 43.1507,
+       "abs_error": 2336.8493,
+       "signed_error": -2336.8493
+      },
+      {
+       "category_code": "siap_saji_paket",
+       "subgroup_code": "umum",
+       "horizon": "need_7d",
+       "sadd_reference": 20307.0,
+       "prediction": 0.0,
+       "abs_error": 20307.0,
+       "signed_error": -20307.0
+      }
+     ],
+     "rows_total": 4
+    },
+    {
+     "unit": "pcs",
+     "n": 12,
+     "mae": 912.5411,
+     "rmse": 1202.8416,
+     "bias": -912.5411,
+     "r2": -1.3942,
+     "zero_prediction_share": 66.67,
+     "rows": [
+      {
+       "category_code": "handuk",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 0.0,
+       "abs_error": 967.0,
+       "signed_error": -967.0
+      },
+      {
+       "category_code": "lotion_bayi_anak_2th_250ml",
+       "subgroup_code": "bayi",
+       "horizon": "need_event",
+       "sadd_reference": 8.0,
+       "prediction": 0.0,
+       "abs_error": 8.0,
+       "signed_error": -8.0
+      },
+      {
+       "category_code": "pasta_gigi_75ml_100gr",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 69.3915,
+       "abs_error": 897.6085,
+       "signed_error": -897.6085
+      },
+      {
+       "category_code": "pemotong_kuku",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 0.0,
+       "abs_error": 967.0,
+       "signed_error": -967.0
+      },
+      {
+       "category_code": "pispot",
+       "subgroup_code": "bayi",
+       "horizon": "need_event",
+       "sadd_reference": 8.0,
+       "prediction": 4.6896,
+       "abs_error": 3.3104,
+       "signed_error": -3.3104
+      },
+      {
+       "category_code": "popok_anak",
+       "subgroup_code": "bayi",
+       "horizon": "need_7d",
+       "sadd_reference": 210.0,
+       "prediction": 75.374,
+       "abs_error": 134.626,
+       "signed_error": -134.626
+      },
+      {
+       "category_code": "popok_dewasa",
+       "subgroup_code": "lansia",
+       "horizon": "need_7d",
+       "sadd_reference": 3171.0,
+       "prediction": 0.0,
+       "abs_error": 3171.0,
+       "signed_error": -3171.0
+      },
+      {
+       "category_code": "sabun_cuci_200gr",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 0.0,
+       "abs_error": 967.0,
+       "signed_error": -967.0
+      },
+      {
+       "category_code": "sabun_cuci_piring",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 0.0,
+       "abs_error": 967.0,
+       "signed_error": -967.0
+      },
+      {
+       "category_code": "sabun_mandi_250gr",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 0.0,
+       "abs_error": 967.0,
+       "signed_error": -967.0
+      },
+      {
+       "category_code": "shampoo_250ml",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 0.0,
+       "abs_error": 967.0,
+       "signed_error": -967.0
+      },
+      {
+       "category_code": "sikat_gigi",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 33.0513,
+       "abs_error": 933.9487,
+       "signed_error": -933.9487
+      }
+     ],
+     "rows_total": 12
+    },
+    {
+     "unit": "set",
+     "n": 21,
+     "mae": 263.3462,
+     "rmse": 424.8405,
+     "bias": -257.7282,
+     "r2": -0.5623,
+     "zero_prediction_share": 57.14,
+     "rows": [
+      {
+       "category_code": "kit_ibu_hamil",
+       "subgroup_code": "ibu_hamil",
+       "horizon": "need_event",
+       "sadd_reference": 10.0,
+       "prediction": 0.0,
+       "abs_error": 10.0,
+       "signed_error": -10.0
+      },
+      {
+       "category_code": "kit_individu",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 0.0,
+       "abs_error": 967.0,
+       "signed_error": -967.0
+      },
+      {
+       "category_code": "kit_kesehatan_reproduksi",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 1.0,
+       "prediction": 0.0,
+       "abs_error": 1.0,
+       "signed_error": -1.0
+      },
+      {
+       "category_code": "kit_neonatal_bayi_baru_lahir",
+       "subgroup_code": "bayi",
+       "horizon": "need_event",
+       "sadd_reference": 8.0,
+       "prediction": 59.9355,
+       "abs_error": 51.9355,
+       "signed_error": 51.9355
+      },
+      {
+       "category_code": "pakaian_2set",
+       "subgroup_code": "anak_laki_laki_usia_5_12",
+       "horizon": "need_event",
+       "sadd_reference": 135.0,
+       "prediction": 0.0,
+       "abs_error": 135.0,
+       "signed_error": -135.0
+      },
+      {
+       "category_code": "pakaian_2set",
+       "subgroup_code": "anak_perempuan_usia_5_12",
+       "horizon": "need_event",
+       "sadd_reference": 126.0,
+       "prediction": 47.3745,
+       "abs_error": 78.6255,
+       "signed_error": -78.6255
+      },
+      {
+       "category_code": "pakaian_2set",
+       "subgroup_code": "bayi_laki_laki",
+       "horizon": "need_event",
+       "sadd_reference": 8.0,
+       "prediction": 15.0541,
+       "abs_error": 7.0541,
+       "signed_error": 7.0541
+      },
+      {
+       "category_code": "pakaian_2set",
+       "subgroup_code": "bayi_perempuan",
+       "horizon": "need_event",
+       "sadd_reference": 8.0,
+       "prediction": 0.0,
+       "abs_error": 8.0,
+       "signed_error": -8.0
+      },
+      {
+       "category_code": "pakaian_2set",
+       "subgroup_code": "laki_laki",
+       "horizon": "need_event",
+       "sadd_reference": 977.0,
+       "prediction": 0.0,
+       "abs_error": 977.0,
+       "signed_error": -977.0
+      },
+      {
+       "category_code": "pakaian_2set",
+       "subgroup_code": "laki_laki_dewasa_18_19_59",
+       "horizon": "need_event",
+       "sadd_reference": 587.0,
+       "prediction": 50.0849,
+       "abs_error": 536.9151,
+       "signed_error": -536.9151
+      },
+      {
+       "category_code": "pakaian_2set",
+       "subgroup_code": "lansia_laki_laki_60",
+       "horizon": "need_event",
+       "sadd_reference": 108.0,
+       "prediction": 0.0,
+       "abs_error": 108.0,
+       "signed_error": -108.0
+      },
+      {
+       "category_code": "pakaian_2set",
+       "subgroup_code": "lansia_perempuan_60",
+       "horizon": "need_event",
+       "sadd_reference": 119.0,
+       "prediction": 0.0,
+       "abs_error": 119.0,
+       "signed_error": -119.0
+      }
+     ],
+     "rows_total": 21
+    },
+    {
+     "unit": "unit",
+     "n": 44,
+     "mae": 132.7403,
+     "rmse": 319.976,
+     "bias": -121.7963,
+     "r2": -0.1343,
+     "zero_prediction_share": 45.45,
+     "rows": [
+      {
+       "category_code": "ambulance",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 1.0,
+       "prediction": 0.0,
+       "abs_error": 1.0,
+       "signed_error": -1.0
+      },
+      {
+       "category_code": "bantal",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 32.5677,
+       "abs_error": 934.4323,
+       "signed_error": -934.4323
+      },
+      {
+       "category_code": "bed_rawat_inap",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 967.0,
+       "prediction": 55.5301,
+       "abs_error": 911.4699,
+       "signed_error": -911.4699
+      },
+      {
+       "category_code": "ember",
+       "subgroup_code": "disabilitas",
+       "horizon": "need_event",
+       "sadd_reference": 14.0,
+       "prediction": 30.8842,
+       "abs_error": 16.8842,
+       "signed_error": 16.8842
+      },
+      {
+       "category_code": "ember",
+       "subgroup_code": "laki_laki",
+       "horizon": "need_event",
+       "sadd_reference": 25.0,
+       "prediction": 38.4684,
+       "abs_error": 13.4684,
+       "signed_error": 13.4684
+      },
+      {
+       "category_code": "ember",
+       "subgroup_code": "perempuan",
+       "horizon": "need_event",
+       "sadd_reference": 24.0,
+       "prediction": 0.0,
+       "abs_error": 24.0,
+       "signed_error": -24.0
+      },
+      {
+       "category_code": "gayung",
+       "subgroup_code": "disabilitas",
+       "horizon": "need_event",
+       "sadd_reference": 14.0,
+       "prediction": 5.5673,
+       "abs_error": 8.4327,
+       "signed_error": -8.4327
+      },
+      {
+       "category_code": "gayung",
+       "subgroup_code": "laki_laki",
+       "horizon": "need_event",
+       "sadd_reference": 25.0,
+       "prediction": 25.6915,
+       "abs_error": 0.6915,
+       "signed_error": 0.6915
+      },
+      {
+       "category_code": "gayung",
+       "subgroup_code": "perempuan",
+       "horizon": "need_event",
+       "sadd_reference": 24.0,
+       "prediction": 43.8462,
+       "abs_error": 19.8462,
+       "signed_error": 19.8462
+      },
+      {
+       "category_code": "gerobak_dorong",
+       "subgroup_code": "umum",
+       "horizon": "need_event",
+       "sadd_reference": 33.0,
+       "prediction": 13.1023,
+       "abs_error": 19.8977,
+       "signed_error": -19.8977
+      },
+      {
+       "category_code": "jamban",
+       "subgroup_code": "disabilitas",
+       "horizon": "need_event",
+       "sadd_reference": 1.0,
+       "prediction": 16.7709,
+       "abs_error": 15.7709,
+       "signed_error": 15.7709
+      },
+      {
+       "category_code": "jamban",
+       "subgroup_code": "laki_laki",
+       "horizon": "need_event",
+       "sadd_reference": 25.0,
+       "prediction": 0.0,
+       "abs_error": 25.0,
+       "signed_error": -25.0
+      }
+     ],
+     "rows_total": 44
+    }
+   ],
+   "comparison_pairs": 107,
+   "unit_scope": "Error dihitung per satuan; satuan berbeda tidak digabung.",
+   "reference_kind": "SADD_ESTIMATE",
+   "ground_truth": "UNAVAILABLE",
+   "batch_precomputed": true,
+   "reported_reference": {
+    "status": "REPORTED_NEED_COMPARED",
+    "reason": "",
+    "reference_kind": "SADD_REPORTED_NEED",
+    "reference_scope": "published",
+    "reference_label": "Data Real SADD (entri operator, kebutuhan \u2014 bukan konsumsi, bukan stok)",
+    "predictions_available": 107,
+    "reference_rows": 107,
+    "comparison_pairs": 107,
+    "groups": [
+     {
+      "unit": "kg",
+      "n": 8,
+      "mae": 22.1725,
+      "rmse": 44.3487,
+      "bias": 22.1725,
+      "r2": null,
+      "zero_actual_share": 100.0,
+      "rows": [
+       {
+        "category_code": "bahan_pokok_lainnya_kg",
+        "item_label": "Bahan Pokok Lainnya (Kg)",
+        "subgroup_code": "ibu_hamil",
+        "horizon": "need_7d",
+        "unit": "kg",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "bahan_pokok_lainnya_kg",
+        "item_label": "Bahan Pokok Lainnya (Kg)",
+        "subgroup_code": "ibu_menyusui",
+        "horizon": "need_7d",
+        "unit": "kg",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "bahan_pokok_lainnya_kg",
+        "item_label": "Bahan Pokok Lainnya (Kg)",
+        "subgroup_code": "lansia",
+        "horizon": "need_7d",
+        "unit": "kg",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "bahan_pokok_lainnya_kg",
+        "item_label": "Bahan Pokok Lainnya (Kg)",
+        "subgroup_code": "umum",
+        "horizon": "need_7d",
+        "unit": "kg",
+        "actual": 0.0,
+        "prediction": 89.8454,
+        "difference": 89.8454,
+        "abs_error": 89.8454
+       },
+       {
+        "category_code": "beras_kg",
+        "item_label": "Beras (Kg)",
+        "subgroup_code": "ibu_hamil",
+        "horizon": "need_7d",
+        "unit": "kg",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "beras_kg",
+        "item_label": "Beras (Kg)",
+        "subgroup_code": "ibu_menyusui",
+        "horizon": "need_7d",
+        "unit": "kg",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "beras_kg",
+        "item_label": "Beras (Kg)",
+        "subgroup_code": "lansia",
+        "horizon": "need_7d",
+        "unit": "kg",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "beras_kg",
+        "item_label": "Beras (Kg)",
+        "subgroup_code": "umum",
+        "horizon": "need_7d",
+        "unit": "kg",
+        "actual": 0.0,
+        "prediction": 87.5343,
+        "difference": 87.5343,
+        "abs_error": 87.5343
+       }
+      ]
+     },
+     {
+      "unit": "kkal",
+      "n": 4,
+      "mae": 47.3674,
+      "rmse": 66.9956,
+      "bias": 47.3674,
+      "r2": null,
+      "zero_actual_share": 100.0,
+      "rows": [
+       {
+        "category_code": "lauk_pauk_kkal",
+        "item_label": "Lauk Pauk (Kkal)",
+        "subgroup_code": "ibu_hamil",
+        "horizon": "need_7d",
+        "unit": "kkal",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "lauk_pauk_kkal",
+        "item_label": "Lauk Pauk (Kkal)",
+        "subgroup_code": "ibu_menyusui",
+        "horizon": "need_7d",
+        "unit": "kkal",
+        "actual": 0.0,
+        "prediction": 93.2699,
+        "difference": 93.2699,
+        "abs_error": 93.2699
+       },
+       {
+        "category_code": "lauk_pauk_kkal",
+        "item_label": "Lauk Pauk (Kkal)",
+        "subgroup_code": "lansia",
+        "horizon": "need_7d",
+        "unit": "kkal",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "lauk_pauk_kkal",
+        "item_label": "Lauk Pauk (Kkal)",
+        "subgroup_code": "umum",
+        "horizon": "need_7d",
+        "unit": "kkal",
+        "actual": 0.0,
+        "prediction": 96.1995,
+        "difference": 96.1995,
+        "abs_error": 96.1995
+       }
+      ]
+     },
+     {
+      "unit": "lembar",
+      "n": 3,
+      "mae": 24.1284,
+      "rmse": 39.7968,
+      "bias": 24.1284,
+      "r2": null,
+      "zero_actual_share": 100.0,
+      "rows": [
+       {
+        "category_code": "plastik_sampah",
+        "item_label": "Plastik Sampah",
+        "subgroup_code": "disabilitas",
+        "horizon": "need_7d",
+        "unit": "lembar",
+        "actual": 0.0,
+        "prediction": 68.8388,
+        "difference": 68.8388,
+        "abs_error": 68.8388
+       },
+       {
+        "category_code": "plastik_sampah",
+        "item_label": "Plastik Sampah",
+        "subgroup_code": "laki_laki",
+        "horizon": "need_7d",
+        "unit": "lembar",
+        "actual": 0.0,
+        "prediction": 3.5464,
+        "difference": 3.5464,
+        "abs_error": 3.5464
+       },
+       {
+        "category_code": "plastik_sampah",
+        "item_label": "Plastik Sampah",
+        "subgroup_code": "perempuan",
+        "horizon": "need_7d",
+        "unit": "lembar",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       }
+      ]
+     },
+     {
+      "unit": "liter",
+      "n": 1,
+      "mae": 246.9943,
+      "rmse": 246.9943,
+      "bias": 246.9943,
+      "r2": null,
+      "zero_actual_share": 100.0,
+      "rows": [
+       {
+        "category_code": "air_minum",
+        "item_label": "Air Minum",
+        "subgroup_code": "umum",
+        "horizon": "need_7d",
+        "unit": "liter",
+        "actual": 0.0,
+        "prediction": 246.9943,
+        "difference": 246.9943,
+        "abs_error": 246.9943
+       }
+      ]
+     },
+     {
+      "unit": "orang",
+      "n": 9,
+      "mae": 0.9695,
+      "rmse": 2.9085,
+      "bias": 0.9695,
+      "r2": null,
+      "zero_actual_share": 100.0,
+      "rows": [
+       {
+        "category_code": "bidan",
+        "item_label": "Bidan",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "orang",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "dokter",
+        "item_label": "Dokter",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "orang",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "pekerja_sosial_layanan_sosial",
+        "item_label": "Pekerja Sosial (Layanan Sosial)",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "orang",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "perawat",
+        "item_label": "Perawat",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "orang",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "spesialis_kesehatan_jiwa_psikiater_dan_psikolog",
+        "item_label": "Spesialis Kesehatan Jiwa (Psikiater Dan Psikolog)",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "orang",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tenaga_ahli_gizi",
+        "item_label": "Tenaga Ahli Gizi",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "orang",
+        "actual": 0.0,
+        "prediction": 8.7255,
+        "difference": 8.7255,
+        "abs_error": 8.7255
+       },
+       {
+        "category_code": "tenaga_farmasi",
+        "item_label": "Tenaga Farmasi",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "orang",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tenaga_kesehatan_lingkungan",
+        "item_label": "Tenaga Kesehatan Lingkungan",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "orang",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tenaga_kesehatan_masyarakat",
+        "item_label": "Tenaga Kesehatan Masyarakat",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "orang",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       }
+      ]
+     },
+     {
+      "unit": "pack",
+      "n": 1,
+      "mae": 0.0,
+      "rmse": 0.0,
+      "bias": 0.0,
+      "r2": null,
+      "zero_actual_share": 100.0,
+      "rows": [
+       {
+        "category_code": "pembalut_sekali_pakai",
+        "item_label": "Pembalut (sekali pakai)",
+        "subgroup_code": "perempuan_dewasa_18_19_59",
+        "horizon": "need_event",
+        "unit": "pack",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       }
+      ]
+     },
+     {
+      "unit": "paket",
+      "n": 4,
+      "mae": 27.2002,
+      "rmse": 39.2807,
+      "bias": 27.2002,
+      "r2": null,
+      "zero_actual_share": 100.0,
+      "rows": [
+       {
+        "category_code": "siap_saji_paket",
+        "item_label": "Siap Saji (Paket)",
+        "subgroup_code": "ibu_hamil",
+        "horizon": "need_7d",
+        "unit": "paket",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "siap_saji_paket",
+        "item_label": "Siap Saji (Paket)",
+        "subgroup_code": "ibu_menyusui",
+        "horizon": "need_7d",
+        "unit": "paket",
+        "actual": 0.0,
+        "prediction": 65.65,
+        "difference": 65.65,
+        "abs_error": 65.65
+       },
+       {
+        "category_code": "siap_saji_paket",
+        "item_label": "Siap Saji (Paket)",
+        "subgroup_code": "lansia",
+        "horizon": "need_7d",
+        "unit": "paket",
+        "actual": 0.0,
+        "prediction": 43.1507,
+        "difference": 43.1507,
+        "abs_error": 43.1507
+       },
+       {
+        "category_code": "siap_saji_paket",
+        "item_label": "Siap Saji (Paket)",
+        "subgroup_code": "umum",
+        "horizon": "need_7d",
+        "unit": "paket",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       }
+      ]
+     },
+     {
+      "unit": "pcs",
+      "n": 12,
+      "mae": 15.2089,
+      "rmse": 31.1057,
+      "bias": 15.2089,
+      "r2": null,
+      "zero_actual_share": 100.0,
+      "rows": [
+       {
+        "category_code": "handuk",
+        "item_label": "Handuk",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "lotion_bayi_anak_2th_250ml",
+        "item_label": "Lotion Bayi/Anak <2th 250ml",
+        "subgroup_code": "bayi",
+        "horizon": "need_event",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "pasta_gigi_75ml_100gr",
+        "item_label": "Pasta Gigi 75ml/100gr",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 69.3915,
+        "difference": 69.3915,
+        "abs_error": 69.3915
+       },
+       {
+        "category_code": "pemotong_kuku",
+        "item_label": "Pemotong Kuku",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "pispot",
+        "item_label": "Pispot",
+        "subgroup_code": "bayi",
+        "horizon": "need_event",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 4.6896,
+        "difference": 4.6896,
+        "abs_error": 4.6896
+       },
+       {
+        "category_code": "popok_anak",
+        "item_label": "Popok Anak",
+        "subgroup_code": "bayi",
+        "horizon": "need_7d",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 75.374,
+        "difference": 75.374,
+        "abs_error": 75.374
+       },
+       {
+        "category_code": "popok_dewasa",
+        "item_label": "Popok Dewasa",
+        "subgroup_code": "lansia",
+        "horizon": "need_7d",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "sabun_cuci_200gr",
+        "item_label": "Sabun Cuci 200gr",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "sabun_cuci_piring",
+        "item_label": "Sabun Cuci Piring",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "sabun_mandi_250gr",
+        "item_label": "Sabun Mandi 250gr",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "shampoo_250ml",
+        "item_label": "Shampoo 250ml",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "sikat_gigi",
+        "item_label": "Sikat Gigi",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "pcs",
+        "actual": 0.0,
+        "prediction": 33.0513,
+        "difference": 33.0513,
+        "abs_error": 33.0513
+       }
+      ]
+     },
+     {
+      "unit": "set",
+      "n": 21,
+      "mae": 18.6052,
+      "rmse": 30.0521,
+      "bias": 18.5099,
+      "r2": null,
+      "zero_actual_share": 95.24,
+      "rows": [
+       {
+        "category_code": "kit_ibu_hamil",
+        "item_label": "Kit Ibu Hamil",
+        "subgroup_code": "ibu_hamil",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "kit_individu",
+        "item_label": "Kit Individu",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "kit_kesehatan_reproduksi",
+        "item_label": "Kit Kesehatan Reproduksi",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "kit_neonatal_bayi_baru_lahir",
+        "item_label": "Kit Neonatal (Bayi Baru Lahir)",
+        "subgroup_code": "bayi",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 59.9355,
+        "difference": 59.9355,
+        "abs_error": 59.9355
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "anak_laki_laki_usia_5_12",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "anak_perempuan_usia_5_12",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 47.3745,
+        "difference": 47.3745,
+        "abs_error": 47.3745
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "bayi_laki_laki",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 15.0541,
+        "difference": 15.0541,
+        "abs_error": 15.0541
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "bayi_perempuan",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "laki_laki",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "laki_laki_dewasa_18_19_59",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 50.0849,
+        "difference": 50.0849,
+        "abs_error": 50.0849
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "lansia_laki_laki_60",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "lansia_perempuan_60",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "perempuan",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 37.3417,
+        "difference": 37.3417,
+        "abs_error": 37.3417
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "perempuan_dewasa_18_19_59",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 48.5332,
+        "difference": 48.5332,
+        "abs_error": 48.5332
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "remaja_laki_laki_usia_13_17",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "pakaian_2set",
+        "item_label": "Pakaian 2set",
+        "subgroup_code": "remaja_perempuan_usia_13_17",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 61.7669,
+        "difference": 61.7669,
+        "abs_error": 61.7669
+       },
+       {
+        "category_code": "pakaian_ibadah",
+        "item_label": "Pakaian Ibadah",
+        "subgroup_code": "laki_laki",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "pakaian_ibadah",
+        "item_label": "Pakaian Ibadah",
+        "subgroup_code": "perempuan",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 49.0334,
+        "difference": 49.0334,
+        "abs_error": 49.0334
+       },
+       {
+        "category_code": "pakaian_ibadah",
+        "item_label": "Pakaian Ibadah",
+        "subgroup_code": "remaja_laki_laki_usia_13_17",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 20.5842,
+        "difference": 20.5842,
+        "abs_error": 20.5842
+       },
+       {
+        "category_code": "pakaian_ibadah",
+        "item_label": "Pakaian Ibadah",
+        "subgroup_code": "remaja_perempuan_usia_13_17",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "ruang_ramah_pasutri",
+        "item_label": "Ruang Ramah Pasutri",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "set",
+        "actual": 1.0,
+        "prediction": 0.0,
+        "difference": -1.0,
+        "abs_error": 1.0
+       }
+      ]
+     },
+     {
+      "unit": "unit",
+      "n": 44,
+      "mae": 20.3173,
+      "rmse": 31.4332,
+      "bias": 20.181,
+      "r2": null,
+      "zero_actual_share": 90.91,
+      "rows": [
+       {
+        "category_code": "ambulance",
+        "item_label": "Ambulance",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "bantal",
+        "item_label": "Bantal",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 32.5677,
+        "difference": 32.5677,
+        "abs_error": 32.5677
+       },
+       {
+        "category_code": "bed_rawat_inap",
+        "item_label": "Bed Rawat Inap",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 55.5301,
+        "difference": 55.5301,
+        "abs_error": 55.5301
+       },
+       {
+        "category_code": "ember",
+        "item_label": "Ember",
+        "subgroup_code": "disabilitas",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 30.8842,
+        "difference": 30.8842,
+        "abs_error": 30.8842
+       },
+       {
+        "category_code": "ember",
+        "item_label": "Ember",
+        "subgroup_code": "laki_laki",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 38.4684,
+        "difference": 38.4684,
+        "abs_error": 38.4684
+       },
+       {
+        "category_code": "ember",
+        "item_label": "Ember",
+        "subgroup_code": "perempuan",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "gayung",
+        "item_label": "Gayung",
+        "subgroup_code": "disabilitas",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 5.5673,
+        "difference": 5.5673,
+        "abs_error": 5.5673
+       },
+       {
+        "category_code": "gayung",
+        "item_label": "Gayung",
+        "subgroup_code": "laki_laki",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 25.6915,
+        "difference": 25.6915,
+        "abs_error": 25.6915
+       },
+       {
+        "category_code": "gayung",
+        "item_label": "Gayung",
+        "subgroup_code": "perempuan",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 43.8462,
+        "difference": 43.8462,
+        "abs_error": 43.8462
+       },
+       {
+        "category_code": "gerobak_dorong",
+        "item_label": "Gerobak Dorong",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 13.1023,
+        "difference": 13.1023,
+        "abs_error": 13.1023
+       },
+       {
+        "category_code": "jamban",
+        "item_label": "Jamban",
+        "subgroup_code": "disabilitas",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 16.7709,
+        "difference": 16.7709,
+        "abs_error": 16.7709
+       },
+       {
+        "category_code": "jamban",
+        "item_label": "Jamban",
+        "subgroup_code": "laki_laki",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "jamban",
+        "item_label": "Jamban",
+        "subgroup_code": "perempuan",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "keran_air",
+        "item_label": "Keran Air",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 57.4308,
+        "difference": 57.4308,
+        "abs_error": 57.4308
+       },
+       {
+        "category_code": "kursi",
+        "item_label": "Kursi",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 26.7957,
+        "difference": 26.7957,
+        "abs_error": 26.7957
+       },
+       {
+        "category_code": "lampu_penerangan_untuk_jamban",
+        "item_label": "Lampu Penerangan Untuk Jamban",
+        "subgroup_code": "disabilitas",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "lampu_penerangan_untuk_jamban",
+        "item_label": "Lampu Penerangan Untuk Jamban",
+        "subgroup_code": "laki_laki",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 75.0826,
+        "difference": 75.0826,
+        "abs_error": 75.0826
+       },
+       {
+        "category_code": "lampu_penerangan_untuk_jamban",
+        "item_label": "Lampu Penerangan Untuk Jamban",
+        "subgroup_code": "perempuan",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 66.8665,
+        "difference": 66.8665,
+        "abs_error": 66.8665
+       },
+       {
+        "category_code": "matras_velbed",
+        "item_label": "Matras/Velbed",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 63.8115,
+        "difference": 63.8115,
+        "abs_error": 63.8115
+       },
+       {
+        "category_code": "meja",
+        "item_label": "Meja",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "paket_tenda_terpal_dengan_velbed",
+        "item_label": "Paket Tenda Terpal Dengan Velbed",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "paket_tenda_terpal_tanpa_velbed",
+        "item_label": "Paket Tenda Terpal Tanpa Velbed",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 4.0576,
+        "difference": 4.0576,
+        "abs_error": 4.0576
+       },
+       {
+        "category_code": "pel",
+        "item_label": "Pel",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 18.8797,
+        "difference": 18.8797,
+        "abs_error": 18.8797
+       },
+       {
+        "category_code": "sapu",
+        "item_label": "Sapu",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 40.5436,
+        "difference": 40.5436,
+        "abs_error": 40.5436
+       },
+       {
+        "category_code": "sekop",
+        "item_label": "Sekop",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 36.8344,
+        "difference": 36.8344,
+        "abs_error": 36.8344
+       },
+       {
+        "category_code": "selimut",
+        "item_label": "Selimut",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "senter",
+        "item_label": "Senter",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tandon_air_1_000_liter",
+        "item_label": "Tandon Air (1.000 liter)",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tempat_penyimpanan_pendingin_cold_storage",
+        "item_label": "Tempat Penyimpanan Pendingin (Cold Storage)",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 1.0,
+        "prediction": 0.0,
+        "difference": -1.0,
+        "abs_error": 1.0
+       },
+       {
+        "category_code": "tempat_sampah",
+        "item_label": "Tempat Sampah",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 24.9479,
+        "difference": 24.9479,
+        "abs_error": 24.9479
+       },
+       {
+        "category_code": "tenda_ibadah",
+        "item_label": "Tenda Ibadah",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 1.0,
+        "prediction": 0.0,
+        "difference": -1.0,
+        "abs_error": 1.0
+       },
+       {
+        "category_code": "tenda_ibu_hamil_beresiko_tinggi",
+        "item_label": "Tenda Ibu Hamil Beresiko Tinggi",
+        "subgroup_code": "ibu_hamil",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tenda_keluarga",
+        "item_label": "Tenda Keluarga",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 71.8216,
+        "difference": 71.8216,
+        "abs_error": 71.8216
+       },
+       {
+        "category_code": "tenda_kesehatan_rawat_inap",
+        "item_label": "Tenda Kesehatan Rawat Inap",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tenda_kesehatan_rawat_jalan",
+        "item_label": "Tenda Kesehatan Rawat Jalan",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 30.128,
+        "difference": 30.128,
+        "abs_error": 30.128
+       },
+       {
+        "category_code": "tenda_kesehatan_reproduksi",
+        "item_label": "Tenda Kesehatan Reproduksi",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tenda_layanan",
+        "item_label": "Tenda Layanan",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 1.0,
+        "prediction": 0.0,
+        "difference": -1.0,
+        "abs_error": 1.0
+       },
+       {
+        "category_code": "tenda_pengungsi",
+        "item_label": "Tenda Pengungsi",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 29.6211,
+        "difference": 29.6211,
+        "abs_error": 29.6211
+       },
+       {
+        "category_code": "tenda_pleton_dengan_velbed",
+        "item_label": "Tenda Pleton Dengan Velbed",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tenda_pleton_tanpa_velbed",
+        "item_label": "Tenda Pleton Tanpa Velbed",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tenda_ramah_perempuan_dan_anak",
+        "item_label": "Tenda Ramah Perempuan Dan Anak",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 1.0,
+        "prediction": 15.8568,
+        "difference": 14.8568,
+        "abs_error": 14.8568
+       },
+       {
+        "category_code": "tensimeter",
+        "item_label": "Tensimeter",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       },
+       {
+        "category_code": "tikar",
+        "item_label": "Tikar",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 66.8568,
+        "difference": 66.8568,
+        "abs_error": 66.8568
+       },
+       {
+        "category_code": "velbed",
+        "item_label": "Velbed",
+        "subgroup_code": "umum",
+        "horizon": "need_event",
+        "unit": "unit",
+        "actual": 0.0,
+        "prediction": 0.0,
+        "difference": 0.0,
+        "abs_error": 0.0
+       }
+      ]
+     }
+    ],
+    "unit_scope": "Error dihitung per satuan; satuan berbeda tidak digabung.",
+    "ground_truth": "OPERATOR_REPORTED_NEED"
+   },
+   "batch": {
+    "adm4_code": "ID6201060001",
+    "desa": "Sungai Cabang",
+    "status": "PREDICTION_AVAILABLE",
+    "model_version": "v20261209_060357",
+    "model_artifact": "integration_store/model_registry/dynamic_dnn_v20261209_060357.keras",
+    "features": {
+     "vector": [
+      698.14,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "order": [
+      "population",
+      "households",
+      "affected_kk",
+      "damage_count"
+     ],
+     "measured": {
+      "population": 698.14,
+      "households": 0.0
+     },
+     "constant": {
+      "affected_kk": 0.0,
+      "damage_count": 0.0
+     },
+     "note": "households 0.0 = the constant the artefact was trained on when Dukcapil did not cover this village; affected_kk/damage_count carry zero training variance and are never fed a measured value"
+    },
+    "predictions": {
+     "air_minum::umum::bencana::need_7d::liter": 0.6373,
+     "air_minum::umum::estimasi::need_7d::liter": 246.9943,
+     "ambulance::umum::bencana::need_event::unit": 24.2574,
+     "ambulance::umum::estimasi::need_event::unit": 0.0,
+     "bahan_pokok_lainnya_kg::ibu_hamil::bencana::need_7d::kg": 40.5974,
+     "bahan_pokok_lainnya_kg::ibu_hamil::estimasi::need_7d::kg": 0.0,
+     "bahan_pokok_lainnya_kg::ibu_menyusui::bencana::need_7d::kg": 4.7599,
+     "bahan_pokok_lainnya_kg::ibu_menyusui::estimasi::need_7d::kg": 0.0,
+     "bahan_pokok_lainnya_kg::lansia::bencana::need_7d::kg": 2.5825,
+     "bahan_pokok_lainnya_kg::lansia::estimasi::need_7d::kg": 0.0,
+     "bahan_pokok_lainnya_kg::umum::bencana::need_7d::kg": 0.0,
+     "bahan_pokok_lainnya_kg::umum::estimasi::need_7d::kg": 89.8454,
+     "bantal::umum::bencana::need_event::unit": 0.0,
+     "bantal::umum::estimasi::need_event::unit": 32.5677,
+     "bed_rawat_inap::umum::bencana::need_event::unit": 0.0,
+     "bed_rawat_inap::umum::estimasi::need_event::unit": 55.5301,
+     "beras_kg::ibu_hamil::bencana::need_7d::kg": 6.7007,
+     "beras_kg::ibu_hamil::estimasi::need_7d::kg": 0.0,
+     "beras_kg::ibu_menyusui::bencana::need_7d::kg": 0.0,
+     "beras_kg::ibu_menyusui::estimasi::need_7d::kg": 0.0,
+     "beras_kg::lansia::bencana::need_7d::kg": 0.0,
+     "beras_kg::lansia::estimasi::need_7d::kg": 0.0,
+     "beras_kg::umum::bencana::need_7d::kg": 0.0,
+     "beras_kg::umum::estimasi::need_7d::kg": 87.5343,
+     "bidan::umum::bencana::need_event::orang": 0.0,
+     "bidan::umum::estimasi::need_event::orang": 0.0,
+     "dokter::umum::bencana::need_event::orang": 16.7504,
+     "dokter::umum::estimasi::need_event::orang": 0.0,
+     "ember::disabilitas::bencana::need_event::unit": 0.0,
+     "ember::disabilitas::estimasi::need_event::unit": 30.8842,
+     "ember::laki_laki::bencana::need_event::unit": 0.0,
+     "ember::laki_laki::estimasi::need_event::unit": 38.4684,
+     "ember::perempuan::bencana::need_event::unit": 0.0,
+     "ember::perempuan::estimasi::need_event::unit": 0.0,
+     "gayung::disabilitas::bencana::need_event::unit": 0.0,
+     "gayung::disabilitas::estimasi::need_event::unit": 5.5673,
+     "gayung::laki_laki::bencana::need_event::unit": 25.914,
+     "gayung::laki_laki::estimasi::need_event::unit": 25.6915,
+     "gayung::perempuan::bencana::need_event::unit": 4.9269,
+     "gayung::perempuan::estimasi::need_event::unit": 43.8462,
+     "gerobak_dorong::umum::bencana::need_event::unit": 22.5382,
+     "gerobak_dorong::umum::estimasi::need_event::unit": 13.1023,
+     "handuk::umum::bencana::need_event::pcs": 0.0,
+     "handuk::umum::estimasi::need_event::pcs": 0.0,
+     "jamban::disabilitas::bencana::need_event::unit": 0.0,
+     "jamban::disabilitas::estimasi::need_event::unit": 16.7709,
+     "jamban::laki_laki::bencana::need_event::unit": 1.5813,
+     "jamban::laki_laki::estimasi::need_event::unit": 0.0,
+     "jamban::perempuan::bencana::need_event::unit": 0.0899,
+     "jamban::perempuan::estimasi::need_event::unit": 0.0,
+     "keran_air::umum::bencana::need_event::unit": 0.0,
+     "keran_air::umum::estimasi::need_event::unit": 57.4308,
+     "kit_ibu_hamil::ibu_hamil::bencana::need_event::set": 0.0,
+     "kit_ibu_hamil::ibu_hamil::estimasi::need_event::set": 0.0,
+     "kit_individu::umum::bencana::need_event::set": 5.1615,
+     "kit_individu::umum::estimasi::need_event::set": 0.0,
+     "kit_kesehatan_reproduksi::umum::bencana::need_event::set": 4.2623,
+     "kit_kesehatan_reproduksi::umum::estimasi::need_event::set": 0.0,
+     "kit_neonatal_bayi_baru_lahir::bayi::bencana::need_event::set": 0.0,
+     "kit_neonatal_bayi_baru_lahir::bayi::estimasi::need_event::set": 59.9355,
+     "kursi::umum::bencana::need_event::unit": 0.0,
+     "kursi::umum::estimasi::need_event::unit": 26.7957,
+     "lampu_penerangan_untuk_jamban::disabilitas::bencana::need_event::unit": 0.0,
+     "lampu_penerangan_untuk_jamban::disabilitas::estimasi::need_event::unit": 0.0,
+     "lampu_penerangan_untuk_jamban::laki_laki::bencana::need_event::unit": 12.5961,
+     "lampu_penerangan_untuk_jamban::laki_laki::estimasi::need_event::unit": 75.0826,
+     "lampu_penerangan_untuk_jamban::perempuan::bencana::need_event::unit": 5.405,
+     "lampu_penerangan_untuk_jamban::perempuan::estimasi::need_event::unit": 66.8665,
+     "lauk_pauk_kkal::ibu_hamil::bencana::need_7d::kkal": 17.7995,
+     "lauk_pauk_kkal::ibu_hamil::estimasi::need_7d::kkal": 0.0,
+     "lauk_pauk_kkal::ibu_menyusui::bencana::need_7d::kkal": 0.0,
+     "lauk_pauk_kkal::ibu_menyusui::estimasi::need_7d::kkal": 93.2699,
+     "lauk_pauk_kkal::lansia::bencana::need_7d::kkal": 0.0,
+     "lauk_pauk_kkal::lansia::estimasi::need_7d::kkal": 0.0,
+     "lauk_pauk_kkal::umum::bencana::need_7d::kkal": 0.0,
+     "lauk_pauk_kkal::umum::estimasi::need_7d::kkal": 96.1995,
+     "lotion_bayi_anak_2th_250ml::bayi::bencana::need_event::pcs": 0.0,
+     "lotion_bayi_anak_2th_250ml::bayi::estimasi::need_event::pcs": 0.0,
+     "matras_velbed::umum::bencana::need_event::unit": 3.2132,
+     "matras_velbed::umum::estimasi::need_event::unit": 63.8115,
+     "meja::umum::bencana::need_event::unit": 0.0,
+     "meja::umum::estimasi::need_event::unit": 0.0,
+     "pakaian_2set::anak_laki_laki_usia_5_12::bencana::need_event::set": 0.0,
+     "pakaian_2set::anak_laki_laki_usia_5_12::estimasi::need_event::set": 0.0,
+     "pakaian_2set::anak_perempuan_usia_5_12::bencana::need_event::set": 3.9906,
+     "pakaian_2set::anak_perempuan_usia_5_12::estimasi::need_event::set": 47.3745,
+     "pakaian_2set::bayi_laki_laki::bencana::need_event::set": 0.0,
+     "pakaian_2set::bayi_laki_laki::estimasi::need_event::set": 15.0541,
+     "pakaian_2set::bayi_perempuan::bencana::need_event::set": 2.0481,
+     "pakaian_2set::bayi_perempuan::estimasi::need_event::set": 0.0,
+     "pakaian_2set::laki_laki::bencana::need_event::set": 0.0,
+     "pakaian_2set::laki_laki::estimasi::need_event::set": 0.0,
+     "pakaian_2set::laki_laki_dewasa_18_19_59::bencana::need_event::set": 7.4277,
+     "pakaian_2set::laki_laki_dewasa_18_19_59::estimasi::need_event::set": 50.0849,
+     "pakaian_2set::lansia_laki_laki_60::bencana::need_event::set": 0.0,
+     "pakaian_2set::lansia_laki_laki_60::estimasi::need_event::set": 0.0,
+     "pakaian_2set::lansia_perempuan_60::bencana::need_event::set": 0.0,
+     "pakaian_2set::lansia_perempuan_60::estimasi::need_event::set": 0.0,
+     "pakaian_2set::perempuan::bencana::need_event::set": 0.0,
+     "pakaian_2set::perempuan::estimasi::need_event::set": 37.3417,
+     "pakaian_2set::perempuan_dewasa_18_19_59::bencana::need_event::set": 23.0087,
+     "pakaian_2set::perempuan_dewasa_18_19_59::estimasi::need_event::set": 48.5332,
+     "pakaian_2set::remaja_laki_laki_usia_13_17::bencana::need_event::set": 4.822,
+     "pakaian_2set::remaja_laki_laki_usia_13_17::estimasi::need_event::set": 0.0,
+     "pakaian_2set::remaja_perempuan_usia_13_17::bencana::need_event::set": 0.0,
+     "pakaian_2set::remaja_perempuan_usia_13_17::estimasi::need_event::set": 61.7669,
+     "pakaian_ibadah::laki_laki::bencana::need_event::set": 0.0,
+     "pakaian_ibadah::laki_laki::estimasi::need_event::set": 0.0,
+     "pakaian_ibadah::perempuan::bencana::need_event::set": 10.1926,
+     "pakaian_ibadah::perempuan::estimasi::need_event::set": 49.0334,
+     "pakaian_ibadah::remaja_laki_laki_usia_13_17::bencana::need_event::set": 0.0,
+     "pakaian_ibadah::remaja_laki_laki_usia_13_17::estimasi::need_event::set": 20.5842,
+     "pakaian_ibadah::remaja_perempuan_usia_13_17::bencana::need_event::set": 0.0,
+     "pakaian_ibadah::remaja_perempuan_usia_13_17::estimasi::need_event::set": 0.0,
+     "paket_tenda_terpal_dengan_velbed::umum::bencana::need_event::unit": 0.0,
+     "paket_tenda_terpal_dengan_velbed::umum::estimasi::need_event::unit": 0.0,
+     "paket_tenda_terpal_tanpa_velbed::umum::bencana::need_event::unit": 10.3281,
+     "paket_tenda_terpal_tanpa_velbed::umum::estimasi::need_event::unit": 4.0576,
+     "pasta_gigi_75ml_100gr::umum::bencana::need_event::pcs": 0.0,
+     "pasta_gigi_75ml_100gr::umum::estimasi::need_event::pcs": 69.3915,
+     "pekerja_sosial_layanan_sosial::umum::bencana::need_event::orang": 0.0,
+     "pekerja_sosial_layanan_sosial::umum::estimasi::need_event::orang": 0.0,
+     "pel::umum::bencana::need_event::unit": 7.9906,
+     "pel::umum::estimasi::need_event::unit": 18.8797,
+     "pembalut_sekali_pakai::perempuan_dewasa_18_19_59::bencana::need_event::pack": 0.0,
+     "pembalut_sekali_pakai::perempuan_dewasa_18_19_59::estimasi::need_event::pack": 0.0,
+     "pemotong_kuku::umum::bencana::need_event::pcs": 3.8408,
+     "pemotong_kuku::umum::estimasi::need_event::pcs": 0.0,
+     "perawat::umum::bencana::need_event::orang": 0.0,
+     "perawat::umum::estimasi::need_event::orang": 0.0,
+     "pispot::bayi::bencana::need_event::pcs": 0.0,
+     "pispot::bayi::estimasi::need_event::pcs": 4.6896,
+     "plastik_sampah::disabilitas::bencana::need_7d::lembar": 17.0702,
+     "plastik_sampah::disabilitas::estimasi::need_7d::lembar": 68.8388,
+     "plastik_sampah::laki_laki::bencana::need_7d::lembar": 0.0,
+     "plastik_sampah::laki_laki::estimasi::need_7d::lembar": 3.5464,
+     "plastik_sampah::perempuan::bencana::need_7d::lembar": 0.0,
+     "plastik_sampah::perempuan::estimasi::need_7d::lembar": 0.0,
+     "popok_anak::bayi::bencana::need_7d::pcs": 0.0,
+     "popok_anak::bayi::estimasi::need_7d::pcs": 75.374,
+     "popok_dewasa::lansia::bencana::need_7d::pcs": 0.0,
+     "popok_dewasa::lansia::estimasi::need_7d::pcs": 0.0,
+     "ruang_ramah_pasutri::umum::bencana::need_event::set": 0.0,
+     "ruang_ramah_pasutri::umum::estimasi::need_event::set": 0.0,
+     "sabun_cuci_200gr::umum::bencana::need_event::pcs": 0.0,
+     "sabun_cuci_200gr::umum::estimasi::need_event::pcs": 0.0,
+     "sabun_cuci_piring::umum::bencana::need_event::pcs": 0.0,
+     "sabun_cuci_piring::umum::estimasi::need_event::pcs": 0.0,
+     "sabun_mandi_250gr::umum::bencana::need_event::pcs": 0.0,
+     "sabun_mandi_250gr::umum::estimasi::need_event::pcs": 0.0,
+     "sapu::umum::bencana::need_event::unit": 13.222,
+     "sapu::umum::estimasi::need_event::unit": 40.5436,
+     "sekop::umum::bencana::need_event::unit": 0.0,
+     "sekop::umum::estimasi::need_event::unit": 36.8344,
+     "selimut::umum::bencana::need_event::unit": 0.0,
+     "selimut::umum::estimasi::need_event::unit": 0.0,
+     "senter::umum::bencana::need_event::unit": 0.0,
+     "senter::umum::estimasi::need_event::unit": 0.0,
+     "shampoo_250ml::umum::bencana::need_event::pcs": 14.8553,
+     "shampoo_250ml::umum::estimasi::need_event::pcs": 0.0,
+     "siap_saji_paket::ibu_hamil::bencana::need_7d::paket": 0.0,
+     "siap_saji_paket::ibu_hamil::estimasi::need_7d::paket": 0.0,
+     "siap_saji_paket::ibu_menyusui::bencana::need_7d::paket": 0.0,
+     "siap_saji_paket::ibu_menyusui::estimasi::need_7d::paket": 65.65,
+     "siap_saji_paket::lansia::bencana::need_7d::paket": 0.0,
+     "siap_saji_paket::lansia::estimasi::need_7d::paket": 43.1507,
+     "siap_saji_paket::umum::bencana::need_7d::paket": 0.0,
+     "siap_saji_paket::umum::estimasi::need_7d::paket": 0.0,
+     "sikat_gigi::umum::bencana::need_event::pcs": 3.1841,
+     "sikat_gigi::umum::estimasi::need_event::pcs": 33.0513,
+     "spesialis_kesehatan_jiwa_psikiater_dan_psikolog::umum::bencana::need_event::orang": 0.0,
+     "spesialis_kesehatan_jiwa_psikiater_dan_psikolog::umum::estimasi::need_event::orang": 0.0,
+     "tandon_air_1_000_liter::umum::bencana::need_event::unit": 0.0,
+     "tandon_air_1_000_liter::umum::estimasi::need_event::unit": 0.0,
+     "tempat_penyimpanan_pendingin_cold_storage::umum::bencana::need_event::unit": 0.0,
+     "tempat_penyimpanan_pendingin_cold_storage::umum::estimasi::need_event::unit": 0.0,
+     "tempat_sampah::umum::bencana::need_event::unit": 13.0671,
+     "tempat_sampah::umum::estimasi::need_event::unit": 24.9479,
+     "tenaga_ahli_gizi::umum::bencana::need_event::orang": 0.0,
+     "tenaga_ahli_gizi::umum::estimasi::need_event::orang": 8.7255,
+     "tenaga_farmasi::umum::bencana::need_event::orang": 11.9468,
+     "tenaga_farmasi::umum::estimasi::need_event::orang": 0.0,
+     "tenaga_kesehatan_lingkungan::umum::bencana::need_event::orang": 0.0,
+     "tenaga_kesehatan_lingkungan::umum::estimasi::need_event::orang": 0.0,
+     "tenaga_kesehatan_masyarakat::umum::bencana::need_event::orang": 0.0,
+     "tenaga_kesehatan_masyarakat::umum::estimasi::need_event::orang": 0.0,
+     "tenda_ibadah::umum::bencana::need_event::unit": 0.0,
+     "tenda_ibadah::umum::estimasi::need_event::unit": 0.0,
+     "tenda_ibu_hamil_beresiko_tinggi::ibu_hamil::bencana::need_event::unit": 0.0,
+     "tenda_ibu_hamil_beresiko_tinggi::ibu_hamil::estimasi::need_event::unit": 0.0,
+     "tenda_keluarga::umum::bencana::need_event::unit": 0.0,
+     "tenda_keluarga::umum::estimasi::need_event::unit": 71.8216,
+     "tenda_kesehatan_rawat_inap::umum::bencana::need_event::unit": 0.0,
+     "tenda_kesehatan_rawat_inap::umum::estimasi::need_event::unit": 0.0,
+     "tenda_kesehatan_rawat_jalan::umum::bencana::need_event::unit": 0.0,
+     "tenda_kesehatan_rawat_jalan::umum::estimasi::need_event::unit": 30.128,
+     "tenda_kesehatan_reproduksi::umum::bencana::need_event::unit": 0.0,
+     "tenda_kesehatan_reproduksi::umum::estimasi::need_event::unit": 0.0,
+     "tenda_layanan::umum::bencana::need_event::unit": 1.6991,
+     "tenda_layanan::umum::estimasi::need_event::unit": 0.0,
+     "tenda_pengungsi::umum::bencana::need_event::unit": 0.0,
+     "tenda_pengungsi::umum::estimasi::need_event::unit": 29.6211,
+     "tenda_pleton_dengan_velbed::umum::bencana::need_event::unit": 21.5826,
+     "tenda_pleton_dengan_velbed::umum::estimasi::need_event::unit": 0.0,
+     "tenda_pleton_tanpa_velbed::umum::bencana::need_event::unit": 0.0,
+     "tenda_pleton_tanpa_velbed::umum::estimasi::need_event::unit": 0.0,
+     "tenda_ramah_perempuan_dan_anak::umum::bencana::need_event::unit": 0.0,
+     "tenda_ramah_perempuan_dan_anak::umum::estimasi::need_event::unit": 15.8568,
+     "tensimeter::umum::bencana::need_event::unit": 0.0,
+     "tensimeter::umum::estimasi::need_event::unit": 0.0,
+     "tikar::umum::bencana::need_event::unit": 0.0,
+     "tikar::umum::estimasi::need_event::unit": 66.8568,
+     "velbed::umum::bencana::need_event::unit": 0.0,
+     "velbed::umum::estimasi::need_event::unit": 0.0
+    },
+    "nonzero_predictions": {
+     "air_minum::umum::bencana::need_7d::liter": 0.6373,
+     "air_minum::umum::estimasi::need_7d::liter": 246.9943,
+     "ambulance::umum::bencana::need_event::unit": 24.2574,
+     "bahan_pokok_lainnya_kg::ibu_hamil::bencana::need_7d::kg": 40.5974,
+     "bahan_pokok_lainnya_kg::ibu_menyusui::bencana::need_7d::kg": 4.7599,
+     "bahan_pokok_lainnya_kg::lansia::bencana::need_7d::kg": 2.5825,
+     "bahan_pokok_lainnya_kg::umum::estimasi::need_7d::kg": 89.8454,
+     "bantal::umum::estimasi::need_event::unit": 32.5677,
+     "bed_rawat_inap::umum::estimasi::need_event::unit": 55.5301,
+     "beras_kg::ibu_hamil::bencana::need_7d::kg": 6.7007,
+     "beras_kg::umum::estimasi::need_7d::kg": 87.5343,
+     "dokter::umum::bencana::need_event::orang": 16.7504,
+     "ember::disabilitas::estimasi::need_event::unit": 30.8842,
+     "ember::laki_laki::estimasi::need_event::unit": 38.4684,
+     "gayung::disabilitas::estimasi::need_event::unit": 5.5673,
+     "gayung::laki_laki::bencana::need_event::unit": 25.914,
+     "gayung::laki_laki::estimasi::need_event::unit": 25.6915,
+     "gayung::perempuan::bencana::need_event::unit": 4.9269,
+     "gayung::perempuan::estimasi::need_event::unit": 43.8462,
+     "gerobak_dorong::umum::bencana::need_event::unit": 22.5382,
+     "gerobak_dorong::umum::estimasi::need_event::unit": 13.1023,
+     "jamban::disabilitas::estimasi::need_event::unit": 16.7709,
+     "jamban::laki_laki::bencana::need_event::unit": 1.5813,
+     "jamban::perempuan::bencana::need_event::unit": 0.0899,
+     "keran_air::umum::estimasi::need_event::unit": 57.4308,
+     "kit_individu::umum::bencana::need_event::set": 5.1615,
+     "kit_kesehatan_reproduksi::umum::bencana::need_event::set": 4.2623,
+     "kit_neonatal_bayi_baru_lahir::bayi::estimasi::need_event::set": 59.9355,
+     "kursi::umum::estimasi::need_event::unit": 26.7957,
+     "lampu_penerangan_untuk_jamban::laki_laki::bencana::need_event::unit": 12.5961,
+     "lampu_penerangan_untuk_jamban::laki_laki::estimasi::need_event::unit": 75.0826,
+     "lampu_penerangan_untuk_jamban::perempuan::bencana::need_event::unit": 5.405,
+     "lampu_penerangan_untuk_jamban::perempuan::estimasi::need_event::unit": 66.8665,
+     "lauk_pauk_kkal::ibu_hamil::bencana::need_7d::kkal": 17.7995,
+     "lauk_pauk_kkal::ibu_menyusui::estimasi::need_7d::kkal": 93.2699,
+     "lauk_pauk_kkal::umum::estimasi::need_7d::kkal": 96.1995,
+     "matras_velbed::umum::bencana::need_event::unit": 3.2132,
+     "matras_velbed::umum::estimasi::need_event::unit": 63.8115,
+     "pakaian_2set::anak_perempuan_usia_5_12::bencana::need_event::set": 3.9906,
+     "pakaian_2set::anak_perempuan_usia_5_12::estimasi::need_event::set": 47.3745,
+     "pakaian_2set::bayi_laki_laki::estimasi::need_event::set": 15.0541,
+     "pakaian_2set::bayi_perempuan::bencana::need_event::set": 2.0481,
+     "pakaian_2set::laki_laki_dewasa_18_19_59::bencana::need_event::set": 7.4277,
+     "pakaian_2set::laki_laki_dewasa_18_19_59::estimasi::need_event::set": 50.0849,
+     "pakaian_2set::perempuan::estimasi::need_event::set": 37.3417,
+     "pakaian_2set::perempuan_dewasa_18_19_59::bencana::need_event::set": 23.0087,
+     "pakaian_2set::perempuan_dewasa_18_19_59::estimasi::need_event::set": 48.5332,
+     "pakaian_2set::remaja_laki_laki_usia_13_17::bencana::need_event::set": 4.822,
+     "pakaian_2set::remaja_perempuan_usia_13_17::estimasi::need_event::set": 61.7669,
+     "pakaian_ibadah::perempuan::bencana::need_event::set": 10.1926,
+     "pakaian_ibadah::perempuan::estimasi::need_event::set": 49.0334,
+     "pakaian_ibadah::remaja_laki_laki_usia_13_17::estimasi::need_event::set": 20.5842,
+     "paket_tenda_terpal_tanpa_velbed::umum::bencana::need_event::unit": 10.3281,
+     "paket_tenda_terpal_tanpa_velbed::umum::estimasi::need_event::unit": 4.0576,
+     "pasta_gigi_75ml_100gr::umum::estimasi::need_event::pcs": 69.3915,
+     "pel::umum::bencana::need_event::unit": 7.9906,
+     "pel::umum::estimasi::need_event::unit": 18.8797,
+     "pemotong_kuku::umum::bencana::need_event::pcs": 3.8408,
+     "pispot::bayi::estimasi::need_event::pcs": 4.6896,
+     "plastik_sampah::disabilitas::bencana::need_7d::lembar": 17.0702,
+     "plastik_sampah::disabilitas::estimasi::need_7d::lembar": 68.8388,
+     "plastik_sampah::laki_laki::estimasi::need_7d::lembar": 3.5464,
+     "popok_anak::bayi::estimasi::need_7d::pcs": 75.374,
+     "sapu::umum::bencana::need_event::unit": 13.222,
+     "sapu::umum::estimasi::need_event::unit": 40.5436,
+     "sekop::umum::estimasi::need_event::unit": 36.8344,
+     "shampoo_250ml::umum::bencana::need_event::pcs": 14.8553,
+     "siap_saji_paket::ibu_menyusui::estimasi::need_7d::paket": 65.65,
+     "siap_saji_paket::lansia::estimasi::need_7d::paket": 43.1507,
+     "sikat_gigi::umum::bencana::need_event::pcs": 3.1841,
+     "sikat_gigi::umum::estimasi::need_event::pcs": 33.0513,
+     "tempat_sampah::umum::bencana::need_event::unit": 13.0671,
+     "tempat_sampah::umum::estimasi::need_event::unit": 24.9479,
+     "tenaga_ahli_gizi::umum::estimasi::need_event::orang": 8.7255,
+     "tenaga_farmasi::umum::bencana::need_event::orang": 11.9468,
+     "tenda_keluarga::umum::estimasi::need_event::unit": 71.8216,
+     "tenda_kesehatan_rawat_jalan::umum::estimasi::need_event::unit": 30.128,
+     "tenda_layanan::umum::bencana::need_event::unit": 1.6991,
+     "tenda_pengungsi::umum::estimasi::need_event::unit": 29.6211,
+     "tenda_pleton_dengan_velbed::umum::bencana::need_event::unit": 21.5826,
+     "tenda_ramah_perempuan_dan_anak::umum::estimasi::need_event::unit": 15.8568,
+     "tikar::umum::estimasi::need_event::unit": 66.8568
+    },
+    "informative_heads": 82,
+    "ground_truth": "UNAVAILABLE"
+   }
+  },
+  "sadd": {
+   "status": "SADD_LOCAL",
+   "reason": "",
+   "level": "desa",
+   "origin_code": "ID6201060001",
+   "origin_name": "",
+   "as_village_need": true,
+   "note": "Baris terbit untuk kode ADM4 desa ini.",
+   "provenance": {
+    "access_mode": [
+     "manual_export"
+    ],
+    "measure_kind": [
+     "calculator_estimate",
+     "reported_need"
+    ],
+    "source": [
+     "inalogpal_sadd"
+    ],
+    "source_payload_sha256": [
+     "063d594fa0923f57980cc168c4e0eafa29a1998a46613c9d5ebea12675c0a857",
+     "2cf7c4ff4e61c37d712105e84262130ed4f309e230b40840a8d040dea5fa6665",
+     "400f1b25daa84d50e45d606a5cae61cd1d2da8f8323c9160cad81cb7c04a3517",
+     "5e452f4f33399447671c655986ec7dc12e557fd827a005060cca6a0d4f12ab52",
+     "6cfd98d15b45a62e630718cc83f3667b8c00e37abba7ffc06c9c80488e08af78",
+     "b35260990eadc7b13a102c68479357c0eb429e73ce843872a16bbf92ccba2622",
+     "de09c581c24b25e08177af354c2b2315a08b681c238851582456e26c23e30332",
+     "dec837e99d11f1bfb0ce93b7e926cb22bb49496bb01e18571eeeab41410fc817"
+    ]
+   },
+   "categories": [
+    {
+     "category_code": "air_minum",
+     "item_label": "Air Minum",
+     "unit": "Liter",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "ambulance",
+     "item_label": "Ambulance",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "bahan_pokok_lainnya_kg",
+     "item_label": "Bahan Pokok Lainnya (Kg)",
+     "unit": "Kg",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil",
+      "ibu_menyusui",
+      "lansia",
+      "umum"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "bantal",
+     "item_label": "Bantal",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "bed_rawat_inap",
+     "item_label": "Bed Rawat Inap",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "beras_kg",
+     "item_label": "Beras (Kg)",
+     "unit": "Kg",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil",
+      "ibu_menyusui",
+      "lansia",
+      "umum"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "bidan",
+     "item_label": "Bidan",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "dokter",
+     "item_label": "Dokter",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "ember",
+     "item_label": "Ember",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "disabilitas",
+      "laki_laki",
+      "perempuan"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "gayung",
+     "item_label": "Gayung",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "disabilitas",
+      "laki_laki",
+      "perempuan"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "gerobak_dorong",
+     "item_label": "Gerobak Dorong",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "handuk",
+     "item_label": "Handuk",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "jamban",
+     "item_label": "Jamban",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "disabilitas",
+      "laki_laki",
+      "perempuan"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "keran_air",
+     "item_label": "Keran Air",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "kit_ibu_hamil",
+     "item_label": "Kit Ibu Hamil",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "kit_individu",
+     "item_label": "Kit Individu",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "kit_kesehatan_reproduksi",
+     "item_label": "Kit Kesehatan Reproduksi",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "kit_neonatal_bayi_baru_lahir",
+     "item_label": "Kit Neonatal (Bayi Baru Lahir)",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "bayi"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "kursi",
+     "item_label": "Kursi",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "lampu_penerangan_untuk_jamban",
+     "item_label": "Lampu Penerangan Untuk Jamban",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "disabilitas",
+      "laki_laki",
+      "perempuan"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "lauk_pauk_kkal",
+     "item_label": "Lauk Pauk (Kkal)",
+     "unit": "KKal",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil",
+      "ibu_menyusui",
+      "lansia",
+      "umum"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "lotion_bayi_anak_2th_250ml",
+     "item_label": "Lotion Bayi/Anak <2th 250ml",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "bayi"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "matras_velbed",
+     "item_label": "Matras/Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "meja",
+     "item_label": "Meja",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "pakaian_2set",
+     "item_label": "Pakaian 2set",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "anak_laki_laki_usia_5_12",
+      "anak_perempuan_usia_5_12",
+      "bayi_laki_laki",
+      "bayi_perempuan",
+      "laki_laki",
+      "laki_laki_dewasa_18_19_59",
+      "lansia_laki_laki_60",
+      "lansia_perempuan_60",
+      "perempuan",
+      "perempuan_dewasa_18_19_59",
+      "remaja_laki_laki_usia_13_17",
+      "remaja_perempuan_usia_13_17"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "pakaian_ibadah",
+     "item_label": "Pakaian Ibadah",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "laki_laki",
+      "perempuan",
+      "remaja_laki_laki_usia_13_17",
+      "remaja_perempuan_usia_13_17"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "paket_tenda_terpal_dengan_velbed",
+     "item_label": "Paket Tenda Terpal Dengan Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "paket_tenda_terpal_tanpa_velbed",
+     "item_label": "Paket Tenda Terpal Tanpa Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "pasta_gigi_75ml_100gr",
+     "item_label": "Pasta Gigi 75ml/100gr",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "pekerja_sosial_layanan_sosial",
+     "item_label": "Pekerja Sosial (Layanan Sosial)",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "pel",
+     "item_label": "Pel",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "pembalut_sekali_pakai",
+     "item_label": "Pembalut (sekali pakai)",
+     "unit": "Pack",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "perempuan_dewasa_18_19_59"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "pemotong_kuku",
+     "item_label": "Pemotong Kuku",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "perawat",
+     "item_label": "Perawat",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "pispot",
+     "item_label": "Pispot",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "bayi"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "plastik_sampah",
+     "item_label": "Plastik Sampah",
+     "unit": "Lembar",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "disabilitas",
+      "laki_laki",
+      "perempuan"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "popok_anak",
+     "item_label": "Popok Anak",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "bayi"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "popok_dewasa",
+     "item_label": "Popok Dewasa",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "lansia"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "ruang_ramah_pasutri",
+     "item_label": "Ruang Ramah Pasutri",
+     "unit": "Set",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "sabun_cuci_200gr",
+     "item_label": "Sabun Cuci 200gr",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "sabun_cuci_piring",
+     "item_label": "Sabun Cuci Piring",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "sabun_mandi_250gr",
+     "item_label": "Sabun Mandi 250gr",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "sapu",
+     "item_label": "Sapu",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "sekop",
+     "item_label": "Sekop",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "selimut",
+     "item_label": "Selimut",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "senter",
+     "item_label": "Senter",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "shampoo_250ml",
+     "item_label": "Shampoo 250ml",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "siap_saji_paket",
+     "item_label": "Siap Saji (Paket)",
+     "unit": "Paket",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil",
+      "ibu_menyusui",
+      "lansia",
+      "umum"
+     ],
+     "horizons": [
+      "need_7d"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "sikat_gigi",
+     "item_label": "Sikat Gigi",
+     "unit": "Pcs",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "spesialis_kesehatan_jiwa_psikiater_dan_psikolog",
+     "item_label": "Spesialis Kesehatan Jiwa (Psikiater Dan Psikolog)",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tandon_air_1_000_liter",
+     "item_label": "Tandon Air (1.000 liter)",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tempat_penyimpanan_pendingin_cold_storage",
+     "item_label": "Tempat Penyimpanan Pendingin (Cold Storage)",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tempat_sampah",
+     "item_label": "Tempat Sampah",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenaga_ahli_gizi",
+     "item_label": "Tenaga Ahli Gizi",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenaga_farmasi",
+     "item_label": "Tenaga Farmasi",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenaga_kesehatan_lingkungan",
+     "item_label": "Tenaga Kesehatan Lingkungan",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenaga_kesehatan_masyarakat",
+     "item_label": "Tenaga Kesehatan Masyarakat",
+     "unit": "Orang",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_ibadah",
+     "item_label": "Tenda Ibadah",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_ibu_hamil_beresiko_tinggi",
+     "item_label": "Tenda Ibu Hamil Beresiko Tinggi",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "ibu_hamil"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_keluarga",
+     "item_label": "Tenda Keluarga",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_kesehatan_rawat_inap",
+     "item_label": "Tenda Kesehatan Rawat Inap",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_kesehatan_rawat_jalan",
+     "item_label": "Tenda Kesehatan Rawat Jalan",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_kesehatan_reproduksi",
+     "item_label": "Tenda Kesehatan Reproduksi",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_layanan",
+     "item_label": "Tenda Layanan",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_pengungsi",
+     "item_label": "Tenda Pengungsi",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_pleton_dengan_velbed",
+     "item_label": "Tenda Pleton Dengan Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_pleton_tanpa_velbed",
+     "item_label": "Tenda Pleton Tanpa Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tenda_ramah_perempuan_dan_anak",
+     "item_label": "Tenda Ramah Perempuan Dan Anak",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tensimeter",
+     "item_label": "Tensimeter",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "tikar",
+     "item_label": "Tikar",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    },
+    {
+     "category_code": "velbed",
+     "item_label": "Velbed",
+     "unit": "Unit",
+     "sections": [
+      "bencana",
+      "estimasi"
+     ],
+     "subgroups": [
+      "umum"
+     ],
+     "horizons": [
+      "need_event"
+     ],
+     "levels": [
+      "desa"
+     ]
+    }
+   ],
+   "categories_total": 71,
+   "rows_total": 214
+  },
+  "itemized_scope": {
+   "artifact": "model/itemized_logistics_dl_model.h5",
+   "artifact_present": false,
+   "output_items": 17,
+   "used_by_payload": false
+  },
+  "building": {
+   "adm4_code": "ID6201060001",
+   "adm4_name": "Sungai Cabang",
+   "adm3_name": "Kumai",
+   "adm2_name": "Kotawaringin Barat",
+   "adm1_name": "Kalimantan Tengah",
+   "building_count": 370,
+   "footprint_area_m2": 26476.5,
+   "source": "Microsoft Global Building Footprints",
+   "licence": "ODbL (Microsoft GlobalMLBuildingFootprints release)",
+   "vintage": "release date of the dataset, not a survey date",
+   "semantics": "building presence, never a damage label"
+  },
+  "mcda": {
+   "status": "SEPARATE_FROM_CNN_DNN",
+   "note": "MCDA adalah aturan pembobotan deterministik; tidak memiliki target evaluasi."
+  },
+  "allocation": {
+   "status": "published",
+   "items_total": 107,
+   "predictions_available": 107,
+   "inputs_reason": "affected households no adopted disaster-impact record supplied; damaged buildings no verified building-damage record supplied"
+  }
+ }
+}

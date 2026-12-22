@@ -1,0 +1,6 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+valid rows into groups: 12301
+groups: 1209 sum counts: 12281
+groups skipped before overlap: 380 dropped rows: 380
+sum after skip: 11901

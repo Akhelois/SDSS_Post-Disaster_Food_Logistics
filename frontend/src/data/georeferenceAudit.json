@@ -1,0 +1,481 @@
+{
+ "schema_version": 1,
+ "reference": {
+  "labels": "training/labels/*_post_disaster.json",
+  "targets": "training/targets/*_post_disaster_target.png",
+  "images": "training/images/*_{pre,post}_disaster.png"
+ },
+ "checks": {
+  "internal_consistency": "uid-paired xy↔lng_lat least-squares affine; residual reported in metres",
+  "label_grid": "every xy vertex lies inside [0, metadata.width/height]: the affine is the native chip grid",
+  "independent_scale": "building polygon area in px vs in m² (median over buildings), computed without the affine",
+  "footprint": "adjacent chips of one mosaic abut within 1 px"
+ },
+ "corpus": {
+  "status": "measured",
+  "scenes": 37,
+  "median_gsd_m": 2.5700748,
+  "median_affine_scale_m": 0.45777517755366104,
+  "median_independent_scale_m": 0.45816742913835923,
+  "median_gsd_over_affine": 5.477698101267794,
+  "median_affine_over_independent": 0.9985847809742938,
+  "corr_affine_vs_independent": 0.9997916388643769,
+  "gsd_over_affine_range": [
+   2.7617542199541174,
+   6.488045079697603
+  ],
+  "independent_agrees_share": 1.0
+ },
+ "adjacency": {
+  "palu-tsunami": {
+   "scenes": 113,
+   "adjacent_pairs": 396,
+   "gap_px_max": 8.682503205516569e-08,
+   "gap_px_median": 8.25256631888762e-08,
+   "tolerance_px": 1.0,
+   "verified": true
+  },
+  "hurricane-michael": {
+   "scenes": 343,
+   "adjacent_pairs": 2994,
+   "gap_px_max": 1.1177335953903926e-07,
+   "gap_px_median": 1.0256844734125342e-07,
+   "tolerance_px": 1.0,
+   "verified": true
+  },
+  "santa-rosa-wildfire": {
+   "scenes": 226,
+   "adjacent_pairs": 1800,
+   "gap_px_max": 1.3553799218169482e-07,
+   "gap_px_median": 1.2869795560188496e-07,
+   "tolerance_px": 1.0,
+   "verified": true
+  }
+ },
+ "evaluated_scenes": [
+  {
+   "scene_id": "palu-tsunami_00000108",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.49791133043843505,
+   "affine_scale_y_m": 0.5004235439107299,
+   "independent_scale_m": 0.4991659827962274,
+   "gsd_over_affine": 5.673185821083196,
+   "affine_residual_m_p95": 0.00023798120544751676,
+   "affine_residual_m_max": 0.0003687028765385352,
+   "label_vertices_in_native_frame": true,
+   "pairs": 1231,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000189",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4977909409662651,
+   "affine_scale_y_m": 0.5004765416889111,
+   "independent_scale_m": 0.4991402803625589,
+   "gsd_over_affine": 5.674557866635485,
+   "affine_residual_m_p95": 0.0982948094206474,
+   "affine_residual_m_max": 18.23951745022264,
+   "label_vertices_in_native_frame": true,
+   "pairs": 954,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000057",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4978805131340211,
+   "affine_scale_y_m": 0.500392670445852,
+   "independent_scale_m": 0.49913496882217945,
+   "gsd_over_affine": 5.673536974200929,
+   "affine_residual_m_p95": 9.720593189931229e-05,
+   "affine_residual_m_max": 0.00012762798916965615,
+   "label_vertices_in_native_frame": true,
+   "pairs": 741,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000164",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4978956472690709,
+   "affine_scale_y_m": 0.5004078614526848,
+   "independent_scale_m": 0.4991501238113336,
+   "gsd_over_affine": 5.673364520243461,
+   "affine_residual_m_p95": 0.00036036756245650075,
+   "affine_residual_m_max": 0.0005480493398070236,
+   "label_vertices_in_native_frame": true,
+   "pairs": 2941,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000033",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.497891815988279,
+   "affine_scale_y_m": 0.5004042212839575,
+   "independent_scale_m": 0.499146415697333,
+   "gsd_over_affine": 5.673408176820681,
+   "affine_residual_m_p95": 2.4554510917651318e-05,
+   "affine_residual_m_max": 3.165074312262519e-05,
+   "label_vertices_in_native_frame": true,
+   "pairs": 184,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000115",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4978874567464163,
+   "affine_scale_y_m": 0.500399877881068,
+   "independent_scale_m": 0.4991421571843718,
+   "gsd_over_affine": 5.673457850211912,
+   "affine_residual_m_p95": 0.0003248224321392847,
+   "affine_residual_m_max": 0.000592305703484666,
+   "label_vertices_in_native_frame": true,
+   "pairs": 4293,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000107",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4979075822024137,
+   "affine_scale_y_m": 0.5004198830351319,
+   "independent_scale_m": 0.499162046514527,
+   "gsd_over_affine": 5.673228528686395,
+   "affine_residual_m_p95": 0.0002001334860410524,
+   "affine_residual_m_max": 0.00024287745725936255,
+   "label_vertices_in_native_frame": true,
+   "pairs": 607,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000152",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.49781594924902217,
+   "affine_scale_y_m": 0.5004193393425871,
+   "independent_scale_m": 0.4991259865543318,
+   "gsd_over_affine": 5.674272799538168,
+   "affine_residual_m_p95": 0.056521519273351556,
+   "affine_residual_m_max": 103.68599202138998,
+   "label_vertices_in_native_frame": true,
+   "pairs": 8103,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000132",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.49787591069552617,
+   "affine_scale_y_m": 0.5003882923970412,
+   "independent_scale_m": 0.4991305228680731,
+   "gsd_over_affine": 5.673589421215158,
+   "affine_residual_m_p95": 6.749332981225112e-05,
+   "affine_residual_m_max": 8.511797866016578e-05,
+   "label_vertices_in_native_frame": true,
+   "pairs": 251,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000177",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4979136138006346,
+   "affine_scale_y_m": 0.5004263962462994,
+   "independent_scale_m": 0.49916847508568196,
+   "gsd_over_affine": 5.673159804646417,
+   "affine_residual_m_p95": 0.00033364191068027866,
+   "affine_residual_m_max": 0.0005327207900017479,
+   "label_vertices_in_native_frame": true,
+   "pairs": 1779,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000174",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4979133748416393,
+   "affine_scale_y_m": 0.5004260223317049,
+   "independent_scale_m": 0.49916796302177074,
+   "gsd_over_affine": 5.673162527313925,
+   "affine_residual_m_p95": 0.0003085115184392807,
+   "affine_residual_m_max": 0.0004974224189277575,
+   "label_vertices_in_native_frame": true,
+   "pairs": 2803,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000161",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.49789968969564957,
+   "affine_scale_y_m": 0.500411985001208,
+   "independent_scale_m": 0.49915426076388175,
+   "gsd_over_affine": 5.6733184584362295,
+   "affine_residual_m_p95": 0.0004534786389012544,
+   "affine_residual_m_max": 0.000587357809112383,
+   "label_vertices_in_native_frame": true,
+   "pairs": 2904,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000061",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.49788940382368374,
+   "affine_scale_y_m": 0.5004016470963647,
+   "independent_scale_m": 0.4991436328518192,
+   "gsd_over_affine": 5.673435663234799,
+   "affine_residual_m_p95": 0.00039467251184708787,
+   "affine_residual_m_max": 0.0005433164058083437,
+   "label_vertices_in_native_frame": true,
+   "pairs": 1382,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000099",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4978763278159695,
+   "affine_scale_y_m": 0.5003883571671723,
+   "independent_scale_m": 0.49913062714302686,
+   "gsd_over_affine": 5.673584667885862,
+   "affine_residual_m_p95": 0.00014141928238315245,
+   "affine_residual_m_max": 0.0001836033896985795,
+   "label_vertices_in_native_frame": true,
+   "pairs": 1335,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000153",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4979029751551139,
+   "affine_scale_y_m": 0.5004152176021925,
+   "independent_scale_m": 0.4991573857925351,
+   "gsd_over_affine": 5.673281022512459,
+   "affine_residual_m_p95": 0.00027087849304798406,
+   "affine_residual_m_max": 0.00038782294197694194,
+   "label_vertices_in_native_frame": true,
+   "pairs": 616,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000123",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4978773655722076,
+   "affine_scale_y_m": 0.5003898486462788,
+   "independent_scale_m": 0.4991322686149395,
+   "gsd_over_affine": 5.673572842086402,
+   "affine_residual_m_p95": 0.00028895770758487557,
+   "affine_residual_m_max": 0.0006329078234876238,
+   "label_vertices_in_native_frame": true,
+   "pairs": 2302,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000040",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4979003543635315,
+   "affine_scale_y_m": 0.5004132045194549,
+   "independent_scale_m": 0.4991551973665512,
+   "gsd_over_affine": 5.673310884887567,
+   "affine_residual_m_p95": 0.0002191911381490248,
+   "affine_residual_m_max": 0.0003057622351546552,
+   "label_vertices_in_native_frame": true,
+   "pairs": 451,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000168",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.49789343779934003,
+   "affine_scale_y_m": 0.5004062024296622,
+   "independent_scale_m": 0.4991480798865829,
+   "gsd_over_affine": 5.673389696568811,
+   "affine_residual_m_p95": 0.0003665547759991406,
+   "affine_residual_m_max": 0.0006936766475224273,
+   "label_vertices_in_native_frame": true,
+   "pairs": 1480,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000068",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.49788750662074455,
+   "affine_scale_y_m": 0.5003997276901465,
+   "independent_scale_m": 0.49914200378313717,
+   "gsd_over_affine": 5.6734572818909665,
+   "affine_residual_m_p95": 0.00036846914528934155,
+   "affine_residual_m_max": 0.0005229597875973853,
+   "label_vertices_in_native_frame": true,
+   "pairs": 4827,
+   "independent_scale_agrees": true
+  },
+  {
+   "scene_id": "palu-tsunami_00000154",
+   "status": "affine_from_uid_matched_xy_lng_lat",
+   "label_present": true,
+   "native_px": [
+    1024,
+    1024
+   ],
+   "meta_gsd_m": 2.8247435,
+   "pan_resolution_m": 0.7035197,
+   "off_nadir_deg": 36.436947,
+   "affine_scale_m": 0.4979069923369993,
+   "affine_scale_y_m": 0.5004190396819137,
+   "independent_scale_m": 0.4991615420710022,
+   "gsd_over_affine": 5.673235249703269,
+   "affine_residual_m_p95": 0.00024043993596555553,
+   "affine_residual_m_max": 0.00026693815688407017,
+   "label_vertices_in_native_frame": true,
+   "pairs": 262,
+   "independent_scale_agrees": true
+  }
+ ],
+ "evaluated_scene_count": 20,
+ "spatial_mapping_verified_scenes": 20,
+ "spatial_mapping_status": "SPATIAL_MAPPING_VERIFIED",
+ "conclusion": "metadata.gsd dan affine mengacu pada representasi berbeda: gsd adalah GSD sensor sumber (perpixel asli, off-nadir), sedangkan affine adalah skala grid chip native yang dipakai label dan masker. Skala pixel ADM4 diambil dari affine yang lolos keempat pemeriksaan; gsd tidak dipakai untuk menghitung luas."
+}

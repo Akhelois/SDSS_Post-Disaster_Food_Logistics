@@ -1,0 +1,24 @@
+== NASA FIRMS: 11464
+   event_date present: 11464 | null: 0
+   processed_at present: 11464
+   tz: {'naive': 11464}
+   formats: {'date-only': 11180, 'space-sep': 284}
+   event_date > processed_at by >1d: 0
+== BMKG: 701
+   event_date present: 681 | null: 20
+   processed_at present: 674
+   tz: {'missing': 20, 'utc': 179, 'offset': 498, 'naive': 4}
+   formats: {'empty': 20, 'iso-T': 679, 'space-sep': 1, 'date-only': 1}
+   event_date > processed_at by >1d: 0
+== PetaBencana: 134
+   event_date present: 134 | null: 0
+   processed_at present: 134
+   tz: {'naive': 134}
+   formats: {'space-sep': 134}
+   event_date > processed_at by >1d: 0
+== None: 2
+   event_date present: 0 | null: 2
+   processed_at present: 2
+   tz: {'missing': 2}
+   formats: {'empty': 2}
+   event_date > processed_at by >1d: 0

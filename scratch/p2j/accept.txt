@@ -1,0 +1,33 @@
+=== evaluation endpoint (after warm-up) ===
+ID1371110021 200 2.67s 25150 bytes
+  identity {'desa': 'Lubuk Buaya', 'kecamatan': 'Koto Tangah', 'kabupaten': 'Kota Padang', 'provinsi': 'Sumatera Barat'}
+  population 21507.03 worldpop
+  building {'segmentation_status': 'PREDICTION_AVAILABLE', 'building_pixels': 2894895, 'building_area_m2': 1032119.2, 'segmentation_polygon_count': 1356, 'segmentation_imagery': 'Esri World Imagery', 'segmentation_zoom': 18, 'segmentation_resolution_m': 0.597, 'segmentation_threshold': 0.5, 'segmentation_probability_mean': 0.1723}
+  footprint_check {'source': 'Microsoft Global Building Footprints', 'building_count': 3322, 'footprint_area_m2': 750507.5, 'semantics': 'independent footprint release; not a damage label'}
+  damage NO_VERIFIED_PAIR
+  reported NO_REPORTED_REFERENCE pairs 0
+  sadd {'status': 'SADD_FALLBACK', 'level': 'provinsi', 'categories_total': 71}
+ID6208021004 200 0.45s 25049 bytes
+  identity {'desa': 'Terawan', 'kecamatan': 'Seruyan Raya', 'kabupaten': 'Seruyan', 'provinsi': 'Kalimantan Tengah'}
+  population 8273.9 worldpop
+  building {'segmentation_status': 'PREDICTION_AVAILABLE', 'building_pixels': 124063, 'building_area_m2': 706518.2, 'segmentation_polygon_count': 1616, 'segmentation_imagery': 'Esri World Imagery', 'segmentation_zoom': 16, 'segmentation_resolution_m': 2.386, 'segmentation_threshold': 0.5, 'segmentation_probability_mean': 0.0038}
+  footprint_check {'source': 'Microsoft Global Building Footprints', 'building_count': 2481, 'footprint_area_m2': 411687.0, 'semantics': 'independent footprint release; not a damage label'}
+  damage NO_VERIFIED_PAIR
+  reported NO_REPORTED_REFERENCE pairs 0
+  sadd {'status': 'SADD_FALLBACK', 'level': 'provinsi', 'categories_total': 71}
+ID8106010010 200 0.33s 25150 bytes
+  identity {'desa': 'Waesala', 'kecamatan': 'Huamual Belakang', 'kabupaten': 'Seram Bagian Barat', 'provinsi': 'Maluku'}
+  population 9262.64 worldpop
+  building {'segmentation_status': 'PREDICTION_AVAILABLE', 'building_pixels': 335830, 'building_area_m2': 1910236.9, 'segmentation_polygon_count': 2422, 'segmentation_imagery': 'Esri World Imagery', 'segmentation_zoom': 16, 'segmentation_resolution_m': 2.385, 'segmentation_threshold': 0.5, 'segmentation_probability_mean': 0.0066}
+  footprint_check {'source': 'Microsoft Global Building Footprints', 'building_count': 0, 'footprint_area_m2': 0.0, 'semantics': 'independent footprint release; not a damage label'}
+  damage NO_VERIFIED_PAIR
+  reported NO_REPORTED_REFERENCE pairs 0
+  sadd {'status': 'SADD_FALLBACK', 'level': 'provinsi', 'categories_total': 71}
+ID3671042002 200 0.35s 25064 bytes
+  identity {'desa': 'Gebang Raya', 'kecamatan': 'Periuk', 'kabupaten': 'Kota Tangerang', 'provinsi': 'Banten'}
+  population 34623.67 worldpop
+  building {'segmentation_status': 'PREDICTION_AVAILABLE', 'building_pixels': 1220107, 'building_area_m2': 430062.7, 'segmentation_polygon_count': 2272, 'segmentation_imagery': 'Esri World Imagery', 'segmentation_zoom': 18, 'segmentation_resolution_m': 0.594, 'segmentation_threshold': 0.5, 'segmentation_probability_mean': 0.1743}
+  footprint_check {'source': 'Microsoft Global Building Footprints', 'building_count': 3480, 'footprint_area_m2': 873980.5, 'semantics': 'independent footprint release; not a damage label'}
+  damage NO_VERIFIED_PAIR
+  reported NO_REPORTED_REFERENCE pairs 0
+  sadd {'status': 'SADD_FALLBACK', 'level': 'provinsi', 'categories_total': 71}

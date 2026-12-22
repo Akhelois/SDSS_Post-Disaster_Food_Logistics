@@ -4,7 +4,6 @@ import numpy as np
 import pandas as pd
 
 from config import LOGISTIK_PER_KK
-from services.population import get_population_for_desa
 
 
 def merge_nearby_hubs(cc, min_dist_m):
@@ -47,13 +46,10 @@ def calculate_priority_scores(zones):
     """
     Multi-Criteria Priority Scoring untuk distribusi logistik pasca-bencana.
 
-    PARAMETER (sumber resmi):
-    1. Damage Density    -- Perka BNPB No. 2/2012 (JITUPASNA: jumlah kerusakan bangunan)
-    2. Population        -- populasi terdampak; WorldPop 100m hanya bila nilainya
-                            tercatat di cache (sumber heatmap unggahan sementara).
-                            Selain itu dipakai estimasi KK x 4 (pop_source
-                            'Estimasi KK'), yang bukan data WorldPop.
-    3. Temporal Urgency  -- Sphere Handbook 2018, Ch.6 (Golden Time 72 jam respons darurat)
+    Three documented pillars: georeferenced incident-report count, WorldPop
+    village population, and elapsed-time urgency. A missing pillar makes the
+    score unavailable; population is not a vulnerability index, and elapsed
+    time is not an emergency-duration scenario parameter.
 
     BOBOT (tetap/deterministik):
     Equal weighting method (Dawes, 1979) -- masing-masing 1/3.
@@ -62,53 +58,107 @@ def calculate_priority_scores(zones):
     Min-max normalization per pilar, lalu skor akhir = weighted sum.
 
     KATEGORI PRIORITAS:
-    3 level: Kritis, Siaga, Waspada -- berdasarkan distribusi skor tercile.
+    Fixed documented thresholds: Kritis >= 0.65, Siaga >= 0.40, otherwise Waspada.
     """
     if not zones:
         return zones
 
-    AVG_KK_SIZE = 4
-
     store_pop_map = {}
+    population_year = None
     try:
         from integration.store import IntegrationStore
         _st = IntegrationStore(paths=None)
         _pdoc = _st.read_published("fact_population")
         if _pdoc:
+            _worldpop_rows = []
             for _r in _pdoc.get("rows", []):
                 _ac = str(_r.get("admin_code") or "").strip().upper()
-                _val = _r.get("value")
-                if _ac and isinstance(_val, (int, float)) and float(_val) > 0:
-                    store_pop_map[_ac] = int(round(float(_val)))
+                _source = str(_r.get("source") or "").strip().lower()
+                _year = _r.get("year")
+                _value = _r.get("value")
+                _unit = str(_r.get("unit") or "").strip().lower()
+                if (
+                    len(_ac) == 12
+                    and _ac.startswith("ID")
+                    and _ac[2:].isdigit()
+                    and _source == "worldpop"
+                    and isinstance(_year, (int, float))
+                    and np.isfinite(_year)
+                    and float(_year).is_integer()
+                    and _unit == "people"
+                    and isinstance(_value, (int, float))
+                    and np.isfinite(_value)
+                    and _value >= 0
+                ):
+                    _worldpop_rows.append((_ac, int(_year), float(_value)))
+            if _worldpop_rows:
+                population_year = max(row[1] for row in _worldpop_rows)
+                latest_rows = {}
+                for _ac, _year, _value in _worldpop_rows:
+                    if _year == population_year:
+                        latest_rows.setdefault(_ac, []).append(_value)
+                # A repeated ADM4 key in the selected snapshot is ambiguous;
+                # never let input order silently choose its population value.
+                store_pop_map = {
+                    _ac: values[0]
+                    for _ac, values in latest_rows.items()
+                    if len(values) == 1
+                }
     except Exception:
         store_pop_map = {}
 
-    densities = []
-    populations = []
-    urgencies = []
-
+    eligible = []
     for z in zones:
-        count = z.get('sim_count', z.get('count', 0))
-        desa_name = z.get('desa', '')
-        polygon = z.get('polygon', [])
+        count = z.get('count')
+        population = None
         adm4_code = str(z.get('adm4_code') or z.get('adm4') or '').strip().upper()
+        if adm4_code:
+            population = store_pop_map.get(adm4_code)
+        elapsed = z.get('elapsed_hours')
 
-        wp_pop = store_pop_map.get(adm4_code) if adm4_code else None
-        if wp_pop is None:
-            wp_pop = get_population_for_desa(desa_name, polygon)
-        affected_est = max(count * AVG_KK_SIZE, AVG_KK_SIZE)
-        capped_max = max(affected_est, int(count * 4.5))
-        if wp_pop is not None and wp_pop > 0:
-            z['population'] = min(wp_pop, capped_max)
-            z['pop_source'] = 'WorldPop' if wp_pop <= capped_max else 'Estimasi KK'
-        else:
-            z['population'] = affected_est
-            z['pop_source'] = 'Estimasi KK'
+        valid_count = isinstance(count, (int, float)) and np.isfinite(count) and count >= 0
+        valid_population = isinstance(population, (int, float)) and np.isfinite(population) and population >= 0
+        event_date = z.get('event_date')
+        valid_event_date = (
+            event_date is not None
+            and bool(str(event_date).strip())
+            and pd.notna(pd.to_datetime(event_date, errors='coerce'))
+        )
+        valid_elapsed = (
+            valid_event_date
+            and isinstance(elapsed, (int, float))
+            and np.isfinite(elapsed)
+            and elapsed >= 0
+        )
+        z['population'] = population if valid_population else None
+        z['pop_source'] = 'WorldPop' if valid_population else None
+        z['required_pillars'] = 3
+        z['available_pillars'] = sum((valid_count, valid_population, valid_elapsed))
+        z['completeness_ratio'] = round(z['available_pillars'] / 3, 4)
+        z['priority_pillars_provenance'] = {
+            'kerusakan_fisik': {'status': 'observed' if valid_count else 'unavailable', 'source': 'georeferenced incident report points (count)'},
+            'demografi_terdampak': {
+                'status': 'estimated' if valid_population else 'unavailable',
+                'source': 'WorldPop' if valid_population else None,
+                'admin_code': adm4_code if valid_population else None,
+                'year': population_year if valid_population else None,
+                'unit': 'people' if valid_population else None,
+            },
+            'waktu_kritis': {'status': 'observed' if valid_elapsed else 'unavailable', 'source': 'elapsed_hours'},
+        }
+        if not (valid_count and valid_population and valid_elapsed):
+            z.update(priority_score=None, priority_pct=None, priority_label='Tidak tersedia', priority_rank=None, priority_pillars=None)
+            continue
 
-        densities.append(count)
-        populations.append(z['population'])
+        eligible.append((z, float(count), float(population), float(elapsed)))
 
-        elapsed = z.get('elapsed_hours', 0)
+    if not eligible:
+        return zones
+
+    densities = [row[1] for row in eligible]
+    populations = [row[2] for row in eligible]
+    urgencies = []
+    for z, count, population, elapsed in eligible:
         if elapsed <= 0:
             urgency = 1.0
         elif elapsed <= 6:
@@ -137,7 +187,7 @@ def calculate_priority_scores(zones):
     W_URGENCY = 1.0 / 3.0
 
     raw_scores = []
-    for i in range(len(zones)):
+    for i in range(len(eligible)):
         s = (W_DENSITY * d_norm[i] +
              W_POPULATION * p_norm[i] +
              W_URGENCY * urgencies[i])
@@ -146,11 +196,11 @@ def calculate_priority_scores(zones):
     min_s = min(raw_scores)
     max_s = max(raw_scores)
 
-    for i, z in enumerate(zones):
+    for i, (z, _, _, _) in enumerate(eligible):
         if max_s > min_s:
             scaled_score = 0.15 + ((raw_scores[i] - min_s) / (max_s - min_s)) * 0.83
         else:
-            scaled_score = 0.75
+            scaled_score = raw_scores[i]
 
         pillar_damage = round(d_norm[i], 4)
         pillar_pop = round(p_norm[i], 4)
@@ -169,9 +219,8 @@ def calculate_priority_scores(zones):
             'kontribusi_waktu': round(W_URGENCY * pillar_urgency, 4)
         }
 
-    zones.sort(key=lambda x: x['priority_score'], reverse=True)
-
-    for rank, z in enumerate(zones, 1):
+    ranked = sorted((row[0] for row in eligible), key=lambda x: x['priority_score'], reverse=True)
+    for rank, z in enumerate(ranked, 1):
         z['priority_rank'] = rank
         score = z['priority_score']
         if score >= 0.65:

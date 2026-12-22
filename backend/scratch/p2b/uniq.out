@@ -1,0 +1,6 @@
+rows: 12293
+A exact+exact: unique=1713 reduction=86.1% merged=10580
+B round5+exact: unique=1713 reduction=86.1% merged=10580
+C round5+dateonly: unique=1566 reduction=87.3% merged=10727
+event_date tz: {'missing': 22, 'utc': 179, 'offset': 494, 'naive': 11598}
+utc rows: 179 | date-only(direct) vs date-only(+7h) may differ

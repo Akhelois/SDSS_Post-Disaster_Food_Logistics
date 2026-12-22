@@ -1,0 +1,6 @@
+reported rows 60744 nonzero 6616
+nonzero adm4 2525
+cats nonzero [('ruang_ramah_pasutri', 547), ('tempat_penyimpanan_pendingin_cold_storage', 547), ('tenda_ibadah', 547), ('tenda_layanan', 547), ('tenda_ramah_perempuan_dan_anak', 547), ('pakaian_2set', 456), ('bahan_pokok_lainnya_kg', 152), ('beras_kg', 152), ('lauk_pauk_kkal', 152), ('pakaian_ibadah', 152)]
+{'admin_code': 'ID11', 'granularity': 'adm1', 'category_code': 'air_minum', 'value': 401380.0, 'horizon': 'need_7d', 'unit': 'calc_unit', 'section': 'bencana'}
+{'admin_code': 'ID11', 'granularity': 'adm1', 'category_code': 'ambulance', 'value': 1.0, 'horizon': 'need_event', 'unit': 'calc_unit', 'section': 'bencana'}
+{'admin_code': 'ID11', 'granularity': 'adm1', 'category_code': 'bahan_pokok_lainnya_kg', 'value': 56.0, 'horizon': 'need_7d', 'unit': 'calc_unit', 'section': 'bencana'}

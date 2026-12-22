@@ -1,0 +1,24 @@
+== NASA FIRMS: 11460 rows
+   identical full-record extra rows: 0
+   same coord+date extra rows: 10478
+   coords with >1 distinct date: 118
+   distinct scene_id 1042, repeated scene_id 336
+
+== BMKG: 697 rows
+   identical full-record extra rows: 0
+   same coord+date extra rows: 102
+   coords with >1 distinct date: 47
+   distinct scene_id 697, repeated scene_id 0
+
+== PetaBencana: 134 rows
+   identical full-record extra rows: 0
+   same coord+date extra rows: 0
+   coords with >1 distinct date: 0
+   distinct scene_id 134, repeated scene_id 0
+
+== None: 2 rows
+   identical full-record extra rows: 0
+   same coord+date extra rows: 0
+   coords with >1 distinct date: 0
+   distinct scene_id 1, repeated scene_id 1
+

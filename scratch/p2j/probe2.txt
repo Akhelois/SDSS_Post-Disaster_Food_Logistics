@@ -1,0 +1,24 @@
+ID1371110021 200 1.23 bytes 23797
+  badges {'cnn': 'MODEL_INPUT_INVARIANT', 'dnn': 'PREDICTION_ONLY', 'sadd': 'SADD_FALLBACK', 'building': 'PREDICTION_AVAILABLE', 'damage': 'NO_VERIFIED_PAIR'}
+  building {'building_pixels': 2894895, 'building_area_m2': 1032119.2, 'polygon_count': None, 'segmentation_imagery': 'Esri World Imagery', 'segmentation_zoom': 18, 'mask_path': 'backend/integration_store/buildings_tiled/mask_ID1371110021.png', 'overlay_path': 'backend/integration_store/buildings_tiled/overlay_ID1371110021.png', 'geojson_path': 'backend/integration_store/buildings_tiled/geojson_ID1371110021.json'}
+  damage {'status': 'NO_VERIFIED_PAIR'}
+  reported {'status': 'NO_PREDICTION', 'reference_rows': 0, 'comparison_pairs': 0, 'predictions_available': 0}
+  sadd {'status': 'SADD_FALLBACK', 'level': 'provinsi', 'categories_total': 71, 'rows_total': 214}
+ID6208021004 200 0.36 bytes 23704
+  badges {'cnn': 'MODEL_INPUT_INVARIANT', 'dnn': 'PREDICTION_ONLY', 'sadd': 'SADD_FALLBACK', 'building': 'PREDICTION_AVAILABLE', 'damage': 'NO_VERIFIED_PAIR'}
+  building {'building_pixels': 124063, 'building_area_m2': 706518.2, 'polygon_count': None, 'segmentation_imagery': 'Esri World Imagery', 'segmentation_zoom': 16, 'mask_path': 'backend/integration_store/buildings_tiled/mask_ID6208021004.png', 'overlay_path': 'backend/integration_store/buildings_tiled/overlay_ID6208021004.png', 'geojson_path': 'backend/integration_store/buildings_tiled/geojson_ID6208021004.json'}
+  damage {'status': 'NO_VERIFIED_PAIR'}
+  reported {'status': 'NO_PREDICTION', 'reference_rows': 0, 'comparison_pairs': 0, 'predictions_available': 0}
+  sadd {'status': 'SADD_FALLBACK', 'level': 'provinsi', 'categories_total': 71, 'rows_total': 214}
+ID8106010010 200 0.3 bytes 23807
+  badges {'cnn': 'MODEL_INPUT_INVARIANT', 'dnn': 'PREDICTION_ONLY', 'sadd': 'SADD_FALLBACK', 'building': 'PREDICTION_AVAILABLE', 'damage': 'NO_VERIFIED_PAIR'}
+  building {'building_pixels': 335830, 'building_area_m2': 1910236.9, 'polygon_count': None, 'segmentation_imagery': 'Esri World Imagery', 'segmentation_zoom': 16, 'mask_path': 'backend/integration_store/buildings_tiled/mask_ID8106010010.png', 'overlay_path': 'backend/integration_store/buildings_tiled/overlay_ID8106010010.png', 'geojson_path': 'backend/integration_store/buildings_tiled/geojson_ID8106010010.json'}
+  damage {'status': 'NO_VERIFIED_PAIR'}
+  reported {'status': 'NO_PREDICTION', 'reference_rows': 0, 'comparison_pairs': 0, 'predictions_available': 0}
+  sadd {'status': 'SADD_FALLBACK', 'level': 'provinsi', 'categories_total': 71, 'rows_total': 214}
+ID3671042002 200 0.31 bytes 23722
+  badges {'cnn': 'MODEL_INPUT_INVARIANT', 'dnn': 'PREDICTION_ONLY', 'sadd': 'SADD_FALLBACK', 'building': 'PREDICTION_AVAILABLE', 'damage': 'NO_VERIFIED_PAIR'}
+  building {'building_pixels': 1220107, 'building_area_m2': 430062.7, 'polygon_count': None, 'segmentation_imagery': 'Esri World Imagery', 'segmentation_zoom': 18, 'mask_path': 'backend/integration_store/buildings_tiled/mask_ID3671042002.png', 'overlay_path': 'backend/integration_store/buildings_tiled/overlay_ID3671042002.png', 'geojson_path': 'backend/integration_store/buildings_tiled/geojson_ID3671042002.json'}
+  damage {'status': 'NO_VERIFIED_PAIR'}
+  reported {'status': 'NO_PREDICTION', 'reference_rows': 0, 'comparison_pairs': 0, 'predictions_available': 0}
+  sadd {'status': 'SADD_FALLBACK', 'level': 'provinsi', 'categories_total': 71, 'rows_total': 214}

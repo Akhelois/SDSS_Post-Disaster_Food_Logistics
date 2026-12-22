@@ -241497,6 +241497,1806 @@
           2.150509
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "bmkg_2026-12-20T06:45:43+00:00_-2.75,122.17",
+        "processed_at": "2026-12-21T18:13:15.386106",
+        "status": "active",
+        "disaster_type": "Gempa Bumi",
+        "wilayah": "Pusat gempa berada di laut 30 km timur Morowali (Desa Bahomakmur)",
+        "source": "BMKG",
+        "event_date": "2026-12-20T06:45:43+00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.122679,
+          -2.817483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "bmkg_2026-12-19T06:03:03+00:00_-4.92,130.44",
+        "processed_at": "2026-12-21T18:13:16.615895",
+        "status": "active",
+        "disaster_type": "Gempa Bumi",
+        "wilayah": "201 km BaratDaya SERAMBAGIANTIMUR-MALUKU (Desa Pulau Hatta)",
+        "source": "BMKG",
+        "event_date": "2026-12-19T06:03:03+00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.045155,
+          -4.590264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_bmkg_2026-12-19T06:03:03+00:00_-4.92,130.44_scan",
+        "processed_at": "2026-12-21T18:13:17.434749",
+        "status": "active",
+        "disaster_type": "Gempa Bumi",
+        "wilayah": "201 km BaratDaya SERAMBAGIANTIMUR-MALUKU (Desa Pulau Hatta)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:13:16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.045155,
+          -4.590264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.9,
+        "scene_id": "bmkg_2026-12-18T07:06:49+00:00_-9.74,121.39",
+        "processed_at": "2026-12-21T18:13:18.827643",
+        "status": "active",
+        "disaster_type": "Gempa Bumi",
+        "wilayah": "102 km BaratLaut SABURAIJUA-NTT (Desa Kabaru)",
+        "source": "BMKG",
+        "event_date": "2026-12-18T07:06:49+00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.79725,
+          -10.034125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_bmkg_2026-12-18T07:06:49+00:00_-9.74,121.39_scan",
+        "processed_at": "2026-12-21T18:13:19.726139",
+        "status": "active",
+        "disaster_type": "Gempa Bumi",
+        "wilayah": "102 km BaratLaut SABURAIJUA-NTT (Desa Kabaru)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:13:19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.79725,
+          -10.034125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "bmkg_2026-12-18T11:39:42+00:00_-8.05,110.41",
+        "processed_at": "2026-12-21T18:13:21.082991",
+        "status": "active",
+        "disaster_type": "Gempa Bumi",
+        "wilayah": "Pusat gempa berada di darat 18 km selatan Bantul (Desa Giriwungu)",
+        "source": "BMKG",
+        "event_date": "2026-12-18T11:39:42+00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.419775,
+          -8.057073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "bmkg_2026-12-18T04:31:14+00:00_-0.48,100.45",
+        "processed_at": "2026-12-21T18:13:22.998219",
+        "status": "active",
+        "disaster_type": "Gempa Bumi",
+        "wilayah": "Pusat gempa berada di darat 7 km timur Padang Panjang (Desa Batipuah Ateh)",
+        "source": "BMKG",
+        "event_date": "2026-12-18T04:31:14+00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.468469,
+          -0.469368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "bmkg_2026-12-17T02:48:19+00:00_-4.07,121.81",
+        "processed_at": "2026-12-21T18:13:25.556913",
+        "status": "active",
+        "disaster_type": "Gempa Bumi",
+        "wilayah": "Pusat gempa berada di darat 9 km Barat Daya Kolaka Timur (Desa Simbalai)",
+        "source": "BMKG",
+        "event_date": "2026-12-17T02:48:19+00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.855784,
+          -4.092699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "bmkg_2026-12-15T11:51:58+00:00_-0.95,120.34",
+        "processed_at": "2026-12-21T18:13:27.147478",
+        "status": "active",
+        "disaster_type": "Gempa Bumi",
+        "wilayah": "Pusat gempa berada di laut 68 km Barat Laut Poso (Desa Tolai Timur)",
+        "source": "BMKG",
+        "event_date": "2026-12-15T11:51:58+00:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.348499,
+          -0.974625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.65.001",
+        "processed_at": "2026-12-21T18:13:29.129876",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Utara (Desa Long Berang)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T18:42:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.225867,
+          3.755748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.65.001_scan",
+        "processed_at": "2026-12-21T18:13:30.539043",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Utara (Desa Long Berang)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:13:29"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.225867,
+          3.755748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.94.003",
+        "processed_at": "2026-12-21T18:13:33.336171",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Papua Tengah (Desa Jagamin)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T19:27:00+09:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.163337,
+          -4.292625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.92.001",
+        "processed_at": "2026-12-21T18:13:35.688004",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Papua Barat (Desa Massy)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T19:12:00+09:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          133.291382,
+          -1.464683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.17.005",
+        "processed_at": "2026-12-21T18:13:37.179670",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Bengkulu (Desa Hutan)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T17:10:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.870134,
+          -2.929399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.17.005_scan",
+        "processed_at": "2026-12-21T18:13:38.126453",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Bengkulu (Desa Hutan)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:13:37"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.870134,
+          -2.929399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.91.007",
+        "processed_at": "2026-12-21T18:13:39.986486",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Papua (Desa Taiyeve)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T18:55:00+09:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.468192,
+          -3.22838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.91.007_scan",
+        "processed_at": "2026-12-21T18:13:40.948802",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Papua (Desa Taiyeve)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:13:40"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.468192,
+          -3.22838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.13.004",
+        "processed_at": "2026-12-21T18:13:42.267865",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sumatera Barat (Desa Maloro)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T16:55:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.24088,
+          -0.824639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.13.004_scan",
+        "processed_at": "2026-12-21T18:13:43.178176",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sumatera Barat (Desa Maloro)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:13:42"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.24088,
+          -0.824639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.35.005",
+        "processed_at": "2026-12-21T18:13:44.704825",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Jawa Timur (Desa Planggaran Barat)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T16:50:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.163386,
+          -6.96813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.73.003",
+        "processed_at": "2026-12-21T18:13:47.579448",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sulawesi Selatan (Desa Salu Bua)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T17:45:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.026024,
+          -3.087313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.71.004",
+        "processed_at": "2026-12-21T18:13:49.911207",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sulawesi Utara (Desa Bulo)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T17:40:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.908158,
+          1.633914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.18.004",
+        "processed_at": "2026-12-21T18:13:51.542440",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Lampung (Desa Surabaya Baru)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T16:30:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.747529,
+          -4.7242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.18.004_scan",
+        "processed_at": "2026-12-21T18:13:52.585023",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Lampung (Desa Surabaya Baru)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:13:51"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.747529,
+          -4.7242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.64.002",
+        "processed_at": "2026-12-21T18:13:54.210194",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Timur (Desa Long Ayan)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T17:23:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.972149,
+          2.31703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.64.002_scan",
+        "processed_at": "2026-12-21T18:13:56.726951",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Timur (Desa Long Ayan)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:13:55"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.972149,
+          2.31703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.32.004",
+        "processed_at": "2026-12-21T18:13:58.877714",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Jawa Barat (Desa Cacaban)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T16:20:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.029122,
+          -6.737158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.31.003",
+        "processed_at": "2026-12-21T18:14:04.080488",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Jakarta (Desa Pantaimekar)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T15:49:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.045372,
+          -6.005382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.12.004",
+        "processed_at": "2026-12-21T18:14:05.576509",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sumatera Utara (Desa Beringin Jaya)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T13:50:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.300481,
+          1.766066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.12.004_scan",
+        "processed_at": "2026-12-21T18:14:06.682374",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sumatera Utara (Desa Beringin Jaya)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:14:05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.300481,
+          1.766066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.81.003",
+        "processed_at": "2026-12-21T18:14:08.343713",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Maluku (Desa Beltubur)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T15:05:00+09:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.32314,
+          -6.805149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.81.003_scan",
+        "processed_at": "2026-12-21T18:14:09.237976",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Maluku (Desa Beltubur)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:14:08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.32314,
+          -6.805149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "petabencana_-6.5875_105.8782_2026-12-21",
+        "processed_at": "2026-12-21T18:14:15.706608",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Pandeglang (Desa Cikayas)",
+        "source": "PetaBencana",
+        "event_date": "2026-12-21 08:09:25.304000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.882234,
+          -6.587217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "petabencana_-6.9856_107.6247_2026-12-20",
+        "processed_at": "2026-12-21T18:14:17.080638",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Bandung (Desa Dayeuhkolot)",
+        "source": "PetaBencana",
+        "event_date": "2026-12-20 15:04:10.208000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.621881,
+          -6.984961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "petabencana_1.6998_127.879_2026-12-20",
+        "processed_at": "2026-12-21T18:14:18.523672",
+        "status": "active",
+        "disaster_type": "Gunung Meletus",
+        "wilayah": "Halmahera Utara (Desa Popilo Utara)",
+        "source": "PetaBencana",
+        "event_date": "2026-12-20 10:59:39.252000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.890481,
+          1.715945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "petabencana_-6.0377_106.2598_2026-12-19",
+        "processed_at": "2026-12-21T18:14:20.137386",
+        "status": "active",
+        "disaster_type": "Angin Kencang",
+        "wilayah": "Serang (Desa Linduk)",
+        "source": "PetaBencana",
+        "event_date": "2026-12-19 13:10:09.365000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.251205,
+          -6.025801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "petabencana_-8.0847_113.2251_2026-12-18",
+        "processed_at": "2026-12-21T18:14:22.392083",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Lumajang (Desa Kutorenon)",
+        "source": "PetaBencana",
+        "event_date": "2026-12-18 21:23:49.196000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.229944,
+          -8.093564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "petabencana_-7.4321_111.9732_2026-12-18",
+        "processed_at": "2026-12-21T18:14:23.705418",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Nganjuk (Desa Gampeng)",
+        "source": "PetaBencana",
+        "event_date": "2026-12-18 12:57:01.173000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.969921,
+          -7.42552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "petabencana_-7.0809_110.9166_2026-12-18",
+        "processed_at": "2026-12-21T18:14:25.244248",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Grobogan (Desa Purwodadi)",
+        "source": "PetaBencana",
+        "event_date": "2026-12-18 12:33:39.357000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.915546,
+          -7.087294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "petabencana_-0.3239_100.0585_2026-12-18",
+        "processed_at": "2026-12-21T18:14:27.693412",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Agam (Desa III Koto Aur Malintang Utara)",
+        "source": "PetaBencana",
+        "event_date": "2026-12-18 12:21:04.351000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.082987,
+          -0.339102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.64.003",
+        "processed_at": "2026-12-21T18:18:43.481419",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Timur (Desa Muara Tiq)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T19:08:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.805998,
+          0.836145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.64.003_scan",
+        "processed_at": "2026-12-21T18:18:44.603435",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Timur (Desa Muara Tiq)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:18:43"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.805998,
+          0.836145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.62.006",
+        "processed_at": "2026-12-21T18:18:46.132091",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Tengah (Desa Bumi Subur)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T18:00:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.470452,
+          -3.035896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.62.006_scan",
+        "processed_at": "2026-12-21T18:18:47.103635",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Tengah (Desa Bumi Subur)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:18:46"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.470452,
+          -3.035896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.81.004",
+        "processed_at": "2026-12-21T18:37:48.872028",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Maluku (Desa Wabar)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T20:10:00+09:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.446793,
+          -7.333499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.81.004_scan",
+        "processed_at": "2026-12-21T18:37:49.775712",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Maluku (Desa Wabar)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:37:49"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.446793,
+          -7.333499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.95.003",
+        "processed_at": "2026-12-21T18:37:51.148948",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Papua Pegunungan (Desa Trikora)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T20:00:00+09:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.71016,
+          -3.632427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.95.003_scan",
+        "processed_at": "2026-12-21T18:37:52.010035",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Papua Pegunungan (Desa Trikora)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:37:51"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.71016,
+          -3.632427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "petabencana_-7.5394_110.4467_2026-12-21",
+        "processed_at": "2026-12-21T18:46:29.875843",
+        "status": "active",
+        "disaster_type": "Gunung Meletus",
+        "wilayah": "Boyolali (Desa Wonodoyo)",
+        "source": "PetaBencana",
+        "event_date": "2026-12-21 11:45:46.413000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.475901,
+          -7.527929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.53.007",
+        "processed_at": "2026-12-21T18:50:46.684755",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Nusa Tenggara Timur (Desa Wailamung)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T19:24:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.604868,
+          -8.448795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.11.13.005",
+        "processed_at": "2026-12-21T18:53:01.595738",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sumatera Barat (Desa Gantiang Mudiak Utara Surantih)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T18:40:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.789796,
+          -1.382329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.11.13.005_scan",
+        "processed_at": "2026-12-21T18:53:02.575023",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sumatera Barat (Desa Gantiang Mudiak Utara Surantih)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 18:53:01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.789796,
+          -1.382329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.64.005",
+        "processed_at": "2026-12-21T22:38:30.204938",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Timur (Desa Jonggon Jaya)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T23:30:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.759099,
+          -0.540707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.15.64.005_scan",
+        "processed_at": "2026-12-21T22:38:31.168947",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Timur (Desa Jonggon Jaya)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 22:38:30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.759099,
+          -0.540707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.74.007",
+        "processed_at": "2026-12-21T22:38:32.990191",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sulawesi Tenggara (Desa Routa)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T23:00:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.670873,
+          -2.934225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.15.74.007_scan",
+        "processed_at": "2026-12-21T22:38:33.899041",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sulawesi Tenggara (Desa Routa)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 22:38:33"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.670873,
+          -2.934225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.62.008",
+        "processed_at": "2026-12-21T22:38:35.770800",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Tengah (Desa Sei Gawing)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T21:30:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.314423,
+          -1.733269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.15.62.008_scan",
+        "processed_at": "2026-12-21T22:38:37.417512",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Tengah (Desa Sei Gawing)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 22:38:36"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.314423,
+          -1.733269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.17.008",
+        "processed_at": "2026-12-21T22:38:40.930956",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Bengkulu (Desa Hutan)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T21:25:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.870134,
+          -2.929399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.15.17.008_scan",
+        "processed_at": "2026-12-21T22:38:42.509914",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Bengkulu (Desa Hutan)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 22:38:41"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.870134,
+          -2.929399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.81.005",
+        "processed_at": "2026-12-21T22:38:43.908384",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Maluku (Desa Beltubur)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T23:19:00+09:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.32314,
+          -6.805149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.15.81.005_scan",
+        "processed_at": "2026-12-21T22:38:44.802727",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Maluku (Desa Beltubur)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 22:38:44"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.32314,
+          -6.805149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.63.008",
+        "processed_at": "2026-12-21T22:38:46.337572",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Selatan (Desa Pabahanan)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T22:10:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.780485,
+          -3.777578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.91.009",
+        "processed_at": "2026-12-21T22:38:48.057019",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Papua (Desa Warironi)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T23:06:00+09:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.525605,
+          -1.860798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.16.006",
+        "processed_at": "2026-12-21T22:38:52.278982",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sumatera Selatan (Desa Sungai Ketupak)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T20:45:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.637145,
+          -3.324461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.15.16.006_scan",
+        "processed_at": "2026-12-21T22:38:53.224234",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sumatera Selatan (Desa Sungai Ketupak)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 22:38:52"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.637145,
+          -3.324461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.33.007",
+        "processed_at": "2026-12-21T22:38:55.020345",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Jawa Tengah (Desa Bangsri)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T20:35:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.752466,
+          -6.520814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.36.001",
+        "processed_at": "2026-12-21T22:39:00.140618",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Banten (Desa Mekarsari)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T20:25:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.747755,
+          -6.538896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.13.006",
+        "processed_at": "2026-12-21T22:39:02.071218",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sumatera Barat (Desa Tanjuang Balik Sumiso)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T20:22:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.094366,
+          -1.078841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.15.13.006_scan",
+        "processed_at": "2026-12-21T22:39:02.957437",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sumatera Barat (Desa Tanjuang Balik Sumiso)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 22:39:02"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.094366,
+          -1.078841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.52.005",
+        "processed_at": "2026-12-21T22:39:04.758815",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Nusa Tenggara Barat (Desa Beru)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T20:55:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.918271,
+          -8.847749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.15.52.005_scan",
+        "processed_at": "2026-12-21T22:39:05.607700",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Nusa Tenggara Barat (Desa Beru)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 22:39:04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.918271,
+          -8.847749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.82.004",
+        "processed_at": "2026-12-21T22:39:10.049782",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Maluku Utara (Desa Peteley)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T21:40:00+09:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.403434,
+          0.58197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.15.82.004_scan",
+        "processed_at": "2026-12-21T22:39:10.815208",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Maluku Utara (Desa Peteley)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 22:39:10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.403434,
+          0.58197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.53.008",
+        "processed_at": "2026-12-21T22:39:12.486341",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Nusa Tenggara Timur (Desa Golo Rua)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T20:30:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.367295,
+          -8.482146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.9,
+        "scene_id": "nasa_firms_0.28_117.37_2026-12-20",
+        "processed_at": "2026-12-21T22:39:20.724423",
+        "status": "active",
+        "disaster_type": "Kebakaran Hutan",
+        "wilayah": "Kalimantan Timur, Kutai Timur (Desa Kandolo)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.367354,
+          0.294968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_firms_-1.25_122.47_2026-12-21",
+        "processed_at": "2026-12-21T22:39:22.280274",
+        "status": "active",
+        "disaster_type": "Kebakaran Hutan",
+        "wilayah": "Sulawesi Tengah, Banggai (Desa Ondo-Ondolu I)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.46964,
+          -1.260327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_firms_-1.46_123.44_2026-12-20",
+        "processed_at": "2026-12-21T22:39:24.230044",
+        "status": "active",
+        "disaster_type": "Kebakaran Hutan",
+        "wilayah": "Sulawesi Tengah, Banggai Kepulauan (Desa Nulion)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.436724,
+          -1.438069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_firms_0.38_116.99_2026-12-21",
+        "processed_at": "2026-12-21T22:39:26.158483",
+        "status": "active",
+        "disaster_type": "Kebakaran Hutan",
+        "wilayah": "Kalimantan Timur, Kutai Kartanegara (Desa Menamang Kiri)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.035642,
+          0.305057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "petabencana_-1.2435_100.478_2026-12-21",
+        "processed_at": "2026-12-21T22:39:29.792866",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Pesisir Selatan (Desa Nanggalo)",
+        "source": "PetaBencana",
+        "event_date": "2026-12-21 14:43:08.698000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.481421,
+          -1.245246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.36.002",
+        "processed_at": "2026-12-21T22:58:05.765393",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Banten (Desa Sangiang)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T22:45:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.979378,
+          -6.104732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.65.003",
+        "processed_at": "2026-12-21T22:58:07.771103",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Utara (Desa Long Berang)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T23:20:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.225867,
+          3.755748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.15.65.003_scan",
+        "processed_at": "2026-12-21T22:58:08.628265",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Utara (Desa Long Berang)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 22:58:07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.225867,
+          3.755748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.82.005",
+        "processed_at": "2026-12-21T22:58:10.806382",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Maluku Utara (Desa Bori)",
+        "source": "BMKG",
+        "event_date": "2026-12-22T00:15:00+09:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.973446,
+          1.397958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.15.35.008",
+        "processed_at": "2026-12-21T22:58:12.491200",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Jawa Timur (Desa Patarselamat)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T22:00:00+07:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.650068,
+          -5.816523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_firms_0.38_116.99_2026-12-21",
+        "processed_at": "2026-12-21T22:58:22.326837",
+        "status": "active",
+        "disaster_type": "Kebakaran Hutan",
+        "wilayah": "Kalimantan Timur, Kutai Kartanegara (Desa Menamang Kiri)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.035642,
+          0.305057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_firms_0.38_116.99_2026-12-21",
+        "processed_at": "2026-12-21T23:00:42.197257",
+        "status": "active",
+        "disaster_type": "Kebakaran Hutan",
+        "wilayah": "Kalimantan Timur, Kutai Kartanegara (Desa Menamang Kiri)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.035642,
+          0.305057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.16.71.005",
+        "processed_at": "2026-12-21T23:02:55.395861",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Sulawesi Utara (Desa Maliambao)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T23:52:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.977363,
+          1.688858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.5,
+        "scene_id": "nowcast_2.49.0.1.360.0.2026.12.21.16.64.005",
+        "processed_at": "2026-12-21T23:03:00.083280",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Timur (Desa Jonggon Jaya)",
+        "source": "BMKG",
+        "event_date": "2026-12-21T23:30:00+08:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.759099,
+          -0.540707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "confidence": 0.7,
+        "scene_id": "nasa_nowcast_2.49.0.1.360.0.2026.12.21.16.64.005_scan",
+        "processed_at": "2026-12-21T23:03:01.116299",
+        "status": "active",
+        "disaster_type": "Banjir",
+        "wilayah": "Kalimantan Timur (Desa Jonggon Jaya)",
+        "source": "NASA FIRMS",
+        "event_date": "2026-12-21 23:03:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.759099,
+          -0.540707
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,24 @@
+[WorldPop] Cache loaded: 8 desa
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\_python_version_support.py:242: FutureWarning: You are using a non-supported Python version (3.10.0). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+2026-12-16 16:07:50.911042: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-16 16:07:50.913349: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-16 16:07:50.917838: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-16 16:07:53.298563: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 5359 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5070 Laptop GPU, pci bus id: 0000:02:00.0, compute capability: 12.0
+WARNING:tensorflow:No training configuration found in the save file, so the model was *not* compiled. Compile it manually.
+2026-12-16 16:07:59.059812: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+== ID7271010008 {'cnn': 'VALID_REFERENCE', 'dnn': 'MODEL_OUTPUT_UNAVAILABLE', 'sadd': 'SADD_FALLBACK'} cnn VALID_REFERENCE dnn MODEL_OUTPUT_UNAVAILABLE sadd SADD_FALLBACK 71
+  dnn groups []
+== ID7205080013 {'cnn': 'VALID_REFERENCE', 'dnn': 'SADD_REFERENCE_COMPARED', 'sadd': 'SADD_LOCAL'} cnn VALID_REFERENCE dnn SADD_REFERENCE_COMPARED sadd SADD_LOCAL 1
+  dnn groups [('liter', 1, 288439.0)]
+== ID7210120008 {'cnn': 'NO_REFERENCE_DAMAGE', 'dnn': 'MODEL_OUTPUT_UNAVAILABLE', 'sadd': 'SADD_FALLBACK'} cnn NO_REFERENCE_DAMAGE dnn MODEL_OUTPUT_UNAVAILABLE sadd SADD_FALLBACK 71
+  dnn groups []
+== ID1103040015 {'cnn': 'NO_REFERENCE_SCENE', 'dnn': 'SADD_REFERENCE_COMPARED', 'sadd': 'SADD_LOCAL'} cnn NO_REFERENCE_SCENE dnn SADD_REFERENCE_COMPARED sadd SADD_LOCAL 5
+  dnn groups [('kg', 8, 394.25), ('kkal', 4, 1747668.75), ('liter', 1, 106872.0), ('paket', 4, 4904.5)]
+== ID1105181010 {'cnn': 'NO_REFERENCE_SCENE', 'dnn': 'MODEL_OUTPUT_UNAVAILABLE', 'sadd': 'SADD_FALLBACK'} cnn NO_REFERENCE_SCENE dnn MODEL_OUTPUT_UNAVAILABLE sadd SADD_FALLBACK 1
+  dnn groups []
+== ID3171011001 {'cnn': 'NO_REFERENCE_SCENE', 'dnn': 'MODEL_OUTPUT_UNAVAILABLE', 'sadd': 'SADD_FALLBACK'} cnn NO_REFERENCE_SCENE dnn MODEL_OUTPUT_UNAVAILABLE sadd SADD_FALLBACK 71
+  dnn groups []
+== ID1101022001 {'cnn': 'NO_REFERENCE_SCENE', 'dnn': 'MODEL_OUTPUT_UNAVAILABLE', 'sadd': 'SADD_FALLBACK'} cnn NO_REFERENCE_SCENE dnn MODEL_OUTPUT_UNAVAILABLE sadd SADD_FALLBACK 71
+  dnn groups []

@@ -1,0 +1,6 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+zones kept before overlap: 840 sum count: 11918
+skipped polygon None: 0 skipped threshold: 380
+zones after remove_overlaps: 840 sum count: 11918
+zones lost by overlap: 0 records lost: 0

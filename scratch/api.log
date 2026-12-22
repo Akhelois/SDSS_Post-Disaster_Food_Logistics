@@ -1,0 +1,137 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\_python_version_support.py:242: FutureWarning: You are using a non-supported Python version (3.10.0). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+2026-12-18 20:20:22.332877: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-18 20:20:22.336642: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-18 20:20:22.340710: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-18 20:20:25.192181: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 5359 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5070 Laptop GPU, pci bus id: 0000:02:00.0, compute capability: 12.0
+[20:20:39] Background scheduler started
+[Gempa Real-Time] 31 data gempa diperiksa, 0 gempa baru diintegrasikan
+[Cuaca] 18 peringatan ditemukan
+[Cuaca] 0 alert diproses, 0 trigger NASA, 18 sudah diproses, 0 severity rendah
+[NASA FIRMS Real-Time] Mengunduh data sensor hotspot satelit NASA terkini...
+2026-12-18 20:20:40.446199: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+[NASA FIRMS Real-Time] Ditemukan 55 titik anomali termal aktif di Indonesia
+[NASA FIRMS Real-Time] Ditemukan 13 klaster kebakaran hutan aktif
+  -> Event ditulis ke sdss_result.geojson (12813 total)
+  -> Skip duplikat: (-1.2883, 115.0819) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12814 total)
+  -> Skip duplikat: (-2.5759, 121.3840) terlalu dekat dengan titik existing
+  -> Skip duplikat: (-1.8507, 115.9932) terlalu dekat dengan titik existing
+  -> Skip duplikat: (-0.5289, 115.7291) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12815 total)
+  -> Skip duplikat: (-0.6820, 115.9164) terlalu dekat dengan titik existing
+  -> Skip duplikat: (0.3635, 115.4439) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12816 total)
+  -> Skip duplikat: (-1.9011, 120.8557) terlalu dekat dengan titik existing
+  -> Skip duplikat: (-0.4883, 117.2325) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12817 total)
+[2026-12-18 20:21:16] Menjalankan pipeline deteksi kerusakan & incremental learning...
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\_python_version_support.py:242: FutureWarning: You are using a non-supported Python version (3.10.0). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\runpy.py:126: RuntimeWarning: 'pipeline.inference' found in sys.modules after import of package 'pipeline', but prior to execution of 'pipeline.inference'; this may result in unpredictable behaviour
+  warn(RuntimeWarning(msg))
+[20:21:24] Loading model dari model/model_sdss.h5
+2026-12-18 20:21:24.941678: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-18 20:21:24.942857: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-18 20:21:24.945920: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-18 20:21:27.662241: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 4768 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5070 Laptop GPU, pci bus id: 0000:02:00.0, compute capability: 12.0
+[20:21:32] Model berhasil dimuat (198.0 MB)
+[20:21:32] 1 citra baru ditemukan...
+  Memproses: evt_6.5s_106.8e_20260619_post_disaster.png
+    Label tidak ditemukan: data/citra/labels\evt_6.5s_106.8e_20260619_post_disaster.json - skip
+[20:21:34] Tidak ada titik kerusakan baru.
+[20:21:34] Selesai.
+[2026-12-18 20:21:34] Pipeline selesai dengan sukses
+[Gempa Real-Time] 31 data gempa diperiksa, 0 gempa baru diintegrasikan
+[Cuaca] 21 peringatan ditemukan
+[2026-12-18 20:23:35] BANJIR di Sumatera Utara (Severity: Moderate)
+[Residential Check] (2.5749, 98.8292) -> DALAM polygon desa
+  -> Skip duplikat: (2.5749, 98.8292) terlalu dekat dengan titik existing
+[NASA Earthdata NRT] Scanning area Sumatera Utara (2.5749, 98.8292)...
+  -> Skip duplikat: (2.5749, 98.8292) terlalu dekat dengan titik existing
+[2026-12-18 20:23:36] BANJIR di Kalimantan Tengah (Severity: Moderate)
+[Residential Check] (-2.9991, 113.7954) -> DALAM polygon desa
+  -> Event ditulis ke sdss_result.geojson (12818 total)
+[NASA Earthdata NRT] Scanning area Kalimantan Tengah (-2.9991, 113.7954)...
+  -> Event ditulis ke sdss_result.geojson (12819 total)
+[2026-12-18 20:23:39] BANJIR di Papua (Severity: Moderate)
+[Residential Check] (-3.0821, 138.4533) -> DALAM polygon desa
+  -> Event ditulis ke sdss_result.geojson (12820 total)
+[NASA Earthdata NRT] Scanning area Papua (-3.0821, 138.4533)...
+  -> Event ditulis ke sdss_result.geojson (12821 total)
+[Cuaca] 3 alert diproses, 3 trigger NASA, 18 sudah diproses, 0 severity rendah
+[NASA FIRMS Real-Time] Mengunduh data sensor hotspot satelit NASA terkini...
+[NASA FIRMS Real-Time] Ditemukan 55 titik anomali termal aktif di Indonesia
+[NASA FIRMS Real-Time] Ditemukan 13 klaster kebakaran hutan aktif
+  -> Event ditulis ke sdss_result.geojson (12822 total)
+  -> Skip duplikat: (-1.2883, 115.0819) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12823 total)
+  -> Skip duplikat: (-2.5759, 121.3840) terlalu dekat dengan titik existing
+  -> Skip duplikat: (-1.8507, 115.9932) terlalu dekat dengan titik existing
+  -> Skip duplikat: (-0.5289, 115.7291) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12824 total)
+  -> Skip duplikat: (-0.6820, 115.9164) terlalu dekat dengan titik existing
+  -> Skip duplikat: (0.3635, 115.4439) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12825 total)
+  -> Skip duplikat: (-1.9011, 120.8557) terlalu dekat dengan titik existing
+  -> Skip duplikat: (-0.4883, 117.2325) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12826 total)
+[2026-12-18 20:24:06] Menjalankan pipeline deteksi kerusakan & incremental learning...
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\_python_version_support.py:242: FutureWarning: You are using a non-supported Python version (3.10.0). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\runpy.py:126: RuntimeWarning: 'pipeline.inference' found in sys.modules after import of package 'pipeline', but prior to execution of 'pipeline.inference'; this may result in unpredictable behaviour
+  warn(RuntimeWarning(msg))
+[20:24:14] Loading model dari model/model_sdss.h5
+2026-12-18 20:24:14.514753: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-18 20:24:14.515883: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-18 20:24:14.518723: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-18 20:24:16.995125: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 5359 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5070 Laptop GPU, pci bus id: 0000:02:00.0, compute capability: 12.0
+[20:24:20] Model berhasil dimuat (198.0 MB)
+[20:24:20] 1 citra baru ditemukan...
+  Memproses: evt_6.5s_106.8e_20260619_post_disaster.png
+    Label tidak ditemukan: data/citra/labels\evt_6.5s_106.8e_20260619_post_disaster.json - skip
+[20:24:22] Tidak ada titik kerusakan baru.
+[20:24:22] Selesai.
+[2026-12-18 20:24:23] Pipeline selesai dengan sukses
+[Gempa Real-Time] 31 data gempa diperiksa, 0 gempa baru diintegrasikan
+[Cuaca] 21 peringatan ditemukan
+[Cuaca] 0 alert diproses, 0 trigger NASA, 21 sudah diproses, 0 severity rendah
+[NASA FIRMS Real-Time] Mengunduh data sensor hotspot satelit NASA terkini...
+[NASA FIRMS Real-Time] Ditemukan 55 titik anomali termal aktif di Indonesia
+[NASA FIRMS Real-Time] Ditemukan 13 klaster kebakaran hutan aktif
+  -> Event ditulis ke sdss_result.geojson (12827 total)
+  -> Skip duplikat: (-1.2883, 115.0819) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12828 total)
+  -> Skip duplikat: (-2.5759, 121.3840) terlalu dekat dengan titik existing
+  -> Skip duplikat: (-1.8507, 115.9932) terlalu dekat dengan titik existing
+  -> Skip duplikat: (-0.5289, 115.7291) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12829 total)
+  -> Skip duplikat: (-0.6820, 115.9164) terlalu dekat dengan titik existing
+  -> Skip duplikat: (0.3635, 115.4439) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12830 total)
+  -> Skip duplikat: (-1.9011, 120.8557) terlalu dekat dengan titik existing
+  -> Skip duplikat: (-0.4883, 117.2325) terlalu dekat dengan titik existing
+  -> Event ditulis ke sdss_result.geojson (12831 total)
+[2026-12-18 20:26:46] Menjalankan pipeline deteksi kerusakan & incremental learning...
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\_python_version_support.py:242: FutureWarning: You are using a non-supported Python version (3.10.0). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\runpy.py:126: RuntimeWarning: 'pipeline.inference' found in sys.modules after import of package 'pipeline', but prior to execution of 'pipeline.inference'; this may result in unpredictable behaviour
+  warn(RuntimeWarning(msg))
+[20:26:54] Loading model dari model/model_sdss.h5
+2026-12-18 20:26:54.814829: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-18 20:26:54.815885: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-18 20:26:54.817821: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-18 20:26:57.201819: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 5359 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5070 Laptop GPU, pci bus id: 0000:02:00.0, compute capability: 12.0
+[20:27:00] Model berhasil dimuat (198.0 MB)
+[20:27:00] 1 citra baru ditemukan...
+  Memproses: evt_6.5s_106.8e_20260619_post_disaster.png
+    Label tidak ditemukan: data/citra/labels\evt_6.5s_106.8e_20260619_post_disaster.json - skip
+[20:27:02] Tidak ada titik kerusakan baru.
+[20:27:02] Selesai.
+[2026-12-18 20:27:03] Pipeline selesai dengan sukses

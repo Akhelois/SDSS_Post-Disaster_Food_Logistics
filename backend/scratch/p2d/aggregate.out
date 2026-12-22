@@ -1,0 +1,8 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+after sjoin: 12301
+index_right notna: 12281
+chosen desa_col: ADM4_EN
+rows needing wilayah fallback: 20
+df_valid rows: 12301
+dropped rows: 0

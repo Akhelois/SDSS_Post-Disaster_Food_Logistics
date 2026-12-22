@@ -1,0 +1,7 @@
+dashboard 1.534 8081685 gzip gzip | poll 0.025 304
+/api/allocation/coverage/summary 0.017 200 621
+/api/allocation/dnn/summary 0.005 200 891
+/api/allocation/segmentation/summary 0.03 200 1212
+/api/allocation/registry/adm4?q=kuta&limit=5 0.438 200 1625
+/api/allocation/registry/adm4?limit=5 0.005 200 1670
+/api/allocation/evaluation/ID5103020003 1.419 200 43524

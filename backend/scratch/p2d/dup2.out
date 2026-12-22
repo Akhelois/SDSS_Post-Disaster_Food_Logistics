@@ -1,0 +1,14 @@
+source records: 12301
+  A: unique=1718 reduction=86.0%
+  B: unique=1718 reduction=86.0%
+  C: unique=1570 reduction=87.2%
+
+per source (B):
+  NASA FIRMS: records=11464 unique_B=984 reduction=91.4%
+  BMKG: records=701 unique_B=598 reduction=14.7%
+  PetaBencana: records=134 unique_B=134 reduction=0.0%
+  None: records=2 unique_B=2 reduction=0.0%
+
+repeated coords: 345 | extra rows: 11071
+coords with >1 date: 152
+attribute-identical extra rows: 0

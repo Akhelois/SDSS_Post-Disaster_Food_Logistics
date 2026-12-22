@@ -1509,6 +1509,79 @@ export default function App() {
                                           })()}
                                         </div>
                                       </div>
+
+                                      <figure className="mcda-framework-figure" aria-labelledby="mcda-framework-title">
+                                        <figcaption className="mcda-framework-caption">
+                                          <span id="mcda-framework-title">Kerangka Indikator MCDA</span>
+                                          <strong>Skor produksi saat ini memakai 3 pilar</strong>
+                                        </figcaption>
+
+                                        <section className="mcda-framework-group mcda-framework-active" aria-label="Indikator MCDA aktif">
+                                          <div className="mcda-framework-group-heading">
+                                            <span>MCDA produksi</span>
+                                            <span className="mcda-framework-group-note">Masuk skor</span>
+                                          </div>
+                                          <div className="mcda-framework-nodes">
+                                            <article className="mcda-framework-node implemented">
+                                              <span className="mcda-framework-status">IMPLEMENTED</span>
+                                              <strong>Incident Report Count</strong>
+                                              <span>Jumlah laporan kejadian georeferensi per desa</span>
+                                            </article>
+                                            <article className="mcda-framework-node implemented">
+                                              <span className="mcda-framework-status">IMPLEMENTED</span>
+                                              <strong>Population</strong>
+                                              <span>Estimasi populasi WorldPop per ADM4</span>
+                                            </article>
+                                            <article className="mcda-framework-node implemented">
+                                              <span className="mcda-framework-status">IMPLEMENTED</span>
+                                              <strong>Elapsed Time</strong>
+                                              <span>Waktu sejak kejadian menurut event_date</span>
+                                            </article>
+                                          </div>
+                                        </section>
+
+                                        <div className="mcda-framework-bridge" aria-hidden="true">
+                                          <span></span>
+                                          <b>Pengembangan · belum masuk skor produksi</b>
+                                          <span></span>
+                                        </div>
+
+                                        <section className="mcda-framework-group mcda-framework-roadmap" aria-label="Indikator pengembangan MCDA">
+                                          <div className="mcda-framework-nodes">
+                                            <article className="mcda-framework-node partial">
+                                              <span className="mcda-framework-status">PARTIALLY_AVAILABLE</span>
+                                              <strong>Unmet Demand</strong>
+                                              <span>Kebutuhan SADD tersedia; realisasi bantuan diterima belum tersedia</span>
+                                            </article>
+                                            <article className="mcda-framework-node unavailable">
+                                              <span className="mcda-framework-status">UNAVAILABLE</span>
+                                              <strong>Vulnerability Index</strong>
+                                              <span>Perlu indeks empiris dengan definisi, periode, dan cakupan ADM4</span>
+                                            </article>
+                                            <article className="mcda-framework-node unavailable">
+                                              <span className="mcda-framework-status">UNAVAILABLE</span>
+                                              <strong>Access Disruption</strong>
+                                              <span>Perlu bukti gangguan aktual yang terikat wilayah dan waktu</span>
+                                            </article>
+                                          </div>
+                                        </section>
+
+                                        <section className="mcda-framework-context" aria-label="Konteks operasional, bukan indikator skor">
+                                          <div className="mcda-framework-context-copy">
+                                            <span className="mcda-framework-status">CONTEXT_ONLY</span>
+                                            <strong>Emergency Duration</strong>
+                                            <span>Parameter skenario untuk konteks perencanaan; terpisah dari Elapsed Time dan tidak masuk skor</span>
+                                          </div>
+                                          <span className="mcda-framework-context-source">Sumber: parameter skenario</span>
+                                        </section>
+
+                                        <div className="mcda-framework-legend" aria-label="Legenda status indikator">
+                                          <span><i className="implemented"></i> IMPLEMENTED</span>
+                                          <span><i className="partial"></i> PARTIALLY_AVAILABLE</span>
+                                          <span><i className="unavailable"></i> UNAVAILABLE</span>
+                                          <span><i className="context"></i> CONTEXT_ONLY</span>
+                                        </div>
+                                      </figure>
                                     </div>
                                   );
                                 })()}

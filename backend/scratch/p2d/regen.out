@@ -1,0 +1,5 @@
+records: 12301
+status: {'SINGLE_ADM4_SPATIAL_MATCH': 12281, 'OUTSIDE_BOUNDARY': 20}
+collisions: 0
+boundary sha256: d417430ad925675fb55cee8721e50bfb470671054b6af1244eb3866639bd909a
+written: scratch/p2d/regen_check.json 5061258 bytes

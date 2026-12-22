@@ -1,0 +1,98 @@
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\_python_version_support.py:242: FutureWarning: You are using a non-supported Python version (3.10.0). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+2026-12-18 22:04:03.880440: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-18 22:04:03.881909: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-18 22:04:03.883448: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-18 22:04:05.340542: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 1812 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5070 Laptop GPU, pci bus id: 0000:02:00.0, compute capability: 12.0
+2026-12-18 22:04:08.023377: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8907
+2026-12-18 22:04:08.776172: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] INTERNAL: ptxas exited with non-zero error code -1, output: 
+Relying on driver to perform ptx compilation. 
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2026-12-18 22:04:09.452569: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+WARNING:tensorflow:5 out of the last 5 calls to <function Model.make_predict_function.<locals>.predict_function at 0x000002636C05D630> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 6 calls to <function Model.make_predict_function.<locals>.predict_function at 0x000002636BFD7F40> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+{
+ "ran_at": "2026-12-18T22:05:48+0700",
+ "attempted": 25,
+ "ok": 25,
+ "no_scene": 0,
+ "failed": 0,
+ "villages_in_index": 33,
+ "elapsed_sec": 111.9,
+ "results": [
+  {
+   "adm4_code": "ID7413020555",
+   "status": "PREDICTION_AVAILABLE",
+   "area_m2": 0.0,
+   "zoom": 18,
+   "elapsed_sec": 6.9
+  },
+  {
+   "adm4_code": "ID7209070016",
+   "status": "PREDICTION_AVAILABLE",
+   "area_m2": 14.3,
+   "zoom": 18,
+   "elapsed_sec": 2.2
+  },
+  {
+   "adm4_code": "ID8272031555",
+   "status": "PREDICTION_AVAILABLE",
+   "area_m2": 304.9,
+   "zoom": 18,
+   "elapsed_sec": 2.4
+  },
+  {
+   "adm4_code": "ID1111140027",
+   "status": "PREDICTION_AVAILABLE",
+   "area_m2": 1364.2,
+   "zoom": 18,
+   "elapsed_sec": 2.0
+  },
+  {
+   "adm4_code": "ID1709031002",
+   "status": "PREDICTION_AVAILABLE",
+   "area_m2": 0.0,
+   "zoom": 18,
+   "elapsed_sec": 2.0
+  },
+  {
+   "adm4_code": "ID3316100555",
+   "status": "PREDICTION_AVAILABLE",
+   "area_m2": 1100.8,
+   "zoom": 18,
+   "elapsed_sec": 1.4
+  },
+  {
+   "adm4_code": "ID8204053555",
+   "status": "PREDICTION_AVAILABLE",
+   "area_m2": 0.0,
+   "zoom": 18,
+   "elapsed_sec": 1.8
+  },
+  {
+   "adm4_code": "ID6502090020",
+   "status": "PREDICTION_AVAILABLE",
+   "area_m2": 663.9,
+   "zoom": 18,
+   "elapsed_sec": 2.4
+  },
+  {
+   "adm4_code": "ID1501081015",
+   "status": "PREDICTION_AVAILABLE",
+   "area_m2": 2690.6,
+   "zoom": 18,
+   "elapsed_sec": 1.8
+  },
+  {
+   "adm4_code": "ID1111050043",
+   "status": "PREDICTION_AVAILABLE",
+   "area_m2": 5256.0,
+   "zoom": 18,
+   "elapsed_sec": 3.8
+  },
+  {
+   "adm4_code": "ID6502090011",
+   "status": "PREDICTION_AVAILABLE",
+   "are

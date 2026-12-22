@@ -1,0 +1,76 @@
+{
+  "latency_summary": {
+    "api_response:cold": {
+      "count": 1,
+      "mean_sec": 10.207752,
+      "p50_sec": 10.207752,
+      "p90_sec": 10.207752,
+      "p95_sec": 10.207752,
+      "p99_sec": null,
+      "min_sec": 10.207752,
+      "max_sec": 10.207752,
+      "errors": 0
+    },
+    "api_response:warm": {
+      "count": 20,
+      "mean_sec": 0.237381,
+      "p50_sec": 0.169328,
+      "p90_sec": 0.225408,
+      "p95_sec": 0.308161,
+      "p99_sec": 1.491488,
+      "min_sec": 0.095364,
+      "max_sec": 1.78732,
+      "errors": 0
+    },
+    "data_loading:cold": {
+      "count": 1,
+      "mean_sec": 1.310799,
+      "p50_sec": 1.310799,
+      "p90_sec": 1.310799,
+      "p95_sec": 1.310799,
+      "p99_sec": null,
+      "min_sec": 1.310799,
+      "max_sec": 1.310799,
+      "errors": 0
+    },
+    "data_loading:warm": {
+      "count": 1,
+      "mean_sec": 7e-06,
+      "p50_sec": 7e-06,
+      "p90_sec": 7e-06,
+      "p95_sec": 7e-06,
+      "p99_sec": null,
+      "min_sec": 7e-06,
+      "max_sec": 7e-06,
+      "errors": 0
+    }
+  },
+  "golden_time_sample": {
+    "event_id": "sdss_geojson_2026",
+    "admin_code": "ID8103141001",
+    "event_occurred_at": "2026-12-14T00:00:00+00:00",
+    "event_detected_at": null,
+    "data_ingested_at": null,
+    "processing_started_at": null,
+    "segmentation_completed_at": null,
+    "spatial_analysis_completed_at": null,
+    "prediction_completed_at": null,
+    "recommendation_generated_at": null,
+    "operator_approved_at": null,
+    "dispatch_started_at": null,
+    "delivery_completed_at": null,
+    "detection_latency_h": null,
+    "data_ingestion_latency_h": null,
+    "segmentation_latency_h": null,
+    "spatial_analysis_latency_h": null,
+    "prediction_latency_h": null,
+    "recommendation_latency_h": null,
+    "approval_latency_h": null,
+    "dispatch_latency_h": null,
+    "delivery_latency_h": null,
+    "golden_time_elapsed_h": null,
+    "golden_time_remaining_h": null,
+    "golden_time_utilization_pct": null,
+    "golden_time_status": "TIME_DATA_INSUFFICIENT"
+  }
+}

@@ -1,0 +1,1500 @@
+{
+  "bahan_pokok_lainnya_kg::ibu_hamil::bencana::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 77.0135,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "bahan_pokok_lainnya_kg::ibu_hamil::estimasi::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 77.2,
+    "mae_median": 55.0,
+    "mae_zero": 77.2
+  },
+  "bahan_pokok_lainnya_kg::ibu_menyusui::bencana::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 9.7129,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "bahan_pokok_lainnya_kg::ibu_menyusui::estimasi::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 736.9,
+    "mae_median": 561.9,
+    "mae_zero": 736.9
+  },
+  "bahan_pokok_lainnya_kg::lansia::bencana::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 5.5265,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "bahan_pokok_lainnya_kg::lansia::estimasi::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 860.7,
+    "mae_median": 657.6,
+    "mae_zero": 860.7
+  },
+  "bahan_pokok_lainnya_kg::umum::bencana::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "bahan_pokok_lainnya_kg::umum::estimasi::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 7169.0866,
+    "mae_median": 5619.5,
+    "mae_zero": 7336.5
+  },
+  "beras_kg::ibu_hamil::bencana::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 12.4729,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "beras_kg::ibu_hamil::estimasi::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 77.2,
+    "mae_median": 55.0,
+    "mae_zero": 77.2
+  },
+  "beras_kg::ibu_menyusui::bencana::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "beras_kg::ibu_menyusui::estimasi::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 736.9,
+    "mae_median": 561.9,
+    "mae_zero": 736.9
+  },
+  "beras_kg::lansia::bencana::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "beras_kg::lansia::estimasi::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 860.7,
+    "mae_median": 657.6,
+    "mae_zero": 860.7
+  },
+  "beras_kg::umum::bencana::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "beras_kg::umum::estimasi::need_7d::kg": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 7173.587,
+    "mae_median": 5619.5,
+    "mae_zero": 7336.5
+  },
+  "lauk_pauk_kkal::ibu_hamil::bencana::need_7d::kkal": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 32.6193,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "lauk_pauk_kkal::ibu_hamil::estimasi::need_7d::kkal": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 389865.6,
+    "mae_median": 298732.8,
+    "mae_zero": 389865.6
+  },
+  "lauk_pauk_kkal::ibu_menyusui::bencana::need_7d::kkal": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "lauk_pauk_kkal::ibu_menyusui::estimasi::need_7d::kkal": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 4191802.886,
+    "mae_median": 3212106.6,
+    "mae_zero": 4191975.1
+  },
+  "lauk_pauk_kkal::lansia::bencana::need_7d::kkal": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "lauk_pauk_kkal::lansia::estimasi::need_7d::kkal": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 3528713.6,
+    "mae_median": 2703881.4,
+    "mae_zero": 3528713.6
+  },
+  "lauk_pauk_kkal::umum::bencana::need_7d::kkal": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "lauk_pauk_kkal::umum::estimasi::need_7d::kkal": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 30185535.1642,
+    "mae_median": 23129862.1,
+    "mae_zero": 30185715.1
+  },
+  "siap_saji_paket::ibu_hamil::bencana::need_7d::paket": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "siap_saji_paket::ibu_hamil::estimasi::need_7d::paket": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 883.8,
+    "mae_median": 673.6,
+    "mae_zero": 883.8
+  },
+  "siap_saji_paket::ibu_menyusui::bencana::need_7d::paket": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "siap_saji_paket::ibu_menyusui::estimasi::need_7d::paket": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 8680.1107,
+    "mae_median": 6743.2,
+    "mae_zero": 8803.8
+  },
+  "siap_saji_paket::lansia::bencana::need_7d::paket": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "siap_saji_paket::lansia::estimasi::need_7d::paket": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 10211.563,
+    "mae_median": 7883.4,
+    "mae_zero": 10291.2
+  },
+  "siap_saji_paket::umum::bencana::need_7d::paket": {
+    "n_test": 70,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "siap_saji_paket::umum::estimasi::need_7d::paket": {
+    "n_test": 70,
+    "n_nonzero": 70,
+    "mae_dnn": 88005.0,
+    "mae_median": 67434.0,
+    "mae_zero": 88005.0
+  },
+  "air_minum::umum::bencana::need_7d::liter": {
+    "n_test": 67,
+    "n_nonzero": 0,
+    "mae_dnn": 1.2149,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "air_minum::umum::estimasi::need_7d::liter": {
+    "n_test": 266,
+    "n_nonzero": 262,
+    "mae_dnn": 303520.126,
+    "mae_median": 202996.3158,
+    "mae_zero": 303844.7368
+  },
+  "ambulance::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 47.6971,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "ambulance::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.1833,
+    "mae_median": 0.1833,
+    "mae_zero": 1.1833
+  },
+  "bantal::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "bantal::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4544.6943,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "bed_rawat_inap::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "bed_rawat_inap::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4497.0516,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "bidan::umum::bencana::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "bidan::umum::estimasi::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 9.6833,
+    "mae_median": 6.95,
+    "mae_zero": 9.6833
+  },
+  "dokter::umum::bencana::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 33.0661,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "dokter::umum::estimasi::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 5.15,
+    "mae_median": 3.4167,
+    "mae_zero": 5.15
+  },
+  "ember::disabilitas::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "ember::disabilitas::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 35.2666,
+    "mae_median": 49.3333,
+    "mae_zero": 66.4333
+  },
+  "ember::laki_laki::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "ember::laki_laki::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 61.9687,
+    "mae_median": 87.1667,
+    "mae_zero": 116.8
+  },
+  "ember::perempuan::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "ember::perempuan::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 114.5667,
+    "mae_median": 85.4667,
+    "mae_zero": 114.5667
+  },
+  "gayung::disabilitas::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "gayung::disabilitas::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 55.6285,
+    "mae_median": 49.3333,
+    "mae_zero": 66.4333
+  },
+  "gayung::laki_laki::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 51.302,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "gayung::laki_laki::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 72.4845,
+    "mae_median": 87.1667,
+    "mae_zero": 116.8
+  },
+  "gayung::perempuan::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 10.8406,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "gayung::perempuan::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 58.995,
+    "mae_median": 85.4667,
+    "mae_zero": 114.5667
+  },
+  "gerobak_dorong::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 43.9309,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "gerobak_dorong::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 132.8155,
+    "mae_median": 117.5,
+    "mae_zero": 157.2
+  },
+  "handuk::umum::bencana::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "handuk::umum::estimasi::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4608.9667,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "jamban::disabilitas::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "jamban::disabilitas::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 30.8321,
+    "mae_median": 2.4,
+    "mae_zero": 3.8
+  },
+  "jamban::laki_laki::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 3.2481,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "jamban::laki_laki::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 116.8,
+    "mae_median": 87.1667,
+    "mae_zero": 116.8
+  },
+  "jamban::perempuan::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 1.028,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "jamban::perempuan::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 114.5667,
+    "mae_median": 85.4667,
+    "mae_zero": 114.5667
+  },
+  "keran_air::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "keran_air::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 354.9759,
+    "mae_median": 346.1333,
+    "mae_zero": 462.3
+  },
+  "kit_ibu_hamil::ibu_hamil::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "kit_ibu_hamil::ibu_hamil::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 46.6,
+    "mae_median": 34.4333,
+    "mae_zero": 46.6
+  },
+  "kit_individu::umum::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 9.544,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "kit_individu::umum::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4608.9667,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "kit_kesehatan_reproduksi::umum::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 8.4899,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "kit_kesehatan_reproduksi::umum::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.1833,
+    "mae_median": 0.1833,
+    "mae_zero": 1.1833
+  },
+  "kit_neonatal_bayi_baru_lahir::bayi::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "kit_neonatal_bayi_baru_lahir::bayi::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 83.4066,
+    "mae_median": 26.6167,
+    "mae_zero": 35.9833
+  },
+  "kursi::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "kursi::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 50.3445,
+    "mae_median": 1.4,
+    "mae_zero": 2.4
+  },
+  "lampu_penerangan_untuk_jamban::disabilitas::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "lampu_penerangan_untuk_jamban::disabilitas::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 3.8,
+    "mae_median": 2.4,
+    "mae_zero": 3.8
+  },
+  "lampu_penerangan_untuk_jamban::laki_laki::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 24.7704,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "lampu_penerangan_untuk_jamban::laki_laki::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 76.5751,
+    "mae_median": 87.1667,
+    "mae_zero": 116.8
+  },
+  "lampu_penerangan_untuk_jamban::perempuan::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 9.8796,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "lampu_penerangan_untuk_jamban::perempuan::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 69.7887,
+    "mae_median": 85.4667,
+    "mae_zero": 114.5667
+  },
+  "lotion_bayi_anak_2th_250ml::bayi::bencana::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "lotion_bayi_anak_2th_250ml::bayi::estimasi::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 35.9833,
+    "mae_median": 26.6167,
+    "mae_zero": 35.9833
+  },
+  "matras_velbed::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 6.1223,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "matras_velbed::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4483.3402,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "meja::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "meja::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 2.4,
+    "mae_median": 1.4,
+    "mae_zero": 2.4
+  },
+  "pakaian_2set::anak_laki_laki_usia_5_12::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::anak_laki_laki_usia_5_12::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 642.1,
+    "mae_median": 480.9667,
+    "mae_zero": 642.1
+  },
+  "pakaian_2set::anak_perempuan_usia_5_12::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 7.351,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::anak_perempuan_usia_5_12::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 509.0235,
+    "mae_median": 449.7167,
+    "mae_zero": 600.5833
+  },
+  "pakaian_2set::bayi_laki_laki::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::bayi_laki_laki::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 19.01,
+    "mae_median": 27.6167,
+    "mae_zero": 37.2833
+  },
+  "pakaian_2set::bayi_perempuan::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 2.8564,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::bayi_perempuan::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 34.6667,
+    "mae_median": 25.5,
+    "mae_zero": 34.6667
+  },
+  "pakaian_2set::laki_laki::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::laki_laki::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4652.8333,
+    "mae_median": 3486.9667,
+    "mae_zero": 4652.8333
+  },
+  "pakaian_2set::laki_laki_dewasa_18_19_59::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 13.8601,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::laki_laki_dewasa_18_19_59::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 2697.858,
+    "mae_median": 2095.6333,
+    "mae_zero": 2796.2667
+  },
+  "pakaian_2set::lansia_laki_laki_60::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::lansia_laki_laki_60::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 513.95,
+    "mae_median": 384.7167,
+    "mae_zero": 513.95
+  },
+  "pakaian_2set::lansia_perempuan_60::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::lansia_perempuan_60::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 564.6833,
+    "mae_median": 422.8167,
+    "mae_zero": 564.6833
+  },
+  "pakaian_2set::perempuan::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::perempuan::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4493.5268,
+    "mae_median": 3422.2333,
+    "mae_zero": 4566.1
+  },
+  "pakaian_2set::perempuan_dewasa_18_19_59::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 45.2455,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::perempuan_dewasa_18_19_59::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 2648.8387,
+    "mae_median": 2057.55,
+    "mae_zero": 2745.55
+  },
+  "pakaian_2set::remaja_laki_laki_usia_13_17::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 10.0922,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::remaja_laki_laki_usia_13_17::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 399.6833,
+    "mae_median": 299.15,
+    "mae_zero": 399.6833
+  },
+  "pakaian_2set::remaja_perempuan_usia_13_17::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_2set::remaja_perempuan_usia_13_17::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 260.0852,
+    "mae_median": 281.1833,
+    "mae_zero": 375.7167
+  },
+  "pakaian_ibadah::laki_laki::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_ibadah::laki_laki::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 2326.6667,
+    "mae_median": 1743.4,
+    "mae_zero": 2326.6667
+  },
+  "pakaian_ibadah::perempuan::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 21.3362,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_ibadah::perempuan::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 2186.7261,
+    "mae_median": 1711.2,
+    "mae_zero": 2283.3
+  },
+  "pakaian_ibadah::remaja_laki_laki_usia_13_17::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_ibadah::remaja_laki_laki_usia_13_17::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 160.5999,
+    "mae_median": 149.6167,
+    "mae_zero": 200.0167
+  },
+  "pakaian_ibadah::remaja_perempuan_usia_13_17::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pakaian_ibadah::remaja_perempuan_usia_13_17::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 188.0333,
+    "mae_median": 140.6333,
+    "mae_zero": 188.0333
+  },
+  "paket_tenda_terpal_dengan_velbed::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "paket_tenda_terpal_dengan_velbed::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 770.1833,
+    "mae_median": 576.95,
+    "mae_zero": 770.1833
+  },
+  "paket_tenda_terpal_tanpa_velbed::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 21.514,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "paket_tenda_terpal_tanpa_velbed::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 570.7049,
+    "mae_median": 431.8167,
+    "mae_zero": 576.55
+  },
+  "pasta_gigi_75ml_100gr::umum::bencana::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pasta_gigi_75ml_100gr::umum::estimasi::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4472.5456,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "pekerja_sosial_layanan_sosial::umum::bencana::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pekerja_sosial_layanan_sosial::umum::estimasi::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 658.8833,
+    "mae_median": 493.5167,
+    "mae_zero": 658.8833
+  },
+  "pel::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 17.7102,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pel::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 121.0849,
+    "mae_median": 117.5,
+    "mae_zero": 157.2
+  },
+  "pembalut_sekali_pakai::perempuan_dewasa_18_19_59::bencana::need_event::pack": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pembalut_sekali_pakai::perempuan_dewasa_18_19_59::estimasi::need_event::pack": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 2745.55,
+    "mae_median": 2057.55,
+    "mae_zero": 2745.55
+  },
+  "pemotong_kuku::umum::bencana::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 6.3748,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pemotong_kuku::umum::estimasi::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4608.9667,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "perawat::umum::bencana::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "perawat::umum::estimasi::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 23.5833,
+    "mae_median": 17.1167,
+    "mae_zero": 23.5833
+  },
+  "pispot::bayi::bencana::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "pispot::bayi::estimasi::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 26.2883,
+    "mae_median": 26.6167,
+    "mae_zero": 35.9833
+  },
+  "plastik_sampah::disabilitas::bencana::need_7d::lembar": {
+    "n_test": 67,
+    "n_nonzero": 0,
+    "mae_dnn": 32.4462,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "plastik_sampah::disabilitas::estimasi::need_7d::lembar": {
+    "n_test": 67,
+    "n_nonzero": 67,
+    "mae_dnn": 316.1224,
+    "mae_median": 328.4254,
+    "mae_zero": 433.791
+  },
+  "plastik_sampah::laki_laki::bencana::need_7d::lembar": {
+    "n_test": 67,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "plastik_sampah::laki_laki::estimasi::need_7d::lembar": {
+    "n_test": 67,
+    "n_nonzero": 67,
+    "mae_dnn": 755.6542,
+    "mae_median": 579.2761,
+    "mae_zero": 762.5821
+  },
+  "plastik_sampah::perempuan::bencana::need_7d::lembar": {
+    "n_test": 67,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "plastik_sampah::perempuan::estimasi::need_7d::lembar": {
+    "n_test": 67,
+    "n_nonzero": 67,
+    "mae_dnn": 748.0597,
+    "mae_median": 567.9925,
+    "mae_zero": 748.0597
+  },
+  "popok_anak::bayi::bencana::need_7d::pcs": {
+    "n_test": 67,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "popok_anak::bayi::estimasi::need_7d::pcs": {
+    "n_test": 67,
+    "n_nonzero": 67,
+    "mae_dnn": 787.1493,
+    "mae_median": 706.4776,
+    "mae_zero": 930.3731
+  },
+  "popok_dewasa::lansia::bencana::need_7d::pcs": {
+    "n_test": 67,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "popok_dewasa::lansia::estimasi::need_7d::pcs": {
+    "n_test": 67,
+    "n_nonzero": 67,
+    "mae_dnn": 14069.791,
+    "mae_median": 10725.3582,
+    "mae_zero": 14069.791
+  },
+  "ruang_ramah_pasutri::umum::bencana::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.0,
+    "mae_median": 0.0,
+    "mae_zero": 1.0
+  },
+  "ruang_ramah_pasutri::umum::estimasi::need_event::set": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.0,
+    "mae_median": 0.0,
+    "mae_zero": 1.0
+  },
+  "sabun_cuci_200gr::umum::bencana::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "sabun_cuci_200gr::umum::estimasi::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4608.9667,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "sabun_cuci_piring::umum::bencana::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "sabun_cuci_piring::umum::estimasi::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4608.9667,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "sabun_mandi_250gr::umum::bencana::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "sabun_mandi_250gr::umum::estimasi::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4608.9667,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "sapu::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 25.0088,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "sapu::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 91.9143,
+    "mae_median": 117.5,
+    "mae_zero": 157.2
+  },
+  "sekop::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "sekop::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 94.6476,
+    "mae_median": 117.5,
+    "mae_zero": 157.2
+  },
+  "selimut::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "selimut::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4608.9667,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "senter::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "senter::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4608.9667,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "shampoo_250ml::umum::bencana::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 29.2671,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "shampoo_250ml::umum::estimasi::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4608.9667,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "sikat_gigi::umum::bencana::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 4.8159,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "sikat_gigi::umum::estimasi::need_event::pcs": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 4542.8281,
+    "mae_median": 3454.6,
+    "mae_zero": 4608.9667
+  },
+  "spesialis_kesehatan_jiwa_psikiater_dan_psikolog::umum::bencana::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "spesialis_kesehatan_jiwa_psikiater_dan_psikolog::umum::estimasi::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.0333,
+    "mae_median": 0.0333,
+    "mae_zero": 1.0333
+  },
+  "tandon_air_1_000_liter::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tandon_air_1_000_liter::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 77.45,
+    "mae_median": 57.75,
+    "mae_zero": 77.45
+  },
+  "tempat_penyimpanan_pendingin_cold_storage::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.0,
+    "mae_median": 0.0,
+    "mae_zero": 1.0
+  },
+  "tempat_penyimpanan_pendingin_cold_storage::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.0,
+    "mae_median": 0.0,
+    "mae_zero": 1.0
+  },
+  "tempat_sampah::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 25.7291,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tempat_sampah::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 110.0318,
+    "mae_median": 117.5,
+    "mae_zero": 157.2
+  },
+  "tenaga_ahli_gizi::umum::bencana::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenaga_ahli_gizi::umum::estimasi::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 15.5497,
+    "mae_median": 1.4,
+    "mae_zero": 2.4
+  },
+  "tenaga_farmasi::umum::bencana::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 24.2809,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenaga_farmasi::umum::estimasi::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 5.15,
+    "mae_median": 3.4167,
+    "mae_zero": 5.15
+  },
+  "tenaga_kesehatan_lingkungan::umum::bencana::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenaga_kesehatan_lingkungan::umum::estimasi::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.5333,
+    "mae_median": 0.5333,
+    "mae_zero": 1.5333
+  },
+  "tenaga_kesehatan_masyarakat::umum::bencana::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenaga_kesehatan_masyarakat::umum::estimasi::need_event::orang": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.1833,
+    "mae_median": 0.1833,
+    "mae_zero": 1.1833
+  },
+  "tenda_ibadah::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.0,
+    "mae_median": 0.0,
+    "mae_zero": 1.0
+  },
+  "tenda_ibadah::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.0,
+    "mae_median": 0.0,
+    "mae_zero": 1.0
+  },
+  "tenda_ibu_hamil_beresiko_tinggi::ibu_hamil::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenda_ibu_hamil_beresiko_tinggi::ibu_hamil::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.4,
+    "mae_median": 0.4,
+    "mae_zero": 1.4
+  },
+  "tenda_keluarga::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenda_keluarga::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1011.8755,
+    "mae_median": 863.5833,
+    "mae_zero": 1152.65
+  },
+  "tenda_kesehatan_rawat_inap::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenda_kesehatan_rawat_inap::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 2.8333,
+    "mae_median": 1.7,
+    "mae_zero": 2.8333
+  },
+  "tenda_kesehatan_rawat_jalan::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenda_kesehatan_rawat_jalan::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 58.7483,
+    "mae_median": 0.5333,
+    "mae_zero": 1.5333
+  },
+  "tenda_kesehatan_reproduksi::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenda_kesehatan_reproduksi::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.1833,
+    "mae_median": 0.1833,
+    "mae_zero": 1.1833
+  },
+  "tenda_layanan::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 3.0853,
+    "mae_median": 0.0,
+    "mae_zero": 1.0
+  },
+  "tenda_layanan::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 0.9119,
+    "mae_median": 0.0,
+    "mae_zero": 1.0
+  },
+  "tenda_pengungsi::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenda_pengungsi::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 173.1511,
+    "mae_median": 172.7333,
+    "mae_zero": 230.8667
+  },
+  "tenda_pleton_dengan_velbed::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 45.113,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenda_pleton_dengan_velbed::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 230.8667,
+    "mae_median": 172.7333,
+    "mae_zero": 230.8667
+  },
+  "tenda_pleton_tanpa_velbed::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tenda_pleton_tanpa_velbed::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 157.2,
+    "mae_median": 117.5,
+    "mae_zero": 157.2
+  },
+  "tenda_ramah_perempuan_dan_anak::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1.0,
+    "mae_median": 0.0,
+    "mae_zero": 1.0
+  },
+  "tenda_ramah_perempuan_dan_anak::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 29.8787,
+    "mae_median": 0.0,
+    "mae_zero": 1.0
+  },
+  "tensimeter::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tensimeter::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 2.8333,
+    "mae_median": 1.7,
+    "mae_zero": 2.8333
+  },
+  "tikar::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "tikar::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 1021.1252,
+    "mae_median": 863.5833,
+    "mae_zero": 1152.65
+  },
+  "velbed::umum::bencana::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 0,
+    "mae_dnn": 0.0,
+    "mae_median": 0.0,
+    "mae_zero": 0.0
+  },
+  "velbed::umum::estimasi::need_event::unit": {
+    "n_test": 60,
+    "n_nonzero": 60,
+    "mae_dnn": 2.4,
+    "mae_median": 1.4,
+    "mae_zero": 2.4
+  }
+}

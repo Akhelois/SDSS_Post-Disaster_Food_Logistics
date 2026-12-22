@@ -1,0 +1,19 @@
+{
+ "generated_at": "2026-12-18T20:30:35+0700",
+ "counts": {
+  "adm4_total": 81912,
+  "with_population": 81912,
+  "with_footprint": 81912,
+  "with_building_segmentation": 5,
+  "with_damage_segmentation": 38,
+  "with_legacy_model_verdict": 81912
+ },
+ "artifacts": {
+  "population": "backend/integration_store/published/fact_population.json",
+  "footprints": "backend/integration_store/buildings/buildings_by_adm4.jsonl",
+  "building_tiled": "backend/integration_store/buildings_tiled/index.json",
+  "damage": "backend/integration_store/segmentation/adm4_prediction.jsonl",
+  "legacy_cnn": "backend/integration_store/segmentation/adm4_segmentation_index.json"
+ },
+ "elapsed_sec": 10.1
+}

@@ -1,0 +1,12 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+1 raw records (geojson + pb): 12318
+2 spatial single matches: 12298
+3 outside boundary: 20
+4 valid rows (df_valid): 12318
+5 zones before filter: 1220
+6 zones passing filter: 840
+7 zones dropped: 380
+8 sum count of passing zones: 11918
+9 sum count of dropped zones: 380
+10 total count across all zones: 12298

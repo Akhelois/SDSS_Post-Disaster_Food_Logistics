@@ -1,0 +1,9 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+STAGE                                            rows
+geojson features                                 12301
+sjoin single hits (inside)                       12281
+outside boundary                                 20
+rows in zones passing <2 rule                   11901
+rows dropped by damage_count<2 & no BMKG/PB     380
+sum of count in final payload (measured)        ~11904-11905

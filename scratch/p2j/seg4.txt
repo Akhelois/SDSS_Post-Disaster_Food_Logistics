@@ -1,0 +1,2 @@
+{"adm4_code": "ID3671042002", "status": "PREDICTION_AVAILABLE", "building_pixels": 2380382, "building_area_m2": 839035.9, "polygon_count": 4485, "probability_mean": 0.1743, "probability_max": 1.0, "footprint_check": null, "reason": null}
+{"adm4_code": "ID1371110021", "status": "PREDICTION_AVAILABLE", "building_pixels": 4645186, "building_area_m2": 1656151.9, "polygon_count": 2770, "probability_mean": 0.1723, "probability_max": 1.0, "footprint_check": null, "reason": null}

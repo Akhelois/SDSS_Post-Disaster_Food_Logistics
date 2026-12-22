@@ -1,0 +1,10 @@
+sidecar records: 12293
+feature_count declared: 12293
+keys present: 12293
+collisions: 0
+status: {'SINGLE_ADM4_SPATIAL_MATCH': 12273, 'OUTSIDE_BOUNDARY': 20}
+declared status_counts: {'OUTSIDE_BOUNDARY': 20, 'SINGLE_ADM4_SPATIAL_MATCH': 12273}
+unknown statuses: set()
+OUTSIDE with adm4 (must be 0): 0
+SINGLE without adm4 (must be 0): 0
+adm4 not in boundary registry: 0

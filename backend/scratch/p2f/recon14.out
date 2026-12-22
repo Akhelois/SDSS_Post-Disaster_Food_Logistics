@@ -1,0 +1,5 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+with PB = 17 -> (12318, 840, 11918)
+with PB = 0 (geojson only) -> (12301, 829, 11901)
+with PB = 11 -> (12312, 838, 11912)

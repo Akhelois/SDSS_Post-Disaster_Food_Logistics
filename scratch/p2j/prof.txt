@@ -1,0 +1,5 @@
+[WorldPop] Cache loaded: 8 desa
+load_geodata 2.64 12435
+petabencana 0.18 14
+overpass cache entries 76
+total 4.31

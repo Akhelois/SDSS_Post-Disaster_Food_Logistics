@@ -1,0 +1,25 @@
+C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\google\api_core\_python_version_support.py:242: FutureWarning: You are using a non-supported Python version (3.10.0). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.11, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+artifact normalization mean[hh,pop]? [2086.6316    84.01917] var [13856883.     581047.25]
+2026-12-15 13:53:59.522463: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-15 13:53:59.523624: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX AVX2
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-15 13:53:59.525843: W tensorflow/core/common_runtime/gpu/gpu_device.cc:2027] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+2026-12-15 13:54:01.879071: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1616] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 5359 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5070 Laptop GPU, pci bus id: 0000:02:00.0, compute capability: 12.0
+2026-12-15 13:54:04.072806: I tensorflow/stream_executor/cuda/cuda_blas.cc:1614] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+raw P shape (269, 112)
+correct[hh,pop] log-space   : exact= 18 <1%= 27 med=0.688
+correct[hh,pop] expm1       : exact= 18 <1%= 27 med=1279684154.754
+correct[hh,pop] expm1clip60 : exact= 18 <1%= 27 med=1279684154.754
+raw P shape (269, 112)
+swapped[pop,hh] log-space   : exact= 18 <1%= 27 med=0.439
+swapped[pop,hh] expm1       : exact= 73 <1%=108 med=0.000
+swapped[pop,hh] expm1clip60 : exact= 73 <1%=108 med=0.000
+raw P shape (269, 112)
+worst log matches: [('air_minum::umum::estimasi::need_7d::liter', 825.78), ('lauk_pauk_kkal::lansia::estimasi::need_7d::kk', 7.56), ('lauk_pauk_kkal::ibu_menyusui::estimasi::need_', 6.1), ('lauk_pauk_kkal::ibu_hamil::estimasi::need_7d:', 0.1), ('kit_kesehatan_reproduksi::umum::estimasi::nee', 0.0), ('tempat_penyimpanan_pendingin_cold_storage::um', 0.0), ('ruang_ramah_pasutri::umum::estimasi::need_eve', 0.0), ('tenaga_kesehatan_lingkungan::umum::estimasi::', 0.0)]
+raw P shape (269, 112)
+artifact correct-order expm1   WIN=22701 TIE=0 LOSS=7427
+artifact swapped-order expm1   WIN=28733 TIE=0 LOSS=1395
+table log1p                    WIN=45 TIE=0 LOSS=67
+table raw                      WIN=97 TIE=0 LOSS=15
+baseline==zero for 111 targets

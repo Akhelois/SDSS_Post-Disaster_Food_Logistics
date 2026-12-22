@@ -1,0 +1,6 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+load_geodata rows: 12301
+columns sample: ['ADM4_EN', 'ADM4_PCODE', 'ADM4_REF', 'ADM4ALT1EN', 'ADM4ALT2EN', 'ADM3_EN']
+ADM4_EN notna: 2
+wilayah notna: 12299

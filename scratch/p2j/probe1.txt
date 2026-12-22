@@ -1,0 +1,10 @@
+ID1371110021 200 20.01 22104
+ badges {'cnn': 'MODEL_INPUT_INVARIANT', 'dnn': 'PREDICTION_ONLY', 'sadd': 'SADD_FALLBACK', 'building': 'NO_SEGMENTATION', 'damage': 'NO_VERIFIED_PAIR'}
+ building {'building_count': 3322, 'building_pixels': None, 'building_area_m2': None, 'polygon_count': None, 'segmentation_status': None, 'segmentation_imagery': None}
+ damage {'status': 'NO_VERIFIED_PAIR'}
+ reported {'status': 'NO_PREDICTION', 'reference_rows': 0, 'comparison_pairs': 0}
+ID6208021004 200 0.44 22016
+ badges {'cnn': 'MODEL_INPUT_INVARIANT', 'dnn': 'PREDICTION_ONLY', 'sadd': 'SADD_FALLBACK', 'building': 'NO_SEGMENTATION', 'damage': 'NO_VERIFIED_PAIR'}
+ building {'building_count': 2481, 'building_pixels': None, 'building_area_m2': None, 'polygon_count': None, 'segmentation_status': None, 'segmentation_imagery': None}
+ damage {'status': 'NO_VERIFIED_PAIR'}
+ reported {'status': 'NO_PREDICTION', 'reference_rows': 0, 'comparison_pairs': 0}

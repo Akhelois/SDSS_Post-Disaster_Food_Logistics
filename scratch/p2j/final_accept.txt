@@ -1,0 +1,5 @@
+ID1371110021 0.41 pop 21507.03 | bld 1032119.2 m2 1356 polys | dmg NO_VERIFIED_PAIR | dnn 83 heads
+ID6208021004 0.62 pop 8273.9 | bld 706518.2 m2 1616 polys | dmg NO_VERIFIED_PAIR | dnn 83 heads
+ID8106010010 0.34 pop 9262.64 | bld 1910236.9 m2 2422 polys | dmg NO_VERIFIED_PAIR | dnn 83 heads
+ID3671042002 0.66 pop 34623.67 | bld 430062.7 m2 2272 polys | dmg NO_VERIFIED_PAIR | dnn 83 heads
+ID5103020003 0.5 pop 32983.89 | bld 2343111.1 m2 3870 polys | dmg NO_VERIFIED_PAIR | dnn 83 heads

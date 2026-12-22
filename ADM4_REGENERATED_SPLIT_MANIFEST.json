@@ -1,0 +1,15 @@
+{
+  "split_rows": {
+    "train": 79848,
+    "val": 19398,
+    "test": 13443
+  },
+  "split_admins": {
+    "train": 1303,
+    "val": 272,
+    "test": 269
+  },
+  "leakage_overlap": 0,
+  "baseline_median_mean_mae": 138926.3739,
+  "baseline_zero_mean_mae": 181499.1533
+}

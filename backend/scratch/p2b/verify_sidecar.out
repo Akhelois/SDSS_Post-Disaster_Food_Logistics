@@ -1,0 +1,6 @@
+key order-independent: True
+sidecar records: 12293 status: {'OUTSIDE_BOUNDARY': 20, 'SINGLE_ADM4_SPATIAL_MATCH': 12273}
+official event id: False
+derived: True
+source_record_id field present: False
+keys per record deterministic sample: 0003bd122714ab46

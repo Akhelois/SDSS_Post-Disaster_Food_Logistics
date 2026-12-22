@@ -1,0 +1,11 @@
+stage0 geojson features: 12293
+stage1 point geometry: 12293
+stage2 confidence>=0.2: 12293
+stage3 within single: 12273  outside: 20
+stage4 kept (all inside have index_right): 12273
+stage5 after desa_col filter: 12273
+=> note: ADM cols in geojson empty, so desa_col falls back to wilayah; see report
+stage5b with wilayah column: 12271
+  outside sample: BMKG 6 km Tenggara KEPSERIBU-DKI (Desa Pulau Tidung)
+  outside sample: PetaBencana Gempa Bumi Dengan Magnitudo 6,5 Mengg... (Desa Pulau Kelapa)
+  outside sample: BMKG 127 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT (Desa Kawio)

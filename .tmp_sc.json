@@ -1,0 +1,440 @@
+{
+ "admin_code": "ID6201060001",
+ "status": "evaluated",
+ "identity": {
+  "desa": "Sungai Cabang",
+  "kecamatan": "Kumai",
+  "kabupaten": "Kotawaringin Barat",
+  "provinsi": "Kalimantan Tengah"
+ },
+ "badges": {
+  "cnn": "MODEL_INPUT_INVARIANT",
+  "dnn": "SADD_REFERENCE_COMPARED",
+  "sadd": "SADD_LOCAL",
+  "building": "NO_SEGMENTATION",
+  "damage": "NO_VERIFIED_PAIR"
+ },
+ "cnn": {
+  "status": "MODEL_INPUT_INVARIANT",
+  "reason": "Citra tersedia, tetapi model produksi terbukti input-invariant: keluaran tidak bergantung pada citra masukan, sehingga tidak ada mask kerusakan yang dapat dihasilkan. Tidak ada prediksi yang diklaim.",
+  "identity": {
+   "desa": "Sungai Cabang",
+   "kecamatan": "Kumai",
+   "kabupaten": "Kotawaringin Barat",
+   "provinsi": "Kalimantan Tengah"
+  },
+  "model_name": "ResNet50-UNet",
+  "model_hash": "15111febdba088e1",
+  "model_validated": false,
+  "model_verdict": "MODEL_INPUT_INVARIANT",
+  "task_type": "building_damage_segmentation",
+  "image_source": "Landsat Collection 2 Level-2",
+  "reference_source": "Landsat Collection 2 Level-2",
+  "imagery_usability": "USABLE",
+  "best_cloud_cover": 0.0,
+  "scenes_found": 605,
+  "source_mix": [
+   "Landsat Collection 2 Level-2",
+   "Sentinel-2 L2A"
+  ],
+  "resolutions_m": [
+   10,
+   30
+  ],
+  "input_compatibility": "MODEL_REQUIRES_PRE_POST_PAIR_6CH",
+  "pair_status": "NO_VERIFIED_PAIR",
+  "acquisition_date": "2022-05-31T01:19:23.028197Z",
+  "dataset_split": null,
+  "scenes": [
+   "LE07_L2SP_120063_20220531_02_T2",
+   "LE07_L2SP_120063_20231126_02_T2",
+   "LC09_L2SP_119062_20220517_02_T2",
+   "LC09_L2SP_119063_20250525_02_T2"
+  ],
+  "scene_details": [
+   {
+    "scene_id": "LE07_L2SP_120063_20220531_02_T2",
+    "acquisition_date": "2022-05-31T01:19:23.028197Z",
+    "platform": "landsat-7",
+    "mgrs_tile": "120",
+    "collection": "landsat-c2-l2",
+    "image_source": "Landsat Collection 2 Level-2",
+    "cloud_cover": 0.0,
+    "image_resolution_m": 30,
+    "crs": null
+   },
+   {
+    "scene_id": "LE07_L2SP_120063_20231126_02_T2",
+    "acquisition_date": "2023-11-26T00:21:02.974836Z",
+    "platform": "landsat-7",
+    "mgrs_tile": "120",
+    "collection": "landsat-c2-l2",
+    "image_source": "Landsat Collection 2 Level-2",
+    "cloud_cover": 0.0,
+    "image_resolution_m": 30,
+    "crs": null
+   },
+   {
+    "scene_id": "LC09_L2SP_119062_20220517_02_T2",
+    "acquisition_date": "2022-05-17T02:40:18.596581Z",
+    "platform": "landsat-9",
+    "mgrs_tile": "119",
+    "collection": "landsat-c2-l2",
+    "image_source": "Landsat Collection 2 Level-2",
+    "cloud_cover": 0.74,
+    "image_resolution_m": 30,
+    "crs": null
+   },
+   {
+    "scene_id": "LC09_L2SP_119063_20250525_02_T2",
+    "acquisition_date": "2025-05-25T02:40:38.025939Z",
+    "platform": "landsat-9",
+    "mgrs_tile": "119",
+    "collection": "landsat-c2-l2",
+    "image_source": "Landsat Collection 2 Level-2",
+    "cloud_cover": 1.56,
+    "image_resolution_m": 30,
+    "crs": null
+   }
+  ],
+  "sample_count": 4,
+  "inference_status": "NOT_RUN",
+  "prediction_scenes": null,
+  "prediction": null,
+  "pixel_count": null,
+  "probability_statistics": null,
+  "predicted_area": null,
+  "georeference_status": "SPATIAL_MAPPING_UNVERIFIED",
+  "ground_truth": {
+   "status": "GROUND_TRUTH_UNAVAILABLE",
+   "label": "BELUM ADA GROUND TRUTH",
+   "accuracy": null
+  },
+  "model_validation": {
+   "status": "MODEL_INPUT_INVARIANT",
+   "input_invariance": 0.999772840745395,
+   "input_driven_share": 0.00022715925460503605,
+   "note": "Keluaran model hampir seluruhnya berupa templat spasial tetap: input nol, input acak dan pasangan citra nyata menghasilkan probabilitas yang praktis sama. Model tidak dapat dipakai untuk prediksi kerusakan per ADM4 sampai dilatih ulang/divalidasi. Tidak ada mask yang dibuat dari model ini."
+  },
+  "metrics": null
+ },
+ "damage": {
+  "adm4_code": "ID6201060001",
+  "status": "NO_VERIFIED_PAIR",
+  "reason": "Tidak ada pasangan citra pre/post xBD yang terverifikasi untuk desa ini; segmentasi kerusakan tidak dijalankan.",
+  "scenes": [],
+  "experiment": {
+   "model_name": "xbd_damage_experiment (compact_unet_6ch)",
+   "model_artifact": "backend/integration_store/segmentation/experiments/model_xbd_damage_best.keras",
+   "task": "building_damage_segmentation",
+   "input": "pre/post 6-channel pair, 256x256",
+   "label_rule": "mask >= 2 (xBD minor/major/destroyed)",
+   "split": "sha256(scene_id) 70/15/15, no scene in two splits",
+   "validated": true,
+   "criteria": {
+    "test_dice_above_0_30": true,
+    "test_iou_above_0_20": true,
+    "responds_to_input": true,
+    "labels_corrected": true,
+    "no_self_pairing": true,
+    "no_split_leakage": true,
+    "eligible_for_promotion": true
+   },
+   "test_scenes": 423,
+   "metrics": {
+    "dice": 0.4129,
+    "iou": 0.3508,
+    "precision": 0.4695,
+    "recall": 0.669,
+    "f1": 0.4602,
+    "micro": {
+     "dice": 0.4885,
+     "iou": 0.3232,
+     "precision": 0.4044,
+     "recall": 0.6167,
+     "f1": 0.4885,
+     "tp": 273486,
+     "fp": 402833,
+     "fn": 169950,
+     "tn": 26875459
+    }
+   },
+   "per_class_recall": {
+    "2": 0.5198,
+    "3": 0.6886,
+    "4": 0.637
+   },
+   "input_dependence": {
+    "zero_input_mean_abs_diff": 0.003134,
+    "random_input_mean_abs_diff": 0.010934,
+    "channel_swapped_mean_abs_diff": 0.003452,
+    "base_output_std": 0.012382,
+    "responds_to_input": true
+   },
+   "promotion": "ELIGIBLE \u2014 manual promotion via version registry required"
+  },
+  "ground_truth": "UNAVAILABLE"
+ },
+ "coverage": {
+  "adm4_code": "ID6201060001",
+  "desa": "Sungai Cabang",
+  "kecamatan": "Kumai",
+  "kabupaten": "Kotawaringin Barat",
+  "provinsi": "Kalimantan Tengah",
+  "centroid": [
+   111.868312,
+   -3.345373
+  ],
+  "bounds": [
+   111.768676,
+   -3.533783,
+   111.983694,
+   -3.156887
+  ],
+  "population": {
+   "value": 698.14,
+   "status": "estimated",
+   "year": 2025,
+   "release": "R2025A_100m",
+   "source": "worldpop",
+   "unit": "people"
+  },
+  "footprint": {
+   "status": "PRESENT",
+   "building_count": 370,
+   "footprint_area_m2": 26476.5,
+   "source": "Microsoft Global Building Footprints"
+  },
+  "building_segmentation": {
+   "status": "ABSENT",
+   "model": null,
+   "imagery": null,
+   "zoom": null,
+   "resolution_m": null,
+   "building_pixels": null,
+   "building_area_m2": null,
+   "mask_path": null,
+   "overlay_path": null,
+   "geojson_path": null,
+   "ground_truth": "FOOTPRINT_CROSSCHECK_ONLY"
+  },
+  "damage_segmentation": {
+   "status": "NO_VERIFIED_PAIR",
+   "model": null,
+   "predicted_pixels": null,
+   "predicted_area_m2": null,
+   "ground_truth": "UNAVAILABLE"
+  },
+  "legacy_model": {
+   "status": "MODEL_INPUT_INVARIANT",
+   "model": null,
+   "verdict": null,
+   "note": "model history only; not a segmentation result"
+  }
+ },
+ "dnn": {
+  "status": "SADD_REFERENCE_COMPARED",
+  "reason": "",
+  "model": {
+   "model_id": "DNN Multi-Output Regression",
+   "model_version": "v20261209_060357",
+   "artifact": "integration_store\\model_registry\\dynamic_dnn_v20261209_060357.keras",
+   "input_dim": 4,
+   "active_targets_count": 214
+  },
+  "reference_label": "SADD_REFERENCE",
+  "reference_scope": "SADD 'estimasi' adalah keluaran kalkulator, bukan ground truth. Perbandingan ini mengukur kesesuaian dua estimasi pada identitas target yang sama, bukan akurasi.",
+  "predictions_available": 107,
+  "inputs": {
+   "vector": {
+    "population": 698.14,
+    "households": 0.0,
+    "affected_kk": 0.0,
+    "damage_count": 0.0
+   },
+   "order": [
+    "population",
+    "households",
+    "affected_kk",
+    "damage_count"
+   ],
+   "measured": {
+    "population": 698.14,
+    "households": 0.0
+   },
+   "training_constant": {
+    "affected_kk": 0.0,
+    "damage_count": 0.0
+   },
+   "raw_output": null,
+   "clamped": null
+  },
+  "feature_gaps": "affected households no adopted disaster-impact record supplied; damaged buildings no verified building-damage record supplied",
+  "comparison_groups": [
+   {
+    "unit": "kg",
+    "n": 8,
+    "mae": 501.0775,
+    "rmse": 813.8331,
+    "bias": -501.0775,
+    "r2": -0.4346,
+    "zero_prediction_share": 75.0,
+    "rows": [
+     {
+      "category_code": "bahan_pokok_lainnya_kg",
+      "subgroup_code": "ibu_hamil",
+      "horizon": "need_7d",
+      "sadd_reference": 21.0,
+      "prediction": 0.0,
+      "abs_error": 21.0,
+      "signed_error": -21.0
+     },
+     {
+      "category_code": "bahan_pokok_lainnya_kg",
+      "subgroup_code": "ibu_menyusui",
+      "horizon": "need_7d",
+      "sadd_reference": 175.0,
+      "prediction": 0.0,
+      "abs_error": 175.0,
+      "signed_error": -175.0
+     },
+     {
+      "category_code": "bahan_pokok_lainnya_kg",
+      "subgroup_code": "lansia",
+      "horizon": "need_7d",
+      "sadd_reference": 203.0,
+      "prediction": 0.0,
+      "abs_error": 203.0,
+      "signed_error": -203.0
+     },
+     {
+      "category_code": "bahan_pokok_lainnya_kg",
+      "subgroup_code": "umum",
+      "horizon": "need_7d",
+      "sadd_reference": 1694.0,
+      "prediction": 89.8454,
+      "abs_error": 1604.1546,
+      "signed_error": -1604.1546
+     },
+     {
+      "category_code": "beras_kg",
+      "subgroup_code": "ibu_hamil",
+      "horizon": "need_7d",
+      "sadd_reference": 21.0,
+      "prediction": 0.0,
+      "abs_error": 21.0,
+      "signed_error": -21.0
+     },
+     {
+      "category_code": "beras_kg",
+      "subgroup_code": "ibu_menyusui",
+      "horizon": "need_7d",
+      "sadd_reference": 175.0,
+      "prediction": 0.0,
+      "abs_error": 175.0,
+      "signed_error": -175.0
+     },
+     {
+      "category_code": "beras_kg",
+      "subgroup_code": "lansia",
+      "horizon": "need_7d",
+      "sadd_reference": 203.0,
+      "prediction": 0.0,
+      "abs_error": 203.0,
+      "signed_error": -203.0
+     },
+     {
+      "category_code": "beras_kg",
+      "subgroup_code": "umum",
+      "horizon": "need_7d",
+      "sadd_reference": 1694.0,
+      "prediction": 87.5343,
+      "abs_error": 1606.4657,
+      "signed_error": -1606.4657
+     }
+    ],
+    "rows_total": 8
+   },
+   {
+    "unit": "kkal",
+    "n": 4,
+    "mae": 2209154.3827,
+    "rmse": 3539796.915,
+    "bias": -2209154.3827,
+    "r2": -0.6379,
+    "zero_prediction_share": 50.0,
+    "rows": [
+     {
+      "category_code": "lauk_pauk_kkal",
+      "subgroup_code": "ibu_hamil",
+      "horizon": "need_7d",
+      "sadd_reference": 89964.0,
+      "prediction": 0.0,
+      "abs_error": 89964.0,
+      "signed_error": -89964.0
+     },
+     {
+      "category_code": "lauk_pauk_kkal",
+      "subgroup_code": "ibu_menyusui",
+      "horizon": "need_7d",
+      "sadd_reference": 967295.0,
+      "prediction": 93.2699,
+      "abs_error": 967201.7301,
+      "signed_error": -967201.7301
+     },
+     {
+      "category_code": "lauk_pauk_kkal",
+      "subgroup_code": "lansia",
+      "horizon": "need_7d",
+      "sadd_reference": 814247.0,
+      "prediction": 0.0,
+      "abs_error": 814247.0,
+      "signed_error": -814247.0
+     },
+     {
+      "category_code": "lauk_pauk_kkal",
+      "subgroup_code": "umum",
+      "horizon": "need_7d",
+      "sadd_reference": 6965301.0,
+      "prediction": 96.1995,
+      "abs_error": 6965204.8005,
+      "signed_error": -6965204.8005
+     }
+    ],
+    "rows_total": 4
+   },
+   {
+    "unit": "lembar",
+    "n": 3,
+    "mae": 122.8716,
+    "rmse": 139.6074,
+    "bias": -122.8716,
+    "r2": -15.1254,
+    "zero_prediction_share": 33.33,
+    "rows": [
+     {
+      "category_code": "plastik_sampah",
+      "subgroup_code": "disabilitas",
+      "horizon": "need_7d",
+      "sadd_reference": 98.0,
+      "prediction": 68.8388,
+      "abs_error": 29.1612,
+      "signed_error": -29.1612
+     },
+     {
+      "category_code": "plastik_sampah",
+      "subgroup_code": "laki_laki",
+      "horizon": "need_7d",
+      "sadd_reference": 175.0,
+      "prediction": 3.5464,
+      "abs_error": 171.4536,
+      "signed_error": -171.4536
+     },
+     {
+      "category_code": "plastik_sampah",
+      "subgroup_code": "perempuan",
+      "horizon": "need_7d",
+      "sadd_reference": 168.0,
+      "prediction": 0.0,
+      "abs_error": 168.0,
+ 

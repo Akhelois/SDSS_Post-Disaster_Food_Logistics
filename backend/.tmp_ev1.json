@@ -1,0 +1,47 @@
+{
+ "sec": 16.0,
+ "status": "evaluated",
+ "identity": {
+  "desa": "Kutorenon",
+  "kecamatan": "Sukodono",
+  "kabupaten": "Lumajang",
+  "provinsi": "Jawa Timur"
+ },
+ "badges": {
+  "cnn": "MODEL_INPUT_INVARIANT",
+  "dnn": "PREDICTION_ONLY",
+  "sadd": "SADD_FALLBACK",
+  "building": "NO_SEGMENTATION",
+  "damage": "NO_VERIFIED_PAIR"
+ },
+ "targets": {
+  "targets_total": 0,
+  "targets_estimasi": 0,
+  "targets_data_real": 0,
+  "predictions_available": 0,
+  "predictions_unavailable": 0,
+  "residual_pairs_estimasi": 0,
+  "residual_pairs_data_real": 0,
+  "fallback_rows": 214,
+  "fallback_predictions_available": 214
+ },
+ "dnn": [
+  "PREDICTION_ONLY",
+  "Model DNN aktif menghasilkan prediksi untuk 214 target menggunakan fitur lokal desa; perbandingan akurasi desa belum dihitung karena referensi SADD berasal dari tingkat induk (fallback)."
+ ],
+ "sadd": [
+  "SADD_FALLBACK",
+  71,
+  214
+ ],
+ "bnpb": [
+  "unavailable",
+  0
+ ],
+ "residual": [
+  0,
+  0
+ ],
+ "damage": "NO_VERIFIED_PAIR",
+ "cnn": "MODEL_INPUT_INVARIANT"
+}

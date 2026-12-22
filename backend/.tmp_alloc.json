@@ -1,0 +1,130 @@
+{
+ "ID6201060001": {
+  "status": "published",
+  "items": 107,
+  "preds": 107,
+  "model": {
+   "artifact_present": true,
+   "loaded": true,
+   "model_id": "DNN Multi-Output Regression",
+   "model_version": "v20261209_060357",
+   "input_dim": 4,
+   "output_item_codes": 214,
+   "active_targets_count": 214,
+   "reason": ""
+  },
+  "fb_items": 0,
+  "sample_key": [
+   "availability",
+   "data_real",
+   "estimasi",
+   "identity",
+   "period",
+   "prediction",
+   "prediction_data_real",
+   "prediction_estimasi"
+  ]
+ },
+ "ID1371110021": {
+  "status": "no_records",
+  "items": null,
+  "preds": null,
+  "model": {
+   "artifact_present": true,
+   "loaded": true,
+   "model_id": "DNN Multi-Output Regression",
+   "model_version": "v20261209_060357",
+   "input_dim": 4,
+   "output_item_codes": 214,
+   "active_targets_count": 214,
+   "reason": ""
+  },
+  "fb_items": 214,
+  "sample_key": []
+ },
+ "ID6208021004": {
+  "status": "no_records",
+  "items": null,
+  "preds": null,
+  "model": {
+   "artifact_present": true,
+   "loaded": true,
+   "model_id": "DNN Multi-Output Regression",
+   "model_version": "v20261209_060357",
+   "input_dim": 4,
+   "output_item_codes": 214,
+   "active_targets_count": 214,
+   "reason": ""
+  },
+  "fb_items": 214,
+  "sample_key": []
+ },
+ "ID8106010010": {
+  "status": "no_records",
+  "items": null,
+  "preds": null,
+  "model": {
+   "artifact_present": true,
+   "loaded": true,
+   "model_id": "DNN Multi-Output Regression",
+   "model_version": "v20261209_060357",
+   "input_dim": 4,
+   "output_item_codes": 214,
+   "active_targets_count": 214,
+   "reason": ""
+  },
+  "fb_items": 214,
+  "sample_key": []
+ },
+ "ID3671042002": {
+  "status": "no_records",
+  "items": null,
+  "preds": null,
+  "model": {
+   "artifact_present": true,
+   "loaded": true,
+   "model_id": "DNN Multi-Output Regression",
+   "model_version": "v20261209_060357",
+   "input_dim": 4,
+   "output_item_codes": 214,
+   "active_targets_count": 214,
+   "reason": ""
+  },
+  "fb_items": 214,
+  "sample_key": []
+ },
+ "ID1905030010": {
+  "status": "no_records",
+  "items": null,
+  "preds": null,
+  "model": {
+   "artifact_present": true,
+   "loaded": true,
+   "model_id": "DNN Multi-Output Regression",
+   "model_version": "v20261209_060357",
+   "input_dim": 4,
+   "output_item_codes": 214,
+   "active_targets_count": 214,
+   "reason": ""
+  },
+  "fb_items": 214,
+  "sample_key": []
+ },
+ "ID3508130005": {
+  "status": "no_records",
+  "items": null,
+  "preds": null,
+  "model": {
+   "artifact_present": true,
+   "loaded": true,
+   "model_id": "DNN Multi-Output Regression",
+   "model_version": "v20261209_060357",
+   "input_dim": 4,
+   "output_item_codes": 214,
+   "active_targets_count": 214,
+   "reason": ""
+  },
+  "fb_items": 214,
+  "sample_key": []
+ }
+}

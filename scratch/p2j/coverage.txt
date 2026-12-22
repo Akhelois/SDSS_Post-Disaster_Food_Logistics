@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "C:\Users\Jase.LAPTOP-UM736EL9\Documents\Binus\Thesis S2\SDSS_Post-Disaster_Food_Logistics\backend\integration\coverage_batch.py", line 143, in build
+    for village in _boundaries():
+  File "C:\Users\Jase.LAPTOP-UM736EL9\Documents\Binus\Thesis S2\SDSS_Post-Disaster_Food_Logistics\backend\integration\coverage_batch.py", line 109, in _boundaries
+    ].to_crs("EPSG:4326")
+  File "C:\Users\Jase.LAPTOP-UM736EL9\AppData\Roaming\Python\Python310\site-packages\pandas\core\generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+AttributeError: 'DataFrame' object has no attribute 'to_crs'. Did you mean: 'to_csv'?

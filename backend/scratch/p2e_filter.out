@@ -1,0 +1,6 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+threshold | zones_kept | zones_dropped | records_kept | records_dropped
+  1       |       1220 |             0 |        12298 |               0
+  2       |        840 |           380 |        11918 |             380
+  3       |        828 |           392 |        11894 |             404

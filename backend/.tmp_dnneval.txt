@@ -1,0 +1,53 @@
+{
+ "generated_at": "2026-12-17T19:49:46+0700",
+ "cohort": "ADM4 with published local SADD rows",
+ "villages_in_cohort": 2,
+ "by_status": {
+  "SADD_AGREEMENT_COMPUTED": 2
+ },
+ "comparable_villages": 2,
+ "comparable_pairs": 2,
+ "unit_groups": 2,
+ "zero_prediction_share": 0.0,
+ "units": [
+  "liter"
+ ],
+ "reference_kind": "SADD_ESTIMATE",
+ "ground_truth_available": false
+}
+n1 {
+ "adm4_code": "ID7205080013",
+ "status": "SADD_AGREEMENT_COMPUTED",
+ "reason": "Perbandingan dua estimasi pada identitas target yang sama; SADD 'estimasi' bukan ground truth desa.",
+ "sadd_status": "SADD_LOCAL",
+ "reference_scope": "adm4",
+ "reference_kind": "SADD_ESTIMATE",
+ "ground_truth": "UNAVAILABLE",
+ "pairs": 1,
+ "groups": [
+  {
+   "unit": "liter",
+   "n": 1,
+   "mae": 288439.0,
+   "rmse": 288439.0,
+   "bias": 288439.0,
+   "r2": null,
+   "zero_prediction_share": 0.0,
+   "actual_max": 288820.0,
+   "prediction_max": 381.0,
+   "rows": [
+    {
+     "category_code": "air_minum",
+     "subgroup_code": "umum",
+     "horizon": "need_7d",
+     "sadd_reference": 288820.0,
+     "prediction": 381.0,
+     "abs_error": 288439.0
+    }
+   ]
+  }
+ ],
+ "predictions_available": 1,
+ "generated_at": "2026-12-17T19:49:43+0700"
+}
+rows 2

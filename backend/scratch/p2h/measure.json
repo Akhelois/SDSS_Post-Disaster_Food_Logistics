@@ -1,0 +1,32 @@
+{
+ "cnn_load_s": 6.966,
+ "cnn_params": 49403201,
+ "cnn_scenes": [
+  {
+   "scene_id": "evt_6.5s_106.8e_20260619",
+   "image": "evt_6.5s_106.8e_20260619_post_disaster.png",
+   "pre_image_present": false,
+   "input_shape": [
+    256,
+    256
+   ],
+   "n_damaged_px": 65310,
+   "n_intact_px": 226,
+   "pct_damaged": 99.6552,
+   "mask_min": 0.471604,
+   "mask_max": 0.68666,
+   "mask_mean": 0.62407,
+   "inference_ms": 6565.65
+  }
+ ],
+ "cnn_images_available": 10,
+ "cnn_post_images": 1,
+ "dnn_load_s": 0.142,
+ "dnn_latency_ms": {
+  "mean": 53.51,
+  "median": 53.19,
+  "p95": 62.17,
+  "n": 20
+ },
+ "dnn_output_dim": 17
+}

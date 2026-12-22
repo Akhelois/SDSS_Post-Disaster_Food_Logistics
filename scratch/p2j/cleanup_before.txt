@@ -1,0 +1,4 @@
+8.3G	model/checkpoints
+945M	model/backup
+5.2G	integration_store/backups/fact_needs
+2.5G	integration_store/segmentation/experiments

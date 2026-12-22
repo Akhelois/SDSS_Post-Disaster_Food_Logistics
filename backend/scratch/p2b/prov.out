@@ -1,0 +1,13 @@
+total: 12293
+  source: 12291/12293 (100.0%)
+  scene_id: 12293/12293 (100.0%)
+  event_date: 12271/12293 (99.8%)
+  processed_at: 12266/12293 (99.8%)
+  confidence: 12293/12293 (100.0%)
+  disaster_type: 12291/12293 (100.0%)
+
+records with NO source: 2
+records with no event_date: 22
+reconstructable (source+scene_id): 12291
+has source but no scene_id: 0
+event_date tz: {'missing': 22, 'utc': 179, 'offset': 494, 'naive': 11598}

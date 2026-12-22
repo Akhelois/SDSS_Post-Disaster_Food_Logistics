@@ -1,0 +1,28 @@
+[
+ [
+  "ID3508130005",
+  "Kutorenon",
+  "PREDICTION_ONLY",
+  214,
+  0,
+  {
+   "status": "no_records",
+   "items_total": null,
+   "predictions_available": null,
+   "inputs_reason": null
+  }
+ ],
+ [
+  "ID6201060001",
+  "Sungai Cabang",
+  "SADD_REFERENCE_COMPARED",
+  107,
+  107,
+  {
+   "status": "published",
+   "items_total": 107,
+   "predictions_available": 107,
+   "inputs_reason": "affected households no adopted disaster-impact record supplied; damaged buildings no verified building-damage record supplied"
+  }
+ ]
+]

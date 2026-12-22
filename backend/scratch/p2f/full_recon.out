@@ -1,0 +1,9 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+1 geojson+PB         : 12318
+2 conf>=0.2          : 12318
+3 after sjoin        : 12318
+4 after mask_keep    : 12312   <- total_damage
+5 after desa_col     : 12312
+6 zones kept         : 840
+7 sum count          : 11918   <- sum(zona.count)

@@ -1,0 +1,45 @@
+targets 214
+[
+ [
+  "air_minum::umum::bencana::need_7d::calc_unit",
+  {
+   "n": 46,
+   "mae": 1188.096,
+   "rmse": 1692.172,
+   "bias": 1188.096,
+   "r2": null,
+   "zero_share_actual": 100.0,
+   "zero_share_predicted": 0.0,
+   "actual_max": 0.0,
+   "predicted_max": 5216.64404296875
+  }
+ ],
+ [
+  "air_minum::umum::estimasi::need_7d::calc_unit",
+  {
+   "n": 46,
+   "mae": 150537.828,
+   "rmse": 272786.062,
+   "bias": -58124.059,
+   "r2": 0.7465,
+   "zero_share_actual": 0.0,
+   "zero_share_predicted": 0.0,
+   "actual_max": 2553600.0,
+   "predicted_max": 1900098.75
+  }
+ ],
+ [
+  "ambulance::umum::bencana::need_event::calc_unit",
+  {
+   "n": 46,
+   "mae": 19.796,
+   "rmse": 31.491,
+   "bias": -19.448,
+   "r2": null,
+   "zero_share_actual": 100.0,
+   "zero_share_predicted": 0.0,
+   "actual_max": 0.0,
+   "predicted_max": 2.0380606651306152
+  }
+ ]
+]

@@ -1,0 +1,25 @@
+geojson crs: EPSG:4326 (implicit, from_features default)
+Traceback (most recent call last):
+  File "fiona\\ogrext.pyx", line 130, in fiona.ogrext.gdal_open_vector
+  File "fiona\\ogrext.pyx", line 134, in fiona.ogrext.gdal_open_vector
+  File "fiona\\_err.pyx", line 375, in fiona._err.StackChecker.exc_wrap_pointer
+fiona._err.CPLE_OpenFailedError: `data/batas_desa/IDN_Final_WGS84.shp' not recognized as being in a supported file format.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Jase.LAPTOP-UM736EL9\Documents\Binus\Thesis S2\SDSS_Post-Disaster_Food_Logistics\backend\scratch\p2b\join.py", line 6, in <module>
+    print("boundary crs:", gpd.read_file('data/batas_desa/IDN_Final_WGS84.shp', rows=1).crs if __import__('os').path.exists('data/batas_desa/IDN_Final_WGS84.shp') else 'parquet?')
+  File "C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\geopandas\io\file.py", line 289, in _read_file
+    return _read_file_fiona(
+  File "C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\geopandas\io\file.py", line 315, in _read_file_fiona
+    with reader(path_or_bytes, **kwargs) as features:
+  File "C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\fiona\env.py", line 457, in wrapper
+    return f(*args, **kwds)
+  File "C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\fiona\__init__.py", line 355, in open
+    colxn = Collection(
+  File "C:\Users\Jase.LAPTOP-UM736EL9\AppData\Local\Programs\Python\Python310\lib\site-packages\fiona\collection.py", line 226, in __init__
+    self.session.start(self, **kwargs)
+  File "fiona\\ogrext.pyx", line 876, in fiona.ogrext.Session.start
+  File "fiona\\ogrext.pyx", line 136, in fiona.ogrext.gdal_open_vector
+fiona.errors.DriverError: Failed to open dataset (flags=68): data/batas_desa/IDN_Final_WGS84.shp

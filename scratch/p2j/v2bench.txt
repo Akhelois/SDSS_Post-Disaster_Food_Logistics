@@ -1,0 +1,5 @@
+estimasi targets 107 bencana 107
+estimasi with nonzero actual 107
+estimasi R2 defined 101 median R2 -3.399
+estimasi R2 >0.3: 32
+sample estimasi MAE [150537.8, 92.9, 2380.0, 630.4, 217.8, 1967.4]

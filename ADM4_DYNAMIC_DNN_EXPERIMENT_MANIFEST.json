@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "eligible_targets": 112,
+  "candidate_artifact": "integration_store\\experiments\\adm4_dnn_log1p.keras",
+  "active_production_model": "v20261209_060357 (unchanged)",
+  "wins": {
+    "raw_dnn": 89,
+    "log1p_dnn": 22,
+    "median": 1
+  }
+}

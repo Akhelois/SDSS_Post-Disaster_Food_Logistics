@@ -1,0 +1,4 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+full PB rows: 17
+full PB columns: ['lon', 'lat', 'source', 'confidence', 'disaster_type', 'event_date', 'image_url', 'text', 'wilayah']

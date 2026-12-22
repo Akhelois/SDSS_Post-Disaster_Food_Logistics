@@ -1,0 +1,7 @@
+adm4 reported 56245 nonzero 2525 villages nonzero 505
+[('ruang_ramah_pasutri', 505), ('tempat_penyimpanan_pendingin_cold_storage', 505), ('tenda_ibadah', 505), ('tenda_layanan', 505), ('tenda_ramah_perempuan_dan_anak', 505)]
+{'admin_code': 'ID1102011004', 'desa': 'Suka Makmur', 'category_code': 'ruang_ramah_pasutri', 'value': 1.0, 'horizon': 'need_event', 'item_unit': 'Set', 'calc_unit': 'set', 'unit': 'calc_unit'}
+{'admin_code': 'ID1102011004', 'desa': 'Suka Makmur', 'category_code': 'tempat_penyimpanan_pendingin_cold_storage', 'value': 1.0, 'horizon': 'need_event', 'item_unit': 'Unit', 'calc_unit': 'unit', 'unit': 'calc_unit'}
+{'admin_code': 'ID1102011004', 'desa': 'Suka Makmur', 'category_code': 'tenda_ibadah', 'value': 1.0, 'horizon': 'need_event', 'item_unit': 'Unit', 'calc_unit': 'unit', 'unit': 'calc_unit'}
+{'admin_code': 'ID1102011004', 'desa': 'Suka Makmur', 'category_code': 'tenda_layanan', 'value': 1.0, 'horizon': 'need_event', 'item_unit': 'Unit', 'calc_unit': 'unit', 'unit': 'calc_unit'}
+{'admin_code': 'ID1102011004', 'desa': 'Suka Makmur', 'category_code': 'tenda_ramah_perempuan_dan_anak', 'value': 1.0, 'horizon': 'need_event', 'item_unit': 'Unit', 'calc_unit': 'unit', 'unit': 'calc_unit'}

@@ -1,0 +1,55 @@
+===== ID1371110021 200 31.23s
+ identity {'desa': 'Lubuk Buaya', 'kecamatan': 'Koto Tangah', 'kabupaten': 'Kota Padang', 'provinsi': 'Sumatera Barat'}
+ pop 21507.03 year 2025
+ building model xbd_building_experiment (compact_unet_6ch) imagery Esri World Imagery zoom 18 res 0.597
+ building px 2894895 area 1032119.2 polys 1356
+ prob mean 0.1723 max 1.0 threshold 0.5
+ mask backend/integration_store/buildings_tiled/mask_ID1371110021.png | overlay backend/integration_store/buildings_tiled/overlay_ID1371110021.png | geojson backend/integration_store/buildings_tiled/geojson_ID1371110021.json
+ footprint check {'source': 'Microsoft Global Building Footprints', 'building_count': 3322, 'footprint_area_m2': 750507.5, 'semantics': 'independent footprint release; not a damage label'}
+ damage NO_VERIFIED_PAIR
+ dnn batch PREDICTION_AVAILABLE model v20261209_060357 informative 83 of 214
+ dnn features {'population': 21507.03, 'households': 0.0} const {'affected_kk': 0.0, 'damage_count': 0.0}
+===== ID6208021004 200 0.67s
+ identity {'desa': 'Terawan', 'kecamatan': 'Seruyan Raya', 'kabupaten': 'Seruyan', 'provinsi': 'Kalimantan Tengah'}
+ pop 8273.9 year 2025
+ building model xbd_building_experiment (compact_unet_6ch) imagery Esri World Imagery zoom 16 res 2.386
+ building px 124063 area 706518.2 polys 1616
+ prob mean 0.0038 max 1.0 threshold 0.5
+ mask backend/integration_store/buildings_tiled/mask_ID6208021004.png | overlay backend/integration_store/buildings_tiled/overlay_ID6208021004.png | geojson backend/integration_store/buildings_tiled/geojson_ID6208021004.json
+ footprint check {'source': 'Microsoft Global Building Footprints', 'building_count': 2481, 'footprint_area_m2': 411687.0, 'semantics': 'independent footprint release; not a damage label'}
+ damage NO_VERIFIED_PAIR
+ dnn batch PREDICTION_AVAILABLE model v20261209_060357 informative 83 of 214
+ dnn features {'population': 8273.9, 'households': 0.0} const {'affected_kk': 0.0, 'damage_count': 0.0}
+===== ID8106010010 200 0.90s
+ identity {'desa': 'Waesala', 'kecamatan': 'Huamual Belakang', 'kabupaten': 'Seram Bagian Barat', 'provinsi': 'Maluku'}
+ pop 9262.64 year 2025
+ building model xbd_building_experiment (compact_unet_6ch) imagery Esri World Imagery zoom 16 res 2.385
+ building px 335830 area 1910236.9 polys 2422
+ prob mean 0.0066 max 1.0 threshold 0.5
+ mask backend/integration_store/buildings_tiled/mask_ID8106010010.png | overlay backend/integration_store/buildings_tiled/overlay_ID8106010010.png | geojson backend/integration_store/buildings_tiled/geojson_ID8106010010.json
+ footprint check {'source': 'Microsoft Global Building Footprints', 'building_count': 0, 'footprint_area_m2': 0.0, 'semantics': 'independent footprint release; not a damage label'}
+ damage NO_VERIFIED_PAIR
+ dnn batch PREDICTION_AVAILABLE model v20261209_060357 informative 83 of 214
+ dnn features {'population': 9262.64, 'households': 0.0} const {'affected_kk': 0.0, 'damage_count': 0.0}
+===== ID3671042002 200 0.63s
+ identity {'desa': 'Gebang Raya', 'kecamatan': 'Periuk', 'kabupaten': 'Kota Tangerang', 'provinsi': 'Banten'}
+ pop 34623.67 year 2025
+ building model xbd_building_experiment (compact_unet_6ch) imagery Esri World Imagery zoom 18 res 0.594
+ building px 1220107 area 430062.7 polys 2272
+ prob mean 0.1743 max 1.0 threshold 0.5
+ mask backend/integration_store/buildings_tiled/mask_ID3671042002.png | overlay backend/integration_store/buildings_tiled/overlay_ID3671042002.png | geojson backend/integration_store/buildings_tiled/geojson_ID3671042002.json
+ footprint check {'source': 'Microsoft Global Building Footprints', 'building_count': 3480, 'footprint_area_m2': 873980.5, 'semantics': 'independent footprint release; not a damage label'}
+ damage NO_VERIFIED_PAIR
+ dnn batch PREDICTION_AVAILABLE model v20261209_060357 informative 83 of 214
+ dnn features {'population': 34623.67, 'households': 0.0} const {'affected_kk': 0.0, 'damage_count': 0.0}
+===== ID5103020003 200 0.92s
+ identity {'desa': 'Kuta', 'kecamatan': 'Kuta', 'kabupaten': 'Badung', 'provinsi': 'Bali'}
+ pop 32983.89 year 2025
+ building model xbd_building_experiment (compact_unet_6ch) imagery Esri World Imagery zoom 18 res 0.59
+ building px 6725229 area 2343111.1 polys 3870
+ prob mean 0.2488 max 1.0 threshold 0.5
+ mask backend/integration_store/buildings_tiled/mask_ID5103020003.png | overlay backend/integration_store/buildings_tiled/overlay_ID5103020003.png | geojson backend/integration_store/buildings_tiled/geojson_ID5103020003.json
+ footprint check {'source': 'Microsoft Global Building Footprints', 'building_count': 0, 'footprint_area_m2': 0.0, 'semantics': 'independent footprint release; not a damage label'}
+ damage NO_VERIFIED_PAIR
+ dnn batch PREDICTION_AVAILABLE model v20261209_060357 informative 83 of 214
+ dnn features {'population': 32983.89, 'households': 0.0} const {'affected_kk': 0.0, 'damage_count': 0.0}

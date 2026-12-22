@@ -1,0 +1,4 @@
+total 81912
+with population 81912
+fact_households rows 17871 codes 5957
+adm4 with households 5957

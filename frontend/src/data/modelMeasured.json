@@ -1,0 +1,186 @@
+{
+ "schema_version": 2,
+ "generated_at_utc": "2026-12-16T01:57:06Z",
+ "snapshot": {
+  "zones_total": 829,
+  "zones_with_outputs": 822,
+  "zones_without_outputs": 7,
+  "source": "payload / saat ekstraksi"
+ },
+ "cnn": {
+  "artifact": "model/model_sdss.h5",
+  "params": 49403201,
+  "input_hw": [
+   256,
+   256
+  ],
+  "input_channels": 6,
+  "mask_threshold": 0.5,
+  "images_on_disk": 10,
+  "post_disaster_images": 1,
+  "complete_pairs": 0,
+  "scene": {
+   "scene_id": "evt_6.5s_106.8e_20260619",
+   "pre_pair_available": false,
+   "pair_status": "INPUT_PAIR_INVALID",
+   "pair_reason": "Tidak ada citra pra-bencana dengan scene_id yang sama; inference.py memakai citra pasca-bencana sebagai kanal pra-bencana.",
+   "n_damaged_px": 65310,
+   "n_intact_px": 226,
+   "total_px": 65536,
+   "pct_damaged": 99.6552,
+   "mask_min": 0.471604,
+   "mask_max": 0.68666,
+   "mask_mean": 0.62407,
+   "adm4_linked": null,
+   "per_village_available": false
+  },
+  "latency_ms": {
+   "mean": 129.98,
+   "median": 131.74,
+   "p95": 138.63,
+   "min": 122.65,
+   "max": 138.63,
+   "n": 10,
+   "first_call_excluded": true,
+   "deterministic": true
+  },
+  "load_s": 6.966,
+  "environment": "Benchmark resmi di latency_results.json memakai CPU-only TensorFlow 2.10; pengukuran lokal memakai GPU."
+ },
+ "itemized": {
+  "expected_artifact": "model/itemized_logistics_dl_model.h5",
+  "artifact_present": false,
+  "model_loaded": false,
+  "active_model": null,
+  "outputs_source": "formula_fallback",
+  "fallback_rule": "beras=kk*5*(dur/10); minyak=gula=kk*1*(dur/10); indomie=kk*5*(dur/10); roma/sarden/kornet/susu=kk*1*(dur/10); matras/kasur/kompor/karpet/kipas=kk",
+  "zones_matching_fallback": 823,
+  "zones_total": 823,
+  "output_dim": 17,
+  "note": "Nilai 17 item pada payload TIDAK dihasilkan model. Artefak .h5 tidak ada sehingga predict_itemized_logistics_batch() memakai cabang formula."
+ },
+ "dnn_reference": {
+  "artifact": "model/model_logistics.h5",
+  "present": true,
+  "params": 47633,
+  "input_dim": 7,
+  "output_dim": 17,
+  "used_by_payload": false,
+  "note": "Artefak ada dan dapat dimuat, tetapi tidak dipanggil oleh pembentukan payload dashboard."
+ },
+ "compute": {
+  "cnn_median_ms": 131.74,
+  "cnn_p95_ms": 138.63,
+  "cnn_n": 10,
+  "dnn_vector_median_ms": 53.19,
+  "dnn_vector_p95_ms": 62.17,
+  "dnn_vector_n": 20,
+  "dnn_load_s": 0.142,
+  "batch_81912": {
+   "mean_ms": 2571.98,
+   "median_ms": 2559.91,
+   "p95_ms": 2596.05,
+   "n": 3
+  },
+  "segmentasi_batch8": {
+   "mean_ms": 856.58,
+   "median_ms": 856.55,
+   "p95_ms": 868.18,
+   "n": 5,
+   "per_tile_ms": 107.07
+  },
+  "spatial_join_1000": {
+   "mean_ms": 75.62,
+   "median_ms": 74.79,
+   "p95_ms": 79.75,
+   "n": 5
+  },
+  "skor_mcda_100k": {
+   "mean_ms": 0.35,
+   "median_ms": 0.32,
+   "p95_ms": 0.49,
+   "n": 50
+  },
+  "benchmark_meta": {
+   "tensorflow": "2.10.0",
+   "perangkat": "CPU only (reproducible)",
+   "catatan": "Waktu akuisisi citra satelit dan latensi API eksternal (NASA GIBS, WorldPop) tidak termasuk karena bergantung jaringan."
+  }
+ },
+ "ground_truth": {
+  "label_files": 0,
+  "test_set_manifest": null,
+  "status": "unavailable",
+  "reason": "Tidak ada label ground truth maupun manifest test set untuk salah satu artefak."
+ },
+ "items": [
+  [
+   "beras_kg",
+   "kg"
+  ],
+  [
+   "minyak_liter",
+   "liter"
+  ],
+  [
+   "gula_kg",
+   "kg"
+  ],
+  [
+   "indomie_pcs",
+   "pcs"
+  ],
+  [
+   "roma_sari_gandum_pack",
+   "pack"
+  ],
+  [
+   "roma_malkist_abon_pack",
+   "pack"
+  ],
+  [
+   "roma_kelapa_pack",
+   "pack"
+  ],
+  [
+   "roma_marie_susu_pack",
+   "pack"
+  ],
+  [
+   "sarden_pcs",
+   "pcs"
+  ],
+  [
+   "kornet_pcs",
+   "pcs"
+  ],
+  [
+   "susu_full_cream_pcs",
+   "pcs"
+  ],
+  [
+   "susu_dancow_box",
+   "box"
+  ],
+  [
+   "matras_pcs",
+   "pcs"
+  ],
+  [
+   "kasur_lipat_pcs",
+   "pcs"
+  ],
+  [
+   "kompor_set",
+   "set"
+  ],
+  [
+   "karpet_plastik_pcs",
+   "pcs"
+  ],
+  [
+   "kipas_angin_pcs",
+   "pcs"
+  ]
+ ]
+}

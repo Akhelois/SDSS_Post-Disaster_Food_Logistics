@@ -1,0 +1,7 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+A geojson rows: 12301
+B live petabencana rows: 17
+C df_raw after concat: 12318
+D after confidence>=0.2: 12318
+=> total_damage = len(df_raw) = 12318

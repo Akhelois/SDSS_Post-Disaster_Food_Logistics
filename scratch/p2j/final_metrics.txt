@@ -1,0 +1,5 @@
+dashboard first 1.513 8059238 | poll 0.236 304 0
+/api/allocation/coverage/summary 0.359 200 621
+/api/allocation/dnn/summary 0.375 200 891
+/api/allocation/registry/adm4?q=kuta&limit=5 0.579 200 1625
+/api/allocation/evaluation/ID5103020003 3.059 200 43524

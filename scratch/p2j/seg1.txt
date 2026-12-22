@@ -1,0 +1,1 @@
+{"adm4_code": "ID3671042002", "status": "PREDICTION_AVAILABLE", "building_pixels": 0, "building_area_m2": 0.0, "polygon_count": 0, "grid": {"width": 164, "height": 248, "tiles": 1, "tile": 256, "overlap": 32, "stride": 224}, "probability_mean": 0.0011, "probability_max": 0.142, "reason": null}

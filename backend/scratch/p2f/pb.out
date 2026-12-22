@@ -1,0 +1,5 @@
+[WorldPop] Cache loaded: 8 desa
+run 1: rows=17 keys_sha=9abd215eebde3903
+run 2: rows=17 keys_sha=9abd215eebde3903
+run 3: rows=17 keys_sha=9abd215eebde3903
+stable across 3 calls: True

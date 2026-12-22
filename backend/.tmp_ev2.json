@@ -1,0 +1,165 @@
+{
+ "summary": {
+  "targets_total": 0,
+  "targets_estimasi": 0,
+  "targets_data_real": 0,
+  "predictions_available": 0,
+  "predictions_unavailable": 0,
+  "residual_pairs_estimasi": 0,
+  "residual_pairs_data_real": 0,
+  "fallback_rows": 214,
+  "fallback_predictions_available": 214
+ },
+ "fb0": [
+  {
+   "target_id": "air_minum::umum::bencana::need_7d::liter",
+   "item_code": "air_minum",
+   "item_name": "Air Minum",
+   "subgroup_code": "umum",
+   "subgroup_label": "Umum",
+   "section": "bencana",
+   "period": {
+    "horizon": "need_7d",
+    "days": 7,
+    "label": "need_7d"
+   },
+   "unit": "liter",
+   "published_value": 2275560.0,
+   "published_status": "available",
+   "prediction": {
+    "admin_code": "ID3508130005",
+    "item_code": "air_minum",
+    "item_name": "Air Minum",
+    "recipient_group": "Umum",
+    "subgroup_code": "umum",
+    "section": "bencana",
+    "unit": "Liter",
+    "horizon": "need_7d",
+    "predicted_quantity": 2,
+    "status": "available",
+    "reason": "",
+    "conversion_rule": "multi_output_regression",
+    "model_id": "DNN Multi-Output Regression",
+    "model_version": "v20261209_060357",
+    "prediction_timestamp": "2026-12-20T10:19:01+07:00",
+    "scenario": {},
+    "inputs": {},
+    "source_data_provenance": {
+     "needs": {
+      "access_mode": [
+       "manual_export"
+      ],
+      "measure_kind": [
+       "calculator_estimate",
+       "reported_need"
+      ],
+      "source": [
+       "inalogpal_sadd"
+      ],
+      "source_payload_sha256": [
+       "213ff5e855c651d70c2ff71ac1bb9ce9d85189d2ad4f94d2a7317db42d5d7b4c",
+       "35a9331e23658e94f3eb74ffca0fe612c6fb423560b195c5619ead16a5316f19",
+       "4b6b4895983d602fb4c041e12097a5e0d003789927cd17a3deeb1b1a6457f461",
+       "6a8567768e68df694baca8525d882be3721fcd27e66c8e0da1eca07a12999f70",
+       "70b571eb0b2b7ab686ee63282dd4adab51982bd87624381f50f25676b9a0994a",
+       "720e93b9b08682b0ced1287b8d5c0bd3993dc79d35e18d217d6c20f314f183bb",
+       "806306761b1818f221c0345ff3dfe7f8ccd061ed2eb59841211d3673922c050e",
+       "c051b48241280818c284bfd975ce6cc9ca2689ca1e6271a847d700c1387052fb"
+      ]
+     },
+     "total_households": {
+      "status": "unavailable",
+      "reason": "no Dukcapil KK row for this ADM4"
+     }
+    },
+    "category": "model_prediction",
+    "raw_predicted_quantity": 1.7167,
+    "model_artifact": "integration_store\\model_registry\\dynamic_dnn_v20261209_060357.keras",
+    "target_id": "air_minum::umum::bencana::need_7d::liter",
+    "prediction_category": "prediction_available"
+   },
+   "residual": null,
+   "scope": "provinsi",
+   "note": "nilai tingkat induk, bukan kebutuhan desa"
+  },
+  {
+   "target_id": "ambulance::umum::bencana::need_event::unit",
+   "item_code": "ambulance",
+   "item_name": "Ambulance",
+   "subgroup_code": "umum",
+   "subgroup_label": "Umum",
+   "section": "bencana",
+   "period": {
+    "horizon": "need_event",
+    "days": null,
+    "label": "need_event"
+   },
+   "unit": "unit",
+   "published_value": 2.0,
+   "published_status": "available",
+   "prediction": {
+    "admin_code": "ID3508130005",
+    "item_code": "ambulance",
+    "item_name": "Ambulance",
+    "recipient_group": "Umum",
+    "subgroup_code": "umum",
+    "section": "bencana",
+    "unit": "Unit",
+    "horizon": "need_event",
+    "predicted_quantity": 64,
+    "status": "available",
+    "reason": "",
+    "conversion_rule": "multi_output_regression",
+    "model_id": "DNN Multi-Output Regression",
+    "model_version": "v20261209_060357",
+    "prediction_timestamp": "2026-12-20T10:19:01+07:00",
+    "scenario": {},
+    "inputs": {},
+    "source_data_provenance": {
+     "needs": {
+      "access_mode": [
+       "manual_export"
+      ],
+      "measure_kind": [
+       "calculator_estimate",
+       "reported_need"
+      ],
+      "source": [
+       "inalogpal_sadd"
+      ],
+      "source_payload_sha256": [
+       "213ff5e855c651d70c2ff71ac1bb9ce9d85189d2ad4f94d2a7317db42d5d7b4c",
+       "35a9331e23658e94f3eb74ffca0fe612c6fb423560b195c5619ead16a5316f19",
+       "4b6b4895983d602fb4c041e12097a5e0d003789927cd17a3deeb1b1a6457f461",
+       "6a8567768e68df694baca8525d882be3721fcd27e66c8e0da1eca07a12999f70",
+       "70b571eb0b2b7ab686ee63282dd4adab51982bd87624381f50f25676b9a0994a",
+       "720e93b9b08682b0ced1287b8d5c0bd3993dc79d35e18d217d6c20f314f183bb",
+       "806306761b1818f221c0345ff3dfe7f8ccd061ed2eb59841211d3673922c050e",
+       "c051b48241280818c284bfd975ce6cc9ca2689ca1e6271a847d700c1387052fb"
+      ]
+     },
+     "total_households": {
+      "status": "unavailable",
+      "reason": "no Dukcapil KK row for this ADM4"
+     }
+    },
+    "category": "model_prediction",
+    "raw_predicted_quantity": 63.5816,
+    "model_artifact": "integration_store\\model_registry\\dynamic_dnn_v20261209_060357.keras",
+    "target_id": "ambulance::umum::bencana::need_event::unit",
+    "prediction_category": "prediction_available"
+   },
+   "residual": null,
+   "scope": "provinsi",
+   "note": "nilai tingkat induk, bukan kebutuhan desa"
+  }
+ ],
+ "resid": {
+  "formula": "residual = prediksi DNN \u2212 nilai SADD, pada target identik (kategori, subgroup, section, periode, satuan)",
+  "estimasi": 0,
+  "data_real": 0,
+  "note": "Residual terhadap 'estimasi' mengukur kesesuaian dua estimasi, bukan akurasi. Residual terhadap Data Real hanya dihitung bila pasangan nilainya terbit."
+ },
+ "bnpb_n": 0,
+ "bnpb_status": "unavailable"
+}

@@ -1,0 +1,7409 @@
+[
+ {
+  "damage_count": 98,
+  "affected_kk": 98,
+  "total_population": 441.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.89
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.465
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.49
+ },
+ {
+  "damage_count": 220,
+  "affected_kk": 220,
+  "total_population": 990.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 29,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 88,
+  "affected_kk": 88,
+  "total_population": 396.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.84
+ },
+ {
+  "damage_count": 715,
+  "affected_kk": 715,
+  "total_population": 698.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 30,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.495
+ },
+ {
+  "damage_count": 17,
+  "affected_kk": 17,
+  "total_population": 76.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.485
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.455
+ },
+ {
+  "damage_count": 77,
+  "affected_kk": 77,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 100,
+  "affected_kk": 100,
+  "total_population": 450.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 17,
+  "vulnerability_idx": 0.9
+ },
+ {
+  "damage_count": 221,
+  "affected_kk": 221,
+  "total_population": 994.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 29,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 156,
+  "affected_kk": 156,
+  "total_population": 702.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 22,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 163,
+  "affected_kk": 163,
+  "total_population": 733.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 23,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.45
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.515
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 351.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 124,
+  "affected_kk": 124,
+  "total_population": 558.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 19,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.45
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.455
+ },
+ {
+  "damage_count": 94,
+  "affected_kk": 94,
+  "total_population": 254.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.87
+ },
+ {
+  "damage_count": 314,
+  "affected_kk": 314,
+  "total_population": 903.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 30,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 301.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 184.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 178,
+  "affected_kk": 178,
+  "total_population": 801.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 4,
+  "emergency_duration": 24,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 75,
+  "affected_kk": 75,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.775
+ },
+ {
+  "damage_count": 173,
+  "affected_kk": 173,
+  "total_population": 778.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 24,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 261.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.69
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.43
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 127,
+  "affected_kk": 127,
+  "total_population": 571.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 19,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 138,
+  "affected_kk": 138,
+  "total_population": 422.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 20,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.505
+ },
+ {
+  "damage_count": 99,
+  "affected_kk": 99,
+  "total_population": 233.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.895
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.445
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.52
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.455
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.435
+ },
+ {
+  "damage_count": 99,
+  "affected_kk": 99,
+  "total_population": 445.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.895
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 77,
+  "affected_kk": 77,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.52
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 97,
+  "affected_kk": 97,
+  "total_population": 436.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.885
+ },
+ {
+  "damage_count": 114,
+  "affected_kk": 114,
+  "total_population": 513.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 4,
+  "emergency_duration": 18,
+  "vulnerability_idx": 0.97
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 351.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 35,
+  "affected_kk": 35,
+  "total_population": 157.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.575
+ },
+ {
+  "damage_count": 94,
+  "affected_kk": 94,
+  "total_population": 423.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.87
+ },
+ {
+  "damage_count": 249,
+  "affected_kk": 249,
+  "total_population": 476.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 30,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 36.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 92,
+  "affected_kk": 92,
+  "total_population": 91.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.86
+ },
+ {
+  "damage_count": 102,
+  "affected_kk": 102,
+  "total_population": 459.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 17,
+  "vulnerability_idx": 0.91
+ },
+ {
+  "damage_count": 162,
+  "affected_kk": 162,
+  "total_population": 203.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 23,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 174,
+  "affected_kk": 174,
+  "total_population": 780.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 24,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 88,
+  "affected_kk": 88,
+  "total_population": 396.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.84
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 265.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 25,
+  "affected_kk": 25,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.425
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.73
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 189.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.8
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 265.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 70,
+  "affected_kk": 70,
+  "total_population": 315.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.75
+ },
+ {
+  "damage_count": 111,
+  "affected_kk": 111,
+  "total_population": 499.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 18,
+  "vulnerability_idx": 0.955
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 220.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 10,
+  "affected_kk": 10,
+  "total_population": 45.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.45
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 13.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 319.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 27.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.51
+ },
+ {
+  "damage_count": 72,
+  "affected_kk": 72,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 247.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 279.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.445
+ },
+ {
+  "damage_count": 57,
+  "affected_kk": 57,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 100,
+  "affected_kk": 100,
+  "total_population": 450.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 17,
+  "vulnerability_idx": 0.9
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 351.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 68,
+  "affected_kk": 68,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.74
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 279.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 27.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 70,
+  "affected_kk": 70,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 288.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 301.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 197,
+  "affected_kk": 197,
+  "total_population": 234.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 26,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 27.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 155,
+  "affected_kk": 155,
+  "total_population": 339.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 22,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 270.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.435
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 18,
+  "affected_kk": 18,
+  "total_population": 81.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.49
+ },
+ {
+  "damage_count": 104,
+  "affected_kk": 104,
+  "total_population": 468.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 17,
+  "vulnerability_idx": 0.92
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 117.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 351.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 351.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 77,
+  "affected_kk": 77,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 69,
+  "affected_kk": 69,
+  "total_population": 310.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.745
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.8
+ },
+ {
+  "damage_count": 86,
+  "affected_kk": 86,
+  "total_population": 387.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.83
+ },
+ {
+  "damage_count": 103,
+  "affected_kk": 103,
+  "total_population": 463.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 17,
+  "vulnerability_idx": 0.915
+ },
+ {
+  "damage_count": 86,
+  "affected_kk": 86,
+  "total_population": 387.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.83
+ },
+ {
+  "damage_count": 100,
+  "affected_kk": 100,
+  "total_population": 450.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 17,
+  "vulnerability_idx": 0.9
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 270.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 193.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 24,
+  "affected_kk": 24,
+  "total_population": 108.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.52
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 198.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 333.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 283.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.575
+ },
+ {
+  "damage_count": 92,
+  "affected_kk": 92,
+  "total_population": 414.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.86
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 144.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 211.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 351.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 86,
+  "affected_kk": 86,
+  "total_population": 387.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.83
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 351.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 75,
+  "affected_kk": 75,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.775
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 36.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 119,
+  "affected_kk": 119,
+  "total_population": 256.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 18,
+  "vulnerability_idx": 0.995
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 198.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 348.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 79,
+  "affected_kk": 79,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.795
+ },
+ {
+  "damage_count": 35,
+  "affected_kk": 35,
+  "total_population": 157.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.575
+ },
+ {
+  "damage_count": 18,
+  "affected_kk": 18,
+  "total_population": 81.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.49
+ },
+ {
+  "damage_count": 98,
+  "affected_kk": 98,
+  "total_population": 323.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.89
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 238.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 130,
+  "affected_kk": 130,
+  "total_population": 180.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 20,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 75,
+  "affected_kk": 75,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.775
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.8
+ },
+ {
+  "damage_count": 70,
+  "affected_kk": 70,
+  "total_population": 315.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.75
+ },
+ {
+  "damage_count": 18,
+  "affected_kk": 18,
+  "total_population": 81.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.49
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 68,
+  "affected_kk": 68,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.74
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 333.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 68,
+  "affected_kk": 68,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 319.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 184.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 45,
+  "affected_kk": 45,
+  "total_population": 202.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.625
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 254.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 87,
+  "affected_kk": 87,
+  "total_population": 303.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.835
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 184.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 68,
+  "affected_kk": 68,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.74
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 117.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 193.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 162.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.8
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 40.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 18,
+  "affected_kk": 18,
+  "total_population": 81.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.49
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 279.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 57,
+  "affected_kk": 57,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 22,
+  "affected_kk": 22,
+  "total_population": 99.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.51
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 13,
+  "affected_kk": 13,
+  "total_population": 58.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.465
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.51
+ },
+ {
+  "damage_count": 19,
+  "affected_kk": 19,
+  "total_population": 85.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.495
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 252.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 198.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 73,
+  "affected_kk": 73,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.765
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 184.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 136,
+  "affected_kk": 136,
+  "total_population": 14.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 20,
+  "vulnerability_idx": 1.0
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 34,
+  "affected_kk": 34,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.57
+ },
+ {
+  "damage_count": 17,
+  "affected_kk": 17,
+  "total_population": 76.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.485
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 13,
+  "affected_kk": 13,
+  "total_population": 58.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.465
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 35,
+  "affected_kk": 35,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.475
+ },
+ {
+  "damage_count": 13,
+  "affected_kk": 13,
+  "total_population": 58.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.465
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 180.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.445
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 77,
+  "affected_kk": 77,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.785
+ },
+ {
+  "damage_count": 96,
+  "affected_kk": 96,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.88
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 72,
+  "affected_kk": 72,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.76
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 16,
+  "affected_kk": 16,
+  "total_population": 72.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.48
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 193.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 14,
+  "affected_kk": 14,
+  "total_population": 63.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.47
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 139.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 193.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.43
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 13,
+  "affected_kk": 13,
+  "total_population": 58.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.465
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 77,
+  "affected_kk": 77,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.785
+ },
+ {
+  "damage_count": 24,
+  "affected_kk": 24,
+  "total_population": 108.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.52
+ },
+ {
+  "damage_count": 98,
+  "affected_kk": 98,
+  "total_population": 91.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.89
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 18.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 14,
+  "affected_kk": 14,
+  "total_population": 63.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.47
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 16,
+  "affected_kk": 16,
+  "total_population": 72.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.48
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 211.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 65,
+  "affected_kk": 65,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.725
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.535
+ },
+ {
+  "damage_count": 11,
+  "affected_kk": 11,
+  "total_population": 49.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.455
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.73
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 193.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 193.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 77,
+  "affected_kk": 77,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.785
+ },
+ {
+  "damage_count": 45,
+  "affected_kk": 45,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.625
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 27.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 10,
+  "affected_kk": 10,
+  "total_population": 45.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.45
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 121.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.535
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 79,
+  "affected_kk": 79,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.795
+ },
+ {
+  "damage_count": 75,
+  "affected_kk": 75,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.775
+ },
+ {
+  "damage_count": 45,
+  "affected_kk": 45,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.625
+ },
+ {
+  "damage_count": 65,
+  "affected_kk": 65,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.725
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 135.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 144.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 11,
+  "affected_kk": 11,
+  "total_population": 49.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.455
+ },
+ {
+  "damage_count": 13,
+  "affected_kk": 13,
+  "total_population": 58.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.465
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 31.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 34,
+  "affected_kk": 34,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.57
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.8
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 40.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.69
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 45,
+  "affected_kk": 45,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.625
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 25,
+  "affected_kk": 25,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.525
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 31.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.535
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 189.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 24,
+  "affected_kk": 24,
+  "total_population": 108.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.52
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 70,
+  "affected_kk": 70,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.75
+ },
+ {
+  "damage_count": 70,
+  "affected_kk": 70,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.75
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 22.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 18,
+  "affected_kk": 18,
+  "total_population": 81.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.49
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 75,
+  "affected_kk": 75,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.775
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.69
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.535
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 36.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.535
+ },
+ {
+  "damage_count": 57,
+  "affected_kk": 57,
+  "total_population": 36.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 14,
+  "affected_kk": 14,
+  "total_population": 63.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.47
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 10,
+  "affected_kk": 10,
+  "total_population": 45.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.45
+ },
+ {
+  "damage_count": 92,
+  "affected_kk": 92,
+  "total_population": 42.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 16,
+  "vulnerability_idx": 0.86
+ },
+ {
+  "damage_count": 73,
+  "affected_kk": 73,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.765
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 57,
+  "affected_kk": 57,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 40.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 144.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 31.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.73
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 60.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 13,
+  "affected_kk": 13,
+  "total_population": 58.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.465
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.535
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 27.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 132.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 25,
+  "affected_kk": 25,
+  "total_population": 27.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.525
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 13,
+  "affected_kk": 13,
+  "total_population": 58.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.465
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 13.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 27.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 13,
+  "affected_kk": 13,
+  "total_population": 58.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.465
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 27.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 57,
+  "affected_kk": 57,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 34,
+  "affected_kk": 34,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.57
+ },
+ {
+  "damage_count": 35,
+  "affected_kk": 35,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.575
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 31.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 4.0,
+  "disaster_type": "Gunung Meletus",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 13.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 77,
+  "affected_kk": 77,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.785
+ },
+ {
+  "damage_count": 65,
+  "affected_kk": 65,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.725
+ },
+ {
+  "damage_count": 75,
+  "affected_kk": 75,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.775
+ },
+ {
+  "damage_count": 19,
+  "affected_kk": 19,
+  "total_population": 85.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.495
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 75,
+  "affected_kk": 75,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.775
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.73
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 19,
+  "affected_kk": 19,
+  "total_population": 85.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.495
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.69
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 40.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 36.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.505
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.535
+ },
+ {
+  "damage_count": 65,
+  "affected_kk": 65,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.725
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 35,
+  "affected_kk": 35,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.575
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 22.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 35,
+  "affected_kk": 35,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.575
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 37,
+  "affected_kk": 37,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.585
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 68,
+  "affected_kk": 68,
+  "total_population": 13.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.74
+ },
+ {
+  "damage_count": 72,
+  "affected_kk": 72,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.76
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 57,
+  "affected_kk": 57,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 70,
+  "affected_kk": 70,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.75
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 75,
+  "affected_kk": 75,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.775
+ },
+ {
+  "damage_count": 35,
+  "affected_kk": 35,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.575
+ },
+ {
+  "damage_count": 37,
+  "affected_kk": 37,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.585
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 13,
+  "affected_kk": 13,
+  "total_population": 58.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.465
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 12,
+  "affected_kk": 12,
+  "total_population": 54.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.46
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.73
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 13.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 72,
+  "affected_kk": 72,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.76
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 65,
+  "affected_kk": 65,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.725
+ },
+ {
+  "damage_count": 73,
+  "affected_kk": 73,
+  "total_population": 13.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.765
+ },
+ {
+  "damage_count": 65,
+  "affected_kk": 65,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.725
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 72,
+  "affected_kk": 72,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.76
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 13.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 57,
+  "affected_kk": 57,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 34,
+  "affected_kk": 34,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.57
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 36.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 79,
+  "affected_kk": 79,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.795
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 27.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 22.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.69
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 72,
+  "affected_kk": 72,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.76
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 70,
+  "affected_kk": 70,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.75
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 73,
+  "affected_kk": 73,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.765
+ },
+ {
+  "damage_count": 20,
+  "affected_kk": 20,
+  "total_population": 90.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.5
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.73
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 27.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.8
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 27.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 13.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 37,
+  "affected_kk": 37,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.585
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 70,
+  "affected_kk": 70,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.75
+ },
+ {
+  "damage_count": 25,
+  "affected_kk": 25,
+  "total_population": 18.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.525
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 13.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 73,
+  "affected_kk": 73,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.765
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.69
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 36.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 14,
+  "affected_kk": 14,
+  "total_population": 63.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.47
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 11,
+  "affected_kk": 11,
+  "total_population": 49.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.455
+ },
+ {
+  "damage_count": 18,
+  "affected_kk": 18,
+  "total_population": 81.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.49
+ },
+ {
+  "damage_count": 12,
+  "affected_kk": 12,
+  "total_population": 54.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.46
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 75,
+  "affected_kk": 75,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.775
+ },
+ {
+  "damage_count": 65,
+  "affected_kk": 65,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.725
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 69,
+  "affected_kk": 69,
+  "total_population": 11.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.745
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 27.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.73
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.535
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 68,
+  "affected_kk": 68,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.74
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 13.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 68,
+  "affected_kk": 68,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.74
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 37,
+  "affected_kk": 37,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.585
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.69
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 77,
+  "affected_kk": 77,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.785
+ },
+ {
+  "damage_count": 32,
+  "affected_kk": 32,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.56
+ },
+ {
+  "damage_count": 72,
+  "affected_kk": 72,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.76
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 69,
+  "affected_kk": 69,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.745
+ },
+ {
+  "damage_count": 72,
+  "affected_kk": 72,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.76
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.69
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 18.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 18.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 34,
+  "affected_kk": 34,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.57
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 79,
+  "affected_kk": 79,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.795
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.8
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 69,
+  "affected_kk": 69,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.745
+ },
+ {
+  "damage_count": 65,
+  "affected_kk": 65,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.725
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 69,
+  "affected_kk": 69,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.745
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 10,
+  "affected_kk": 10,
+  "total_population": 45.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 8,
+  "vulnerability_idx": 0.45
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Gunung Meletus",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 25,
+  "affected_kk": 25,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.525
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 13.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 31.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.535
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.8
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 51,
+  "affected_kk": 51,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.655
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 57,
+  "affected_kk": 57,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 69,
+  "affected_kk": 69,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.745
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 27.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 65,
+  "affected_kk": 65,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.725
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 36.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 68,
+  "affected_kk": 68,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.74
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 69,
+  "affected_kk": 69,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.745
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 70,
+  "affected_kk": 70,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.75
+ },
+ {
+  "damage_count": 57,
+  "affected_kk": 57,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.73
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.73
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 37,
+  "affected_kk": 37,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.585
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 25,
+  "affected_kk": 25,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.525
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 68,
+  "affected_kk": 68,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.74
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 18.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 68,
+  "affected_kk": 68,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.74
+ },
+ {
+  "damage_count": 49,
+  "affected_kk": 49,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.645
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 66,
+  "affected_kk": 66,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.73
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 33,
+  "affected_kk": 33,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.565
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 73,
+  "affected_kk": 73,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.765
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 72,
+  "affected_kk": 72,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.76
+ },
+ {
+  "damage_count": 25,
+  "affected_kk": 25,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.525
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 45,
+  "affected_kk": 45,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.625
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 9.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 77,
+  "affected_kk": 77,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.785
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 22.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 25,
+  "affected_kk": 25,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.525
+ },
+ {
+  "damage_count": 57,
+  "affected_kk": 57,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.685
+ },
+ {
+  "damage_count": 37,
+  "affected_kk": 37,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.585
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 37,
+  "affected_kk": 37,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.585
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 64,
+  "affected_kk": 64,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.72
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 35,
+  "affected_kk": 35,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.575
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 46,
+  "affected_kk": 46,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.63
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 3.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 34,
+  "affected_kk": 34,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.57
+ },
+ {
+  "damage_count": 30,
+  "affected_kk": 30,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.55
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 27.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 34,
+  "affected_kk": 34,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.57
+ },
+ {
+  "damage_count": 80,
+  "affected_kk": 80,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 15,
+  "vulnerability_idx": 0.8
+ },
+ {
+  "damage_count": 73,
+  "affected_kk": 73,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.765
+ },
+ {
+  "damage_count": 43,
+  "affected_kk": 43,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.615
+ },
+ {
+  "damage_count": 56,
+  "affected_kk": 56,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.68
+ },
+ {
+  "damage_count": 75,
+  "affected_kk": 75,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.775
+ },
+ {
+  "damage_count": 77,
+  "affected_kk": 77,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.785
+ },
+ {
+  "damage_count": 73,
+  "affected_kk": 73,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.765
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 65,
+  "affected_kk": 65,
+  "total_population": 9.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.725
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 78,
+  "affected_kk": 78,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.79
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 67,
+  "affected_kk": 67,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.735
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 72,
+  "affected_kk": 72,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.76
+ },
+ {
+  "damage_count": 62,
+  "affected_kk": 62,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.71
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Angin Kencang",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 73,
+  "affected_kk": 73,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.765
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 74,
+  "affected_kk": 74,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.77
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 53,
+  "affected_kk": 53,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.665
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 26,
+  "affected_kk": 26,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.53
+ },
+ {
+  "damage_count": 54,
+  "affected_kk": 54,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.67
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 44,
+  "affected_kk": 44,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.62
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 27.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 34,
+  "affected_kk": 34,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.57
+ },
+ {
+  "damage_count": 50,
+  "affected_kk": 50,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.65
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 18.0,
+  "disaster_type": "Kebakaran Hutan",
+  "severity_level": 2,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 39,
+  "affected_kk": 39,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.595
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 69,
+  "affected_kk": 69,
+  "total_population": 18.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.745
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 45,
+  "affected_kk": 45,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.625
+ },
+ {
+  "damage_count": 36,
+  "affected_kk": 36,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.58
+ },
+ {
+  "damage_count": 31,
+  "affected_kk": 31,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.555
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 69,
+  "affected_kk": 69,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.745
+ },
+ {
+  "damage_count": 58,
+  "affected_kk": 58,
+  "total_population": 4.0,
+  "disaster_type": "Gunung Meletus",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.69
+ },
+ {
+  "damage_count": 27,
+  "affected_kk": 27,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.535
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 59,
+  "affected_kk": 59,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.695
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 73,
+  "affected_kk": 73,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.765
+ },
+ {
+  "damage_count": 70,
+  "affected_kk": 70,
+  "total_population": 13.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.75
+ },
+ {
+  "damage_count": 63,
+  "affected_kk": 63,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.715
+ },
+ {
+  "damage_count": 48,
+  "affected_kk": 48,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.64
+ },
+ {
+  "damage_count": 34,
+  "affected_kk": 34,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.57
+ },
+ {
+  "damage_count": 52,
+  "affected_kk": 52,
+  "total_population": 4.0,
+  "disaster_type": "Kebakaran",
+  "severity_level": 3,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.66
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 4.0,
+  "disaster_type": "Kabut Asap",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 40,
+  "affected_kk": 40,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.6
+ },
+ {
+  "damage_count": 47,
+  "affected_kk": 47,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.635
+ },
+ {
+  "damage_count": 55,
+  "affected_kk": 55,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 12,
+  "vulnerability_idx": 0.675
+ },
+ {
+  "damage_count": 38,
+  "affected_kk": 38,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.59
+ },
+ {
+  "damage_count": 42,
+  "affected_kk": 42,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.61
+ },
+ {
+  "damage_count": 60,
+  "affected_kk": 60,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.7
+ },
+ {
+  "damage_count": 71,
+  "affected_kk": 71,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.755
+ },
+ {
+  "damage_count": 41,
+  "affected_kk": 41,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 11,
+  "vulnerability_idx": 0.605
+ },
+ {
+  "damage_count": 28,
+  "affected_kk": 28,
+  "total_population": 5.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.54
+ },
+ {
+  "damage_count": 76,
+  "affected_kk": 76,
+  "total_population": 9.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 14,
+  "vulnerability_idx": 0.78
+ },
+ {
+  "damage_count": 29,
+  "affected_kk": 29,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 3,
+  "emergency_duration": 9,
+  "vulnerability_idx": 0.545
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Gempa Bumi",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 61,
+  "affected_kk": 61,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 13,
+  "vulnerability_idx": 0.705
+ },
+ {
+  "damage_count": 35,
+  "affected_kk": 35,
+  "total_population": 4.0,
+  "disaster_type": "Banjir",
+  "severity_level": 4,
+  "emergency_duration": 10,
+  "vulnerability_idx": 0.575
+ }
+]

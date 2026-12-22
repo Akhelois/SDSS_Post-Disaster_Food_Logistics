@@ -1,0 +1,6 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+import 3.75
+build 8.2
+zones 824 bytes 10218390
+cached 0.0

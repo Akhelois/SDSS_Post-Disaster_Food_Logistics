@@ -1,0 +1,12 @@
+['status', 'version', 'artifact', 'trained_at', 'elapsed_sec', 'features', 'feature_note', 'excluded_features', 'split', 'targets', 'per_target', 'promoted', 'promotion']
+status trained_separate
+version v20261217_221340
+artifact C:\Users\Jase.LAPTOP-UM736EL9\Documents\Binus\Thesis S2\SDSS_Post-Disaster_Food_Logistics\backend\integration_store\model_registry\dynamic_dnn_v20261217_221340.keras
+trained_at 2026-12-17T22:13:40+0700
+elapsed_sec 1949.8
+features ['population', 'households']
+feature_note {'population': 'WorldPop 100m zonal population for the ADM4 polygon', 'households': 'Dukcapil administrative household total for the ADM4'}
+excluded_features {'affected_kk': 'constant 0.0 in every training row; no learned support', 'damage_count': 'constant 0.0 in every training row; no learned support'}
+split sha256(admin_code[:6]) — province-grouped 70/15/15
+promoted False
+promotion NOT_PROMOTED — manual review before replacing the active artefact

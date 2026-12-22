@@ -1,0 +1,6 @@
+[WorldPop] Cache loaded: 8 desa
+Shapefile loaded: 81912 desa polygons
+geojson features: 12301
+joined rows: 12301 | inside: 12281 | outside: 20
+distinct ADM4_PCODE inside: 1209
+sum of per-ADM4 counts: 12281

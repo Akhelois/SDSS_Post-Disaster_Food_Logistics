@@ -1,0 +1,26 @@
+{
+ "ran_at": "2026-12-18T21:56:23+0700",
+ "attempted": 3,
+ "ok": 0,
+ "no_scene": 0,
+ "failed": 3,
+ "villages_in_index": 5,
+ "elapsed_sec": 0.6,
+ "results": [
+  {
+   "adm4_code": "ID1206030011",
+   "status": "FAILED",
+   "reason": "segment() got an unexpected keyword argument 'max_cloud'"
+  },
+  {
+   "adm4_code": "ID8203031555",
+   "status": "FAILED",
+   "reason": "segment() got an unexpected keyword argument 'max_cloud'"
+  },
+  {
+   "adm4_code": "ID8105032555",
+   "status": "FAILED",
+   "reason": "segment() got an unexpected keyword argument 'max_cloud'"
+  }
+ ]
+}

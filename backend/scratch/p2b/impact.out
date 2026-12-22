@@ -1,0 +1,6 @@
+ADM4 with any point: 1206
+source_record_count total   = 12273
+unique_observation_count    = 1693
+candidate_event_group_count = 1858
+reduction vs source: unique 86.2% | groups 84.9%
+per-ADM4 count change: median 0.0 max 709 zeros 949

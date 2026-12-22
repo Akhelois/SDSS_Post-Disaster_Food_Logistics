@@ -1,0 +1,13 @@
+arrow metadata keys: [b'pandas', b'geo']
+geo version: 1.0.0
+primary_column: geometry
+encoding: WKB
+crs type: dict
+crs id: {'authority': 'EPSG', 'code': 4326}
+crs name: WGS 84
+has wkt: False
+axis/units in projjson: True
+{
+ "authority": "EPSG",
+ "code": 4326
+}
